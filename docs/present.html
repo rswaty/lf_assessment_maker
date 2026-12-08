@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.7.32">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Present: Current Ecosystem Conditions – LANDFIRE Landscape Assessment</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-2fef5ea3f8957b3e4ecc936fc74692ca.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-845c3b4ecc6a94fa2d04a021ac082449.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-cdbb4ec78a513d3cdbb967a020cfd249.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-845c3b4ecc6a94fa2d04a021ac082449.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<link href="site_libs/htmltools-fill-0.5.9/fill.css" rel="stylesheet">
+<script src="site_libs/htmlwidgets-1.6.4/htmlwidgets.js"></script>
+<script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<link href="site_libs/leaflet-1.3.1/leaflet.css" rel="stylesheet">
+<script src="site_libs/leaflet-1.3.1/leaflet.js"></script>
+<link href="site_libs/leafletfix-1.0.0/leafletfix.css" rel="stylesheet">
+<script src="site_libs/proj4-2.6.2/proj4.min.js"></script>
+<script src="site_libs/Proj4Leaflet-1.0.1/proj4leaflet.js"></script>
+<link href="site_libs/rstudio_leaflet-1.3.1/rstudio_leaflet.css" rel="stylesheet">
+<script src="site_libs/leaflet-binding-2.2.3/leaflet.js"></script>
+<script src="site_libs/leaflet-providers-2.0.0/leaflet-providers_2.0.0.js"></script>
+<script src="site_libs/leaflet-providers-plugin-2.2.3/leaflet-providers-plugin.js"></script>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">LANDFIRE Landscape Assessment</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./past.html"> 
+<span class="menu-text">Past</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./present.html" aria-current="page"> 
+<span class="menu-text">Present</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./departure.html"> 
+<span class="menu-text">Departure</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./data.html"> 
+<span class="menu-text">Data</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#map-of-prevalent-existing-vegetation-types-height-and-cover" id="toc-map-of-prevalent-existing-vegetation-types-height-and-cover" class="nav-link active" data-scroll-target="#map-of-prevalent-existing-vegetation-types-height-and-cover">Map of prevalent existing vegetation types, height and cover</a>
+  <ul class="collapse">
+  <li><a href="#top-existing-vegetation-types" id="toc-top-existing-vegetation-types" class="nav-link" data-scroll-target="#top-existing-vegetation-types">Top Existing Vegetation Types</a></li>
+  <li><a href="#existing-vegetation-cover" id="toc-existing-vegetation-cover" class="nav-link" data-scroll-target="#existing-vegetation-cover">Existing Vegetation Cover</a></li>
+  <li><a href="#existing-vegetation-height" id="toc-existing-vegetation-height" class="nav-link" data-scroll-target="#existing-vegetation-height">Existing Vegetation Height</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content column-page-left" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Present: Current Ecosystem Conditions</h1>
+</div>
+
+
+
+<div class="quarto-title-meta column-page-left">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>LANDFIRE’s <a href="https://landfire.gov/vegetation.php" target="blank">Existing Vegetation Type, Cover and Height</a> datasets describe vegetation conditions.</p>
+<ul>
+<li>Existing Vegetation Type (EVT) - represents the current distribution of the terrestrial ecological systems classification, developed by NatureServe for the western hemisphere, through 2016.</li>
+<li>Existing Vegetation Cover (EVC) - represents the vertically projected percent cover of the live canopy layer for a 30-m cell.</li>
+<li>Existing Vegetation Height (EVH) - represents the average height of the dominant vegetation for a 30-m cell.</li>
+</ul>
+<p><a href="https://landfire.gov/vegetation.php" target="blank">Read more about LANDFIRE Vegetation Products</a></p>
+<section id="map-of-prevalent-existing-vegetation-types-height-and-cover" class="level2">
+<h2 class="anchored" data-anchor-id="map-of-prevalent-existing-vegetation-types-height-and-cover">Map of prevalent existing vegetation types, height and cover</h2>
+<p>In the map below we present the most dominant Existing Vegetation Types, Height and Cover classes per 10k acre hexagon. The map is followed by charts.</p>
+<p>The LANDFIRE datasets are developed and delivered at 30M resolution. This hexagon approach gives estimate for quick review.</p>
+<p><strong>Map tips:</strong></p>
+<ul>
+<li>Hover over hexagon to get label of selected layer</li>
+<li>If you have multiple layers selected in top-right layer control box, the top one will be displayed.</li>
+<li>Colors of Existing Vegetation Cover and Height charts below match those of the map</li>
+</ul>
+<div class="cell">
+<div class="cell-output-display">
+<div class="leaflet html-widget html-fill-item" id="htmlwidget-99169b8df320c10f5dbd" style="width:100%;height:650px;"></div>
+<script type="application/json" data-for="htmlwidget-99169b8df320c10f5dbd">{"x":{"options":{"crs":{"crsClass":"L.CRS.EPSG3857","code":null,"proj4def":null,"projectedBounds":null,"options":{}}},"calls":[{"method":"addProviderTiles","args":["Esri.WorldTopoMap",null,null,{"errorTileUrl":"","noWrap":false,"detectRetina":false}]},{"method":"addPolygons","args":[[[[{"lng":[-85.92919242878611,-85.96507699447235,-85.96039556330869,-85.91979442834032,-85.88389884651345,-85.888615409732,-85.92919242878611],"lat":[46.48444108513733,46.50259378341192,46.53326231147145,46.54577500099936,46.52760805881359,46.49694268009211,46.48444108513733]}]],[[{"lng":[-85.88389884651345,-85.91979442834032,-85.91508887216145,-85.87445255723898,-85.83854597751959,-85.8432867045133,-85.88389884651345],"lat":[46.52760805881359,46.54577500099936,46.57644598596607,46.58894686888998,46.57076565288604,46.540097836878,46.52760805881359]}]],[[{"lng":[-85.86972281897933,-85.90566461748983,-85.9009459068026,-85.86025012462119,-85.82429730773624,-85.82905128527139,-85.86972281897933],"lat":[46.61962032735662,46.63779607778395,46.66847521185328,46.68097541915874,46.66278533886117,46.63210939028203,46.61962032735662]}]],[[{"lng":[-85.85275495085678,-85.888615409732,-85.88389884651345,-85.8432867045133,-85.80741528644802,-85.81216696346648,-85.85275495085678],"lat":[46.47877024249624,46.49694268009211,46.52760805881359,46.540097836878,46.52191115135884,46.49124894476912,46.47877024249624]}]],[[{"lng":[-85.83854597751959,-85.87445255723898,-85.86972281897933,-85.82905128527139,-85.79313372602276,-85.79789867387098,-85.83854597751959],"lat":[46.57076565288604,46.58894686888998,46.61962032735662,46.63210939028203,46.613913870478,46.58324360067098,46.57076565288604]}]],[[{"lng":[-85.80741528644802,-85.8432867045133,-85.83854597751959,-85.79789867387098,-85.76201631499251,-85.76679219443102,-85.80741528644802],"lat":[46.52191115135884,46.540097836878,46.57076565288604,46.58324360067098,46.56504263735179,46.53437801313879,46.52191115135884]}]],[[{"lng":[-85.79313372602276,-85.82905128527139,-85.82429730773624,-85.78359051639768,-85.7476619960987,-85.7524512220097,-85.79313372602276],"lat":[46.613913870478,46.63210939028203,46.66278533886117,46.67526256833798,46.65705271467685,46.62637997453889,46.613913870478]}]],[[{"lng":[-85.77633065003357,-85.81216696346648,-85.80741528644802,-85.76679219443102,-85.73094497877223,-85.73573175120711,-85.77633065003357],"lat":[46.47305678579589,46.49124894476912,46.52191115135884,46.53437801313879,46.51617160229586,46.48551259060267,46.47305678579589]}]],[[{"lng":[-85.76201631499251,-85.79789867387098,-85.79313372602276,-85.7524512220097,-85.71655794081025,-85.72135807976149,-85.76201631499251],"lat":[46.56504263735179,46.58324360067098,46.613913870478,46.62637997453889,46.6081647034683,46.57749764519991,46.56504263735179]}]],[[{"lng":[-85.74529197278882,-85.78109323849608,-85.77633065003357,-85.73573175120711,-85.69991962173306,-85.7047172486987,-85.74529197278882],"lat":[46.4242025193204,46.44240015568697,46.47305678579589,46.48551259060267,46.46730072822719,46.43664729608294,46.4242025193204]}]],[[{"lng":[-85.73094497877223,-85.76679219443102,-85.76201631499251,-85.72135807976149,-85.68549998038218,-85.69031099376673,-85.73094497877223],"lat":[46.51617160229586,46.53437801313879,46.56504263735179,46.57749764519991,46.55927695264087,46.52861554303031,46.51617160229586]}]],[[{"lng":[-85.71655794081025,-85.7524512220097,-85.7476619960987,-85.70694425299183,-85.67104006807944,-85.67586452376482,-85.71655794081025],"lat":[46.6081647034683,46.62637997453889,46.65705271467685,46.66950696151351,46.65127735266519,46.62060784389011,46.6081647034683]}]],[[{"lng":[-85.69991962173306,-85.73573175120711,-85.73094497877223,-85.69031099376673,-85.65448801904411,-85.65930986838363,-85.69991962173306],"lat":[46.46730072822719,46.48551259060267,46.51617160229586,46.52861554303031,46.51038942490418,46.47973363084363,46.46730072822719]}]],[[{"lng":[-85.68549998038218,-85.72135807976149,-85.71655794081025,-85.67586452376482,-85.63999555928588,-85.6448308707257,-85.68549998038218],"lat":[46.55927695264087,46.57749764519991,46.6081647034683,46.62060784389011,46.60237283969438,46.5717090158145,46.55927695264087]}]],[[{"lng":[-85.65448801904411,-85.69031099376673,-85.68549998038218,-85.6448308707257,-85.60899706938807,-85.61384319809146,-85.65448801904411],"lat":[46.51038942490418,46.52861554303031,46.55927695264087,46.5717090158145,46.55346861212205,46.52281043989208,46.51038942490418]}]],[[{"lng":[-85.63999555928588,-85.67586452376482,-85.67104006807944,-85.63031143060631,-85.59443161976473,-85.59929128649387,-85.63999555928588],"lat":[46.60237283969438,46.62060784389011,46.65127735266519,46.66370861211049,46.64545926628261,46.61479301176288,46.60237283969438]}]],[[{"lng":[-85.62352196126996,-85.65930986838363,-85.65448801904411,-85.61384319809146,-85.57804450271915,-85.58290141032356,-85.62352196126996],"lat":[46.46150208307181,46.47973363084363,46.51038942490418,46.52281043989208,46.50456463255417,46.47391207883316,46.46150208307181]}]],[[{"lng":[-85.60899706938807,-85.6448308707257,-85.63999555928588,-85.59929128649387,-85.56344667729063,-85.56831714247586,-85.60899706938807],"lat":[46.55346861212205,46.5717090158145,46.60237283969438,46.61479301176288,46.59653829261433,46.56587772594347,46.55346861212205]}]],[[{"lng":[-85.57804450271915,-85.61384319809146,-85.60899706938807,-85.56831714247586,-85.53250767760653,-85.53738890287327,-85.57804450271915],"lat":[46.50456463255417,46.52281043989208,46.55346861212205,46.56587772594347,46.54761762925478,46.51696271715438,46.50456463255417]}]],[[{"lng":[-85.56344667729063,-85.59929128649387,-85.59443161976473,-85.55369214534018,-85.51783674713698,-85.52273160605031,-85.56344667729063],"lat":[46.59653829261433,46.61479301176288,46.64545926628261,46.6578675336461,46.63959846907726,46.60893549167571,46.59653829261433]}]],[[{"lng":[-85.54713776385653,-85.58290141032356,-85.57804450271915,-85.53738890287327,-85.50161452514978,-85.5065064722515,-85.54713776385653],"lat":[46.45566086370158,46.47391207883316,46.50456463255417,46.51696271715438,46.49869723870687,46.46804794800302,46.45566086370158]}]],[[{"lng":[-85.53250767760653,-85.56831714247586,-85.56344667729063,-85.52273160605031,-85.48691139056154,-85.49181699062059,-85.53250767760653],"lat":[46.54761762925478,46.56587772594347,46.59653829261433,46.60893549167571,46.59066107577751,46.56000378910672,46.54761762925478]}]],[[{"lng":[-85.51783674713698,-85.55369214534018,-85.54880806595901,-85.50803335139275,-85.47216718317196,-85.47708649318805,-85.51783674713698],"lat":[46.63959846907726,46.6578675336461,46.68853623519485,46.70093258419737,46.68264914416932,46.65198373972895,46.63959846907726]}]],[[{"lng":[-85.50161452514978,-85.53738890287327,-85.53250767760653,-85.49181699062059,-85.45603190052996,-85.46094820347662,-85.50161452514978],"lat":[46.49869723870687,46.51696271715438,46.54761762925478,46.56000378910672,46.54172401758961,46.51107238833823,46.49869723870687]}]],[[{"lng":[-85.48691139056154,-85.52273160605031,-85.51783674713698,-85.47708649318805,-85.44125554607398,-85.44618557818329,-85.48691139056154],"lat":[46.59066107577751,46.60893549167571,46.63959846907726,46.65198373972895,46.6336949746885,46.60303529723819,46.59066107577751]}]],[[{"lng":[-85.47216718317196,-85.50803335139275,-85.5031248018679,-85.46231480863881,-85.42643788950005,-85.43138170812225,-85.47216718317196],"lat":[46.68264914416932,46.70093258419737,46.73160374918319,46.74398816611257,46.72569032051157,46.69502247270571,46.68264914416932]}]],[[{"lng":[-85.47076712460193,-85.5065064722515,-85.50161452514978,-85.46094820347662,-85.42519818158449,-85.43012514928849,-85.47076712460193],"lat":[46.44977708357882,46.46804794800302,46.49869723870687,46.51107238833823,46.4927872569137,46.46214125187517,46.44977708357882]}]],[[{"lng":[-85.45603190052996,-85.49181699062059,-85.48691139056154,-85.44618557818329,-85.41038979473117,-85.41533051066419,-85.45603190052996],"lat":[46.54172401758961,46.56000378910672,46.59066107577751,46.60303529723819,46.58474120282417,46.55408721891469,46.54172401758961]}]],[[{"lng":[-85.44125554607398,-85.47708649318805,-85.47216718317196,-85.43138170812225,-85.3955400484939,-85.40049457003963,-85.44125554607398],"lat":[46.6336949746885,46.65198373972895,46.68264914416932,46.69502247270571,46.67671932851582,46.64605724405894,46.6336949746885]}]],[[{"lng":[-85.42519818158449,-85.46094820347662,-85.45603190052996,-85.41533051066419,-85.37956983354638,-85.38452119516171,-85.42519818158449],"lat":[46.4927872569137,46.51107238833823,46.54172401758961,46.55408721891469,46.53578779076747,46.50513946705495,46.4927872569137]}]],[[{"lng":[-85.41038979473117,-85.44618557818329,-85.44125554607398,-85.40049457003963,-85.3646881123483,-85.36965329853693,-85.41038979473117],"lat":[46.58474120282417,46.60303529723819,46.6336949746885,46.64605724405894,46.62774879684689,46.59709244215098,46.58474120282417]}]],[[{"lng":[-85.3955400484939,-85.43138170812225,-85.42643788950005,-85.38561715494585,-85.3497648020317,-85.35474387052844,-85.3955400484939],"lat":[46.67671932851582,46.69502247270571,46.72569032051157,46.73805169317068,46.71973413974947,46.68906963204086,46.67671932851582]}]],[[{"lng":[-85.37956983354638,-85.41533051066419,-85.41038979473117,-85.36965329853693,-85.3338819853268,-85.33885779800599,-85.37956983354638],"lat":[46.53578779076747,46.55408721891469,46.58474120282417,46.59709244215098,46.57877868748542,46.54812802906865,46.53578779076747]}]]],null,"Existing Vegetation Type",{"interactive":true,"className":"","stroke":true,"color":"#BDBDC3","weight":1,"opacity":1,"fill":true,"fillColor":["#FE982C","#FE982C","#FE982C","#FE982C","#FE982C","#FE982C","#FE982C","#FE982C","#F16667","#FE982C","#F16667","#98D277","#FE982C","#A6CEE3","#A6CEE3","#98D277","#F16667","#FE982C","#A6CEE3","#98D277","#A6CEE3","#FE982C","#B15928","#A6CEE3","#98D277","#B15928","#A6CEE3","#A6CEE3","#7D54A5","#FE982C","#A6CEE3","#B15928","#F16667"],"fillOpacity":1,"smoothFactor":1,"noClip":false},null,null,["Laurentian-Acadian Northern Hardwoods Forest","Laurentian-Acadian Northern Hardwoods Forest","Laurentian-Acadian Northern Hardwoods Forest","Laurentian-Acadian Northern Hardwoods Forest","Laurentian-Acadian Northern Hardwoods Forest","Laurentian-Acadian Northern Hardwoods Forest","Laurentian-Acadian Northern Hardwoods Forest","Laurentian-Acadian Northern Hardwoods Forest","Laurentian-Acadian Alkaline Conifer-Hardwood Swamp","Laurentian-Acadian Northern Hardwoods Forest","Laurentian-Acadian Alkaline Conifer-Hardwood Swamp","Laurentian Jack Pine-Red Pine Forest","Laurentian-Acadian Northern Hardwoods Forest","Boreal-Laurentian Conifer Acidic Swamp and Treed Poor Fen","Boreal-Laurentian Conifer Acidic Swamp and Treed Poor Fen","Laurentian Jack Pine-Red Pine Forest","Laurentian-Acadian Alkaline Conifer-Hardwood Swamp","Laurentian-Acadian Northern Hardwoods Forest","Boreal-Laurentian Conifer Acidic Swamp and Treed Poor Fen","Laurentian Jack Pine-Red Pine Forest","Boreal-Laurentian Conifer Acidic Swamp and Treed Poor Fen","Laurentian-Acadian Northern Hardwoods Forest","Open Water","Boreal-Laurentian Conifer Acidic Swamp and Treed Poor Fen","Laurentian Jack Pine-Red Pine Forest","Open Water","Boreal-Laurentian Conifer Acidic Swamp and Treed Poor Fen","Boreal-Laurentian Conifer Acidic Swamp and Treed Poor Fen","Northern &amp; Central Ruderal Meadow","Laurentian-Acadian Northern Hardwoods Forest","Boreal-Laurentian Conifer Acidic Swamp and Treed Poor Fen","Open Water","Laurentian-Acadian Alkaline Conifer-Hardwood Swamp"],{"interactive":false,"permanent":false,"direction":"auto","opacity":1,"offset":[0,0],"textsize":"15px","textOnly":false,"style":{"font-weight":"normal","padding":"3px 8px"},"className":"","sticky":true},{"color":"#666","weight":2,"fillOpacity":1,"bringToFront":true}]},{"method":"addPolygons","args":[[[[{"lng":[-85.92919242878611,-85.96507699447235,-85.96039556330869,-85.91979442834032,-85.88389884651345,-85.888615409732,-85.92919242878611],"lat":[46.48444108513733,46.50259378341192,46.53326231147145,46.54577500099936,46.52760805881359,46.49694268009211,46.48444108513733]}]],[[{"lng":[-85.88389884651345,-85.91979442834032,-85.91508887216145,-85.87445255723898,-85.83854597751959,-85.8432867045133,-85.88389884651345],"lat":[46.52760805881359,46.54577500099936,46.57644598596607,46.58894686888998,46.57076565288604,46.540097836878,46.52760805881359]}]],[[{"lng":[-85.86972281897933,-85.90566461748983,-85.9009459068026,-85.86025012462119,-85.82429730773624,-85.82905128527139,-85.86972281897933],"lat":[46.61962032735662,46.63779607778395,46.66847521185328,46.68097541915874,46.66278533886117,46.63210939028203,46.61962032735662]}]],[[{"lng":[-85.85275495085678,-85.888615409732,-85.88389884651345,-85.8432867045133,-85.80741528644802,-85.81216696346648,-85.85275495085678],"lat":[46.47877024249624,46.49694268009211,46.52760805881359,46.540097836878,46.52191115135884,46.49124894476912,46.47877024249624]}]],[[{"lng":[-85.83854597751959,-85.87445255723898,-85.86972281897933,-85.82905128527139,-85.79313372602276,-85.79789867387098,-85.83854597751959],"lat":[46.57076565288604,46.58894686888998,46.61962032735662,46.63210939028203,46.613913870478,46.58324360067098,46.57076565288604]}]],[[{"lng":[-85.80741528644802,-85.8432867045133,-85.83854597751959,-85.79789867387098,-85.76201631499251,-85.76679219443102,-85.80741528644802],"lat":[46.52191115135884,46.540097836878,46.57076565288604,46.58324360067098,46.56504263735179,46.53437801313879,46.52191115135884]}]],[[{"lng":[-85.79313372602276,-85.82905128527139,-85.82429730773624,-85.78359051639768,-85.7476619960987,-85.7524512220097,-85.79313372602276],"lat":[46.613913870478,46.63210939028203,46.66278533886117,46.67526256833798,46.65705271467685,46.62637997453889,46.613913870478]}]],[[{"lng":[-85.77633065003357,-85.81216696346648,-85.80741528644802,-85.76679219443102,-85.73094497877223,-85.73573175120711,-85.77633065003357],"lat":[46.47305678579589,46.49124894476912,46.52191115135884,46.53437801313879,46.51617160229586,46.48551259060267,46.47305678579589]}]],[[{"lng":[-85.76201631499251,-85.79789867387098,-85.79313372602276,-85.7524512220097,-85.71655794081025,-85.72135807976149,-85.76201631499251],"lat":[46.56504263735179,46.58324360067098,46.613913870478,46.62637997453889,46.6081647034683,46.57749764519991,46.56504263735179]}]],[[{"lng":[-85.74529197278882,-85.78109323849608,-85.77633065003357,-85.73573175120711,-85.69991962173306,-85.7047172486987,-85.74529197278882],"lat":[46.4242025193204,46.44240015568697,46.47305678579589,46.48551259060267,46.46730072822719,46.43664729608294,46.4242025193204]}]],[[{"lng":[-85.73094497877223,-85.76679219443102,-85.76201631499251,-85.72135807976149,-85.68549998038218,-85.69031099376673,-85.73094497877223],"lat":[46.51617160229586,46.53437801313879,46.56504263735179,46.57749764519991,46.55927695264087,46.52861554303031,46.51617160229586]}]],[[{"lng":[-85.71655794081025,-85.7524512220097,-85.7476619960987,-85.70694425299183,-85.67104006807944,-85.67586452376482,-85.71655794081025],"lat":[46.6081647034683,46.62637997453889,46.65705271467685,46.66950696151351,46.65127735266519,46.62060784389011,46.6081647034683]}]],[[{"lng":[-85.69991962173306,-85.73573175120711,-85.73094497877223,-85.69031099376673,-85.65448801904411,-85.65930986838363,-85.69991962173306],"lat":[46.46730072822719,46.48551259060267,46.51617160229586,46.52861554303031,46.51038942490418,46.47973363084363,46.46730072822719]}]],[[{"lng":[-85.68549998038218,-85.72135807976149,-85.71655794081025,-85.67586452376482,-85.63999555928588,-85.6448308707257,-85.68549998038218],"lat":[46.55927695264087,46.57749764519991,46.6081647034683,46.62060784389011,46.60237283969438,46.5717090158145,46.55927695264087]}]],[[{"lng":[-85.65448801904411,-85.69031099376673,-85.68549998038218,-85.6448308707257,-85.60899706938807,-85.61384319809146,-85.65448801904411],"lat":[46.51038942490418,46.52861554303031,46.55927695264087,46.5717090158145,46.55346861212205,46.52281043989208,46.51038942490418]}]],[[{"lng":[-85.63999555928588,-85.67586452376482,-85.67104006807944,-85.63031143060631,-85.59443161976473,-85.59929128649387,-85.63999555928588],"lat":[46.60237283969438,46.62060784389011,46.65127735266519,46.66370861211049,46.64545926628261,46.61479301176288,46.60237283969438]}]],[[{"lng":[-85.62352196126996,-85.65930986838363,-85.65448801904411,-85.61384319809146,-85.57804450271915,-85.58290141032356,-85.62352196126996],"lat":[46.46150208307181,46.47973363084363,46.51038942490418,46.52281043989208,46.50456463255417,46.47391207883316,46.46150208307181]}]],[[{"lng":[-85.60899706938807,-85.6448308707257,-85.63999555928588,-85.59929128649387,-85.56344667729063,-85.56831714247586,-85.60899706938807],"lat":[46.55346861212205,46.5717090158145,46.60237283969438,46.61479301176288,46.59653829261433,46.56587772594347,46.55346861212205]}]],[[{"lng":[-85.57804450271915,-85.61384319809146,-85.60899706938807,-85.56831714247586,-85.53250767760653,-85.53738890287327,-85.57804450271915],"lat":[46.50456463255417,46.52281043989208,46.55346861212205,46.56587772594347,46.54761762925478,46.51696271715438,46.50456463255417]}]],[[{"lng":[-85.56344667729063,-85.59929128649387,-85.59443161976473,-85.55369214534018,-85.51783674713698,-85.52273160605031,-85.56344667729063],"lat":[46.59653829261433,46.61479301176288,46.64545926628261,46.6578675336461,46.63959846907726,46.60893549167571,46.59653829261433]}]],[[{"lng":[-85.54713776385653,-85.58290141032356,-85.57804450271915,-85.53738890287327,-85.50161452514978,-85.5065064722515,-85.54713776385653],"lat":[46.45566086370158,46.47391207883316,46.50456463255417,46.51696271715438,46.49869723870687,46.46804794800302,46.45566086370158]}]],[[{"lng":[-85.53250767760653,-85.56831714247586,-85.56344667729063,-85.52273160605031,-85.48691139056154,-85.49181699062059,-85.53250767760653],"lat":[46.54761762925478,46.56587772594347,46.59653829261433,46.60893549167571,46.59066107577751,46.56000378910672,46.54761762925478]}]],[[{"lng":[-85.51783674713698,-85.55369214534018,-85.54880806595901,-85.50803335139275,-85.47216718317196,-85.47708649318805,-85.51783674713698],"lat":[46.63959846907726,46.6578675336461,46.68853623519485,46.70093258419737,46.68264914416932,46.65198373972895,46.63959846907726]}]],[[{"lng":[-85.50161452514978,-85.53738890287327,-85.53250767760653,-85.49181699062059,-85.45603190052996,-85.46094820347662,-85.50161452514978],"lat":[46.49869723870687,46.51696271715438,46.54761762925478,46.56000378910672,46.54172401758961,46.51107238833823,46.49869723870687]}]],[[{"lng":[-85.48691139056154,-85.52273160605031,-85.51783674713698,-85.47708649318805,-85.44125554607398,-85.44618557818329,-85.48691139056154],"lat":[46.59066107577751,46.60893549167571,46.63959846907726,46.65198373972895,46.6336949746885,46.60303529723819,46.59066107577751]}]],[[{"lng":[-85.47216718317196,-85.50803335139275,-85.5031248018679,-85.46231480863881,-85.42643788950005,-85.43138170812225,-85.47216718317196],"lat":[46.68264914416932,46.70093258419737,46.73160374918319,46.74398816611257,46.72569032051157,46.69502247270571,46.68264914416932]}]],[[{"lng":[-85.47076712460193,-85.5065064722515,-85.50161452514978,-85.46094820347662,-85.42519818158449,-85.43012514928849,-85.47076712460193],"lat":[46.44977708357882,46.46804794800302,46.49869723870687,46.51107238833823,46.4927872569137,46.46214125187517,46.44977708357882]}]],[[{"lng":[-85.45603190052996,-85.49181699062059,-85.48691139056154,-85.44618557818329,-85.41038979473117,-85.41533051066419,-85.45603190052996],"lat":[46.54172401758961,46.56000378910672,46.59066107577751,46.60303529723819,46.58474120282417,46.55408721891469,46.54172401758961]}]],[[{"lng":[-85.44125554607398,-85.47708649318805,-85.47216718317196,-85.43138170812225,-85.3955400484939,-85.40049457003963,-85.44125554607398],"lat":[46.6336949746885,46.65198373972895,46.68264914416932,46.69502247270571,46.67671932851582,46.64605724405894,46.6336949746885]}]],[[{"lng":[-85.42519818158449,-85.46094820347662,-85.45603190052996,-85.41533051066419,-85.37956983354638,-85.38452119516171,-85.42519818158449],"lat":[46.4927872569137,46.51107238833823,46.54172401758961,46.55408721891469,46.53578779076747,46.50513946705495,46.4927872569137]}]],[[{"lng":[-85.41038979473117,-85.44618557818329,-85.44125554607398,-85.40049457003963,-85.3646881123483,-85.36965329853693,-85.41038979473117],"lat":[46.58474120282417,46.60303529723819,46.6336949746885,46.64605724405894,46.62774879684689,46.59709244215098,46.58474120282417]}]],[[{"lng":[-85.3955400484939,-85.43138170812225,-85.42643788950005,-85.38561715494585,-85.3497648020317,-85.35474387052844,-85.3955400484939],"lat":[46.67671932851582,46.69502247270571,46.72569032051157,46.73805169317068,46.71973413974947,46.68906963204086,46.67671932851582]}]],[[{"lng":[-85.37956983354638,-85.41533051066419,-85.41038979473117,-85.36965329853693,-85.3338819853268,-85.33885779800599,-85.37956983354638],"lat":[46.53578779076747,46.55408721891469,46.58474120282417,46.59709244215098,46.57877868748542,46.54812802906865,46.53578779076747]}]]],null,"Existing Vegetation Cover",{"interactive":true,"className":"","stroke":true,"color":"#BDBDC3","weight":1,"opacity":1,"fill":true,"fillColor":["#1B5C28","#1B5C28","#1B5C28","#245622","#1B5C28","#1B5C28","#D7EDF7","#1D5524","#0C733A","#03542C","#1B5C28","#000000","#1B5C28","#0C733A","#1B5C28","#000000","#1B5C28","#1B5C28","#0C733A","#0C733A","#DCCA98","#1B5C28","#D7EDF7","#1B5C28","#000000","#D7EDF7","#1B5C28","#1B5C28","#000000","#03542C","#D7EDF7","#D7EDF7","#1B5C28"],"fillOpacity":1,"smoothFactor":1,"noClip":false},null,null,["Cover: Tree Cover = 75%","Cover: Tree Cover = 75%","Cover: Tree Cover = 75%","Cover: Tree Cover = 77%","Cover: Tree Cover = 75%","Cover: Tree Cover = 75%","Cover: Open Water","Cover: Tree Cover = 79%","Cover: Tree Cover = 67%","Cover: Tree Cover = 85%","Cover: Tree Cover = 75%","Cover: Developed-Roads","Cover: Tree Cover = 75%","Cover: Tree Cover = 67%","Cover: Tree Cover = 75%","Cover: Developed-Roads","Cover: Tree Cover = 75%","Cover: Tree Cover = 75%","Cover: Tree Cover = 67%","Cover: Tree Cover = 67%","Cover: Shrub Cover = 33%","Cover: Tree Cover = 75%","Cover: Open Water","Cover: Tree Cover = 75%","Cover: Developed-Roads","Cover: Open Water","Cover: Tree Cover = 75%","Cover: Tree Cover = 75%","Cover: Developed-Roads","Cover: Tree Cover = 85%","Cover: Open Water","Cover: Open Water","Cover: Tree Cover = 75%"],{"interactive":false,"permanent":false,"direction":"auto","opacity":1,"offset":[0,0],"textsize":"15px","textOnly":false,"style":{"font-weight":"normal","padding":"3px 8px"},"className":"","sticky":true},{"color":"#666","weight":2,"fillOpacity":1,"bringToFront":true}]},{"method":"addPolygons","args":[[[[{"lng":[-85.92919242878611,-85.96507699447235,-85.96039556330869,-85.91979442834032,-85.88389884651345,-85.888615409732,-85.92919242878611],"lat":[46.48444108513733,46.50259378341192,46.53326231147145,46.54577500099936,46.52760805881359,46.49694268009211,46.48444108513733]}]],[[{"lng":[-85.88389884651345,-85.91979442834032,-85.91508887216145,-85.87445255723898,-85.83854597751959,-85.8432867045133,-85.88389884651345],"lat":[46.52760805881359,46.54577500099936,46.57644598596607,46.58894686888998,46.57076565288604,46.540097836878,46.52760805881359]}]],[[{"lng":[-85.86972281897933,-85.90566461748983,-85.9009459068026,-85.86025012462119,-85.82429730773624,-85.82905128527139,-85.86972281897933],"lat":[46.61962032735662,46.63779607778395,46.66847521185328,46.68097541915874,46.66278533886117,46.63210939028203,46.61962032735662]}]],[[{"lng":[-85.85275495085678,-85.888615409732,-85.88389884651345,-85.8432867045133,-85.80741528644802,-85.81216696346648,-85.85275495085678],"lat":[46.47877024249624,46.49694268009211,46.52760805881359,46.540097836878,46.52191115135884,46.49124894476912,46.47877024249624]}]],[[{"lng":[-85.83854597751959,-85.87445255723898,-85.86972281897933,-85.82905128527139,-85.79313372602276,-85.79789867387098,-85.83854597751959],"lat":[46.57076565288604,46.58894686888998,46.61962032735662,46.63210939028203,46.613913870478,46.58324360067098,46.57076565288604]}]],[[{"lng":[-85.80741528644802,-85.8432867045133,-85.83854597751959,-85.79789867387098,-85.76201631499251,-85.76679219443102,-85.80741528644802],"lat":[46.52191115135884,46.540097836878,46.57076565288604,46.58324360067098,46.56504263735179,46.53437801313879,46.52191115135884]}]],[[{"lng":[-85.79313372602276,-85.82905128527139,-85.82429730773624,-85.78359051639768,-85.7476619960987,-85.7524512220097,-85.79313372602276],"lat":[46.613913870478,46.63210939028203,46.66278533886117,46.67526256833798,46.65705271467685,46.62637997453889,46.613913870478]}]],[[{"lng":[-85.77633065003357,-85.81216696346648,-85.80741528644802,-85.76679219443102,-85.73094497877223,-85.73573175120711,-85.77633065003357],"lat":[46.47305678579589,46.49124894476912,46.52191115135884,46.53437801313879,46.51617160229586,46.48551259060267,46.47305678579589]}]],[[{"lng":[-85.76201631499251,-85.79789867387098,-85.79313372602276,-85.7524512220097,-85.71655794081025,-85.72135807976149,-85.76201631499251],"lat":[46.56504263735179,46.58324360067098,46.613913870478,46.62637997453889,46.6081647034683,46.57749764519991,46.56504263735179]}]],[[{"lng":[-85.74529197278882,-85.78109323849608,-85.77633065003357,-85.73573175120711,-85.69991962173306,-85.7047172486987,-85.74529197278882],"lat":[46.4242025193204,46.44240015568697,46.47305678579589,46.48551259060267,46.46730072822719,46.43664729608294,46.4242025193204]}]],[[{"lng":[-85.73094497877223,-85.76679219443102,-85.76201631499251,-85.72135807976149,-85.68549998038218,-85.69031099376673,-85.73094497877223],"lat":[46.51617160229586,46.53437801313879,46.56504263735179,46.57749764519991,46.55927695264087,46.52861554303031,46.51617160229586]}]],[[{"lng":[-85.71655794081025,-85.7524512220097,-85.7476619960987,-85.70694425299183,-85.67104006807944,-85.67586452376482,-85.71655794081025],"lat":[46.6081647034683,46.62637997453889,46.65705271467685,46.66950696151351,46.65127735266519,46.62060784389011,46.6081647034683]}]],[[{"lng":[-85.69991962173306,-85.73573175120711,-85.73094497877223,-85.69031099376673,-85.65448801904411,-85.65930986838363,-85.69991962173306],"lat":[46.46730072822719,46.48551259060267,46.51617160229586,46.52861554303031,46.51038942490418,46.47973363084363,46.46730072822719]}]],[[{"lng":[-85.68549998038218,-85.72135807976149,-85.71655794081025,-85.67586452376482,-85.63999555928588,-85.6448308707257,-85.68549998038218],"lat":[46.55927695264087,46.57749764519991,46.6081647034683,46.62060784389011,46.60237283969438,46.5717090158145,46.55927695264087]}]],[[{"lng":[-85.65448801904411,-85.69031099376673,-85.68549998038218,-85.6448308707257,-85.60899706938807,-85.61384319809146,-85.65448801904411],"lat":[46.51038942490418,46.52861554303031,46.55927695264087,46.5717090158145,46.55346861212205,46.52281043989208,46.51038942490418]}]],[[{"lng":[-85.63999555928588,-85.67586452376482,-85.67104006807944,-85.63031143060631,-85.59443161976473,-85.59929128649387,-85.63999555928588],"lat":[46.60237283969438,46.62060784389011,46.65127735266519,46.66370861211049,46.64545926628261,46.61479301176288,46.60237283969438]}]],[[{"lng":[-85.62352196126996,-85.65930986838363,-85.65448801904411,-85.61384319809146,-85.57804450271915,-85.58290141032356,-85.62352196126996],"lat":[46.46150208307181,46.47973363084363,46.51038942490418,46.52281043989208,46.50456463255417,46.47391207883316,46.46150208307181]}]],[[{"lng":[-85.60899706938807,-85.6448308707257,-85.63999555928588,-85.59929128649387,-85.56344667729063,-85.56831714247586,-85.60899706938807],"lat":[46.55346861212205,46.5717090158145,46.60237283969438,46.61479301176288,46.59653829261433,46.56587772594347,46.55346861212205]}]],[[{"lng":[-85.57804450271915,-85.61384319809146,-85.60899706938807,-85.56831714247586,-85.53250767760653,-85.53738890287327,-85.57804450271915],"lat":[46.50456463255417,46.52281043989208,46.55346861212205,46.56587772594347,46.54761762925478,46.51696271715438,46.50456463255417]}]],[[{"lng":[-85.56344667729063,-85.59929128649387,-85.59443161976473,-85.55369214534018,-85.51783674713698,-85.52273160605031,-85.56344667729063],"lat":[46.59653829261433,46.61479301176288,46.64545926628261,46.6578675336461,46.63959846907726,46.60893549167571,46.59653829261433]}]],[[{"lng":[-85.54713776385653,-85.58290141032356,-85.57804450271915,-85.53738890287327,-85.50161452514978,-85.5065064722515,-85.54713776385653],"lat":[46.45566086370158,46.47391207883316,46.50456463255417,46.51696271715438,46.49869723870687,46.46804794800302,46.45566086370158]}]],[[{"lng":[-85.53250767760653,-85.56831714247586,-85.56344667729063,-85.52273160605031,-85.48691139056154,-85.49181699062059,-85.53250767760653],"lat":[46.54761762925478,46.56587772594347,46.59653829261433,46.60893549167571,46.59066107577751,46.56000378910672,46.54761762925478]}]],[[{"lng":[-85.51783674713698,-85.55369214534018,-85.54880806595901,-85.50803335139275,-85.47216718317196,-85.47708649318805,-85.51783674713698],"lat":[46.63959846907726,46.6578675336461,46.68853623519485,46.70093258419737,46.68264914416932,46.65198373972895,46.63959846907726]}]],[[{"lng":[-85.50161452514978,-85.53738890287327,-85.53250767760653,-85.49181699062059,-85.45603190052996,-85.46094820347662,-85.50161452514978],"lat":[46.49869723870687,46.51696271715438,46.54761762925478,46.56000378910672,46.54172401758961,46.51107238833823,46.49869723870687]}]],[[{"lng":[-85.48691139056154,-85.52273160605031,-85.51783674713698,-85.47708649318805,-85.44125554607398,-85.44618557818329,-85.48691139056154],"lat":[46.59066107577751,46.60893549167571,46.63959846907726,46.65198373972895,46.6336949746885,46.60303529723819,46.59066107577751]}]],[[{"lng":[-85.47216718317196,-85.50803335139275,-85.5031248018679,-85.46231480863881,-85.42643788950005,-85.43138170812225,-85.47216718317196],"lat":[46.68264914416932,46.70093258419737,46.73160374918319,46.74398816611257,46.72569032051157,46.69502247270571,46.68264914416932]}]],[[{"lng":[-85.47076712460193,-85.5065064722515,-85.50161452514978,-85.46094820347662,-85.42519818158449,-85.43012514928849,-85.47076712460193],"lat":[46.44977708357882,46.46804794800302,46.49869723870687,46.51107238833823,46.4927872569137,46.46214125187517,46.44977708357882]}]],[[{"lng":[-85.45603190052996,-85.49181699062059,-85.48691139056154,-85.44618557818329,-85.41038979473117,-85.41533051066419,-85.45603190052996],"lat":[46.54172401758961,46.56000378910672,46.59066107577751,46.60303529723819,46.58474120282417,46.55408721891469,46.54172401758961]}]],[[{"lng":[-85.44125554607398,-85.47708649318805,-85.47216718317196,-85.43138170812225,-85.3955400484939,-85.40049457003963,-85.44125554607398],"lat":[46.6336949746885,46.65198373972895,46.68264914416932,46.69502247270571,46.67671932851582,46.64605724405894,46.6336949746885]}]],[[{"lng":[-85.42519818158449,-85.46094820347662,-85.45603190052996,-85.41533051066419,-85.37956983354638,-85.38452119516171,-85.42519818158449],"lat":[46.4927872569137,46.51107238833823,46.54172401758961,46.55408721891469,46.53578779076747,46.50513946705495,46.4927872569137]}]],[[{"lng":[-85.41038979473117,-85.44618557818329,-85.44125554607398,-85.40049457003963,-85.3646881123483,-85.36965329853693,-85.41038979473117],"lat":[46.58474120282417,46.60303529723819,46.6336949746885,46.64605724405894,46.62774879684689,46.59709244215098,46.58474120282417]}]],[[{"lng":[-85.3955400484939,-85.43138170812225,-85.42643788950005,-85.38561715494585,-85.3497648020317,-85.35474387052844,-85.3955400484939],"lat":[46.67671932851582,46.69502247270571,46.72569032051157,46.73805169317068,46.71973413974947,46.68906963204086,46.67671932851582]}]],[[{"lng":[-85.37956983354638,-85.41533051066419,-85.41038979473117,-85.36965329853693,-85.3338819853268,-85.33885779800599,-85.37956983354638],"lat":[46.53578779076747,46.55408721891469,46.58474120282417,46.59709244215098,46.57877868748542,46.54812802906865,46.53578779076747]}]]],null,"Existing Vegetation Height",{"interactive":true,"className":"","stroke":true,"color":"#BDBDC3","weight":1,"opacity":1,"fill":true,"fillColor":["#429A3C","#429A3C","#61B154","#429A3C","#61B154","#61B154","#61B154","#57AE4D","#84BE75","#57AE4D","#61B154","#94C587","#61B154","#84BE75","#ADD2A0","#94C587","#73B763","#61B154","#73B763","#7CBB6C","#E3D3AC","#6AB45B","#D7EDF7","#61B154","#7CBB6C","#D7EDF7","#73B763","#61B154","#008269","#57AE4D","#DAE9D4","#D7EDF7","#7CBB6C"],"fillOpacity":1,"smoothFactor":1,"noClip":false},null,null,["Height: Tree Height = 23 meters","Height: Tree Height = 23 meters","Height: Tree Height = 19 meters","Height: Tree Height = 23 meters","Height: Tree Height = 19 meters","Height: Tree Height = 19 meters","Height: Tree Height = 19 meters","Height: Tree Height = 20 meters","Height: Tree Height = 15 meters","Height: Tree Height = 20 meters","Height: Tree Height = 19 meters","Height: Tree Height = 13 meters","Height: Tree Height = 19 meters","Height: Tree Height = 15 meters","Height: Tree Height = 10 meters","Height: Tree Height = 13 meters","Height: Tree Height = 17 meters","Height: Tree Height = 19 meters","Height: Tree Height = 17 meters","Height: Tree Height = 16 meters","Height: Shrub Height = 0.7 meter","Height: Tree Height = 18 meters","Height: Open Water","Height: Tree Height = 19 meters","Height: Tree Height = 16 meters","Height: Open Water","Height: Tree Height = 17 meters","Height: Tree Height = 19 meters","Height: Herb Height = 0.7 meter","Height: Tree Height = 20 meters","Height: Tree Height = 4 meters","Height: Open Water","Height: Tree Height = 16 meters"],{"interactive":false,"permanent":false,"direction":"auto","opacity":1,"offset":[0,0],"textsize":"15px","textOnly":false,"style":{"font-weight":"normal","padding":"3px 8px"},"className":"","sticky":true},{"color":"#666","weight":2,"fillOpacity":1,"bringToFront":true}]},{"method":"addLayersControl","args":[[],["Existing Vegetation Type","Existing Vegetation Cover","Existing Vegetation Height"],{"collapsed":false,"autoZIndex":true,"position":"topright"}]},{"method":"hideGroup","args":["Existing Vegetation Cover"]},{"method":"hideGroup","args":["Existing Vegetation Cover"]},{"method":"hideGroup","args":["Existing Vegetation Height"]}],"fitBounds":[46.4242025193204,-85.96507699447235,46.74398816611257,-85.3338819853268,[]],"limits":{"lat":[46.4242025193204,46.74398816611257],"lng":[-85.96507699447235,-85.3338819853268]}},"evals":[],"jsHooks":[]}</script>
+</div>
+</div>
+<p><br></p>
+<section id="top-existing-vegetation-types" class="level3">
+<h3 class="anchored" data-anchor-id="top-existing-vegetation-types">Top Existing Vegetation Types</h3>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="present_files/figure-html/evt chart-1.png" class="img-fluid figure-img" style="width:100.0%"></p>
+</figure>
+</div>
+</div>
+</div>
+<p><br></p>
+</section>
+<section id="existing-vegetation-cover" class="level3">
+<h3 class="anchored" data-anchor-id="existing-vegetation-cover">Existing Vegetation Cover</h3>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="present_files/figure-html/evc chart-1.png" class="img-fluid figure-img" style="width:100.0%"></p>
+</figure>
+</div>
+</div>
+</div>
+<p><br></p>
+</section>
+<section id="existing-vegetation-height" class="level3">
+<h3 class="anchored" data-anchor-id="existing-vegetation-height">Existing Vegetation Height</h3>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="present_files/figure-html/evh chart-1.png" class="img-fluid figure-img" style="width:100.0%"></p>
+</figure>
+</div>
+</div>
+</div>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
+        }
+        return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

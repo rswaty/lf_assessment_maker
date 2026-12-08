@@ -1,0 +1,9 @@
+1637,106,0,138,255,Boreal Acidic Peatland Systems
+1620,255,140,140,255,Boreal Jack Pine-Black Spruce Forest-Pine Barrens
+1623,147,194,114,255,Boreal White Spruce-Fir-Hardwood Forest-Inland
+1628,153,66,0,255,Laurentian Pine-Oak Barrens
+1639,232,189,255,255,Laurentian-Acadian Alkaline Conifer-Hardwood Swamp
+1614,76,230,0,255,Laurentian-Acadian Northern Hardwoods Forest-Hemlock
+1615,76,230,150,255,Laurentian-Acadian Northern Hardwoods Forest-Hemlock
+1622,255,191,191,255,Laurentian-Acadian Northern Pine(-Oak) Forest
+1625,208,255,99,255,Laurentian-Acadian Pine-Hemlock-Hardwood Forest

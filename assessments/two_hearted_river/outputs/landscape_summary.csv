@@ -1,0 +1,17 @@
+metric,value
+total_acres,133358
+n_bps,16
+top_bps,Boreal Acidic Peatland Systems
+top_bps_pct,36.9
+top_evt,Laurentian-Acadian Northern Hardwoods Forest
+top_evt_pct,26.5
+mean_fri_years,686
+developed_pct,2.9
+agriculture_pct,0
+tree_pct,88.6
+shrub_pct,3
+herb_pct,5
+closed_canopy_pct,55.8
+open_sparse_canopy_pct,32.8
+bps_version,LF2020_BPS
+veg_version,LF2025_EVT

@@ -1,0 +1,21 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+
+# Large / generated assessment artifacts
+assessments/*/inputs/landfire_data.*
+assessments/*/outputs/*.tif
+assessments/*/outputs/*.tfw
+assessments/*/outputs/*.aux.xml
+assessments/*/outputs/*.vat.dbf
+assessments/*/outputs/qgis/*.tif
+assessments/*/docs/
+assessments/*/aoi/
+assessments/*/_quarto/
+assessments/*/.quarto/
+assessments/**/assessments/
+
+# Keep AOI uploads and metadata
+!assessments/*/aoi.zip
+!assessments/*/meta.yml

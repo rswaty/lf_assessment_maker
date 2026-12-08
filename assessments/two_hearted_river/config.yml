@@ -1,0 +1,5 @@
+landscape_name: Two Hearted River Watershed
+aoi_shp: aoi/boundary.shp
+hexes_gpkg: outputs/landfire_hexes.gpkg
+outputs_dir: outputs
+inputs_dir: inputs

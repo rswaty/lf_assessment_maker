@@ -1,0 +1,186 @@
+---
+title: "Vegetation Departure"
+---
+
+```{r}
+#| label: setup
+#| message: false
+#| warning: false
+#| include: false
+library(scales)
+library(tidyverse)
+library(DT)
+library(sf)
+library(leaflet)
+library(leaflet.providers)
+
+if (file.exists("_config.R")) source("_config.R")
+if (file.exists("_theme.R")) source("_theme.R")
+
+bps_list <- read_csv(file.path(outputs_dir, "bps_aoi_attributes.csv"), show_col_types = FALSE) |>
+  filter(BPS_NAME != "Open Water") |>
+  slice_max(REL_PERCENT, n = 10, with_ties = FALSE) |>
+  select(BPS_MODEL, BPS_NAME, REL_PERCENT)
+
+clean_vdep <- read_csv(file.path(outputs_dir, "clean_vdep.csv"), show_col_types = FALSE) |>
+  filter(model_code %in% bps_list$BPS_MODEL)
+
+scls_descriptions <- read_csv(file.path(inputs_dir, "scls_descriptions.csv"), show_col_types = FALSE) |>
+  unite(model_label, c("StratumID", "ClassLabelID"), remove = FALSE)
+
+is_water_hex <- function(bps_name, evt_name, fri = NULL) {
+  bps_water <- !is.na(bps_name) & grepl("water", bps_name, ignore.case = TRUE)
+  evt_water <- !is.na(evt_name) & grepl("water", evt_name, ignore.case = TRUE)
+  fri_water <- !is.null(fri) & !is.na(fri) & fri == -9999
+  bps_water | evt_water | fri_water
+}
+```
+
+### LANDFIRE Vegetation Departure (VDep)
+
+LANDFIRE's [Vegetation Departure](https://www.landfire.gov/vegetation/vdep){target="blank"} product shows how far current conditions are from the historical reference (0 = similar; 100 = highly departed). Hexes that are mostly water are left uncolored.
+
+```{r}
+#| label: vdep-map
+#| echo: false
+#| message: false
+#| warning: false
+
+if (!file.exists(hexes_gpkg)) {
+  cat("Hex map not available yet.\n")
+} else {
+  hexs_vdep <- st_read(hexes_gpkg, quiet = TRUE) |>
+    st_transform(4326) |>
+    mutate(
+      vdep_value = if_else(
+        is_water_hex(bps_name, evt_name, fri_allfir),
+        NA_real_,
+        vdep_value
+      )
+    )
+
+  pal <- colorNumeric(
+    palette = c("#2c7bb6", "#abd9e9", "#ffffbf", "#fdae61", "#d7191c"),
+    domain = hexs_vdep$vdep_value,
+    na.color = "#9eb3c0"
+  )
+  bbox <- st_bbox(hexs_vdep)
+
+  leaflet(hexs_vdep) %>%
+    addProviderTiles(providers$Esri.WorldTopoMap) %>%
+    fitBounds(bbox[["xmin"]], bbox[["ymin"]], bbox[["xmax"]], bbox[["ymax"]]) %>%
+    addPolygons(
+      fillColor = ~pal(vdep_value),
+      color = "#BDBDC3",
+      weight = 1,
+      fillOpacity = 0.9,
+      label = ~ifelse(
+        is.na(vdep_value),
+        "Water / no VDep",
+        paste0("VDep: ", vdep_value)
+      )
+    ) %>%
+    addLegend(
+      pal = pal,
+      values = ~vdep_value,
+      title = "VDep",
+      opacity = 0.9
+    )
+}
+```
+
+### Succession classes within Biophysical Settings
+
+Using LANDFIRE Biophysical Settings and succession-class amounts from SClass, compare reference vs current structure within each BpS.
+
+> SClass characterizes current vegetation relative to the successional states defined for each Biophysical Setting. [Read more](https://www.landfire.gov/vegetation/sclass){target="blank"}.
+
+```{r}
+#| label: sclass chart
+#| echo: false
+#| message: false
+#| warning: false
+#| fig.width: 14
+#| fig.height: 22
+#| out-width: "100%"
+
+vdep_chart_df <- clean_vdep %>%
+  select(bps_name, ref_label, current_percent, ref_percent, model_code) %>%
+  pivot_longer(
+    cols = c(ref_percent, current_percent),
+    names_to = "ref_cur",
+    values_to = "percent"
+  ) %>%
+  left_join(
+    bps_list %>% transmute(model_code = BPS_MODEL, REL_PERCENT),
+    by = "model_code"
+  ) %>%
+  mutate(
+    rel_pct_str = percent(coalesce(REL_PERCENT, 0) / 100, accuracy = 1),
+    facet_label = sprintf("%s (%s,\u00A0%s)", bps_name, model_code, rel_pct_str),
+    ref_label = factor(
+      ref_label,
+      levels = c("Developed", "Agriculture", "UE", "UN", "E", "D", "C", "B", "A")
+    )
+  )
+
+ggplot(vdep_chart_df, aes(fill = factor(ref_cur), y = percent, x = ref_label)) +
+  geom_col(width = 0.78, position = position_dodge(width = 0.82)) +
+  coord_flip() +
+  scale_x_discrete(limits = levels(vdep_chart_df$ref_label)) +
+  labs(
+    title = "Succession Classes past and present",
+    subtitle = "Top BpSs selected for illustration",
+    caption = "Data from landfire.gov",
+    x = "",
+    y = "Percent"
+  ) +
+  theme_lf_facet() +
+  theme(plot.title.position = "plot", legend.position = "top") +
+  scale_fill_manual(
+    values = c(current_percent = lf_colors$present, ref_percent = lf_colors$past),
+    name = NULL,
+    labels = c(current_percent = "Present", ref_percent = "Past")
+  ) +
+  facet_wrap(~ facet_label, nrow = 5, labeller = label_wrap_gen(width = 28)) +
+  scale_y_continuous(labels = comma)
+```
+
+## Succession Class Descriptions
+
+```{r}
+#| label: sclass descriptions
+#| echo: false
+#| message: false
+#| warning: false
+
+for_scl_table <- clean_vdep %>%
+  left_join(scls_descriptions, by = "model_label") %>%
+  filter(if_all(everything(), ~ !is.na(.x))) %>%
+  distinct(Description, .keep_all = TRUE) %>%
+  select(-1) %>%
+  select(bps_name, model_code, ref_label, StateClassID, Description) %>%
+  rename(
+    "Biophysical Setting" = bps_name,
+    "Class" = ref_label,
+    "Model Code" = model_code,
+    "Class Label" = StateClassID
+  )
+
+datatable(
+  for_scl_table,
+  options = list(
+    columnDefs = list(list(
+      targets = 3,
+      render = JS(
+        "function(data, type, row, meta) {
+          return type === 'display' && data.length > 50 ?
+            '<span title=\"' + data + '\">' + data.substr(0, 50) + '...</span>' : data;
+        }"
+      )
+    )),
+    autoWidth = TRUE,
+    lengthMenu = list(c(5, 10, -1), c("5", "10", "All"))
+  )
+)
+```

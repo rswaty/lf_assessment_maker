@@ -1,0 +1,10 @@
+7302,171,255,138,255,Laurentian-Acadian Northern Hardwoods Forest
+9056,186,163,119,255,Boreal-Laurentian Conifer Acidic Swamp and Treed Poor Fen
+7481,50,137,168,255,Laurentian-Acadian Alkaline Conifer-Hardwood Swamp
+9112,174,245,224,255,Laurentian Jack Pine-Red Pine Forest
+7366,0,92,0,255,Laurentian-Acadian Pine-Hemlock Forest
+9817,255,105,46,255,Northern & Central Ruderal Meadow
+9055,186,163,119,255,Boreal-Laurentian Bog
+7299,1,1,1,255,Developed-Roads
+7241,0,92,0,255,Laurentian-Acadian Pine-Hemlock-Hardwood Forest
+9118,255,92,38,255,Laurentian-Acadian Freshwater Marsh
