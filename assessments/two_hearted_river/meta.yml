@@ -1,5 +1,5 @@
-landscape_name: "Two Hearted River Watershed"
-slug: two_hearted_river
-huc10: "0402020103"
-source: "Michigan EGLE Watershed Boundary - 10 Digit"
+landscape_name: Two Hearted River Watershed
+slug: two_hearted
+huc10: '0402020103'
+source: Michigan EGLE Watershed Boundary - 10 Digit
 contact: rswaty@tnc.org

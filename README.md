@@ -27,8 +27,12 @@ Rscript R/run_assessment.R \
   --skip-download
 ```
 
-Rendered site: `assessments/two_hearted_river/docs/index.html`  
-Data zip (also linked from the Data page): `assessments/two_hearted_river/downloads/assessment_data.zip`
+Rendered site (local): `assessments/two_hearted_river/docs/index.html`  
+Published Pages site: `docs/<slug>/` (e.g. `docs/two_hearted/`) →  
+`https://rswaty.github.io/lf_assessment_maker/two_hearted/`  
+Hub: `https://rswaty.github.io/lf_assessment_maker/`  
+Data zip (also linked from the Data page): `assessments/two_hearted_river/downloads/assessment_data.zip`  
+Set `slug:` in `meta.yml` (or `--slug`) for the URL path.
 
 GIS / Quarto-only:
 

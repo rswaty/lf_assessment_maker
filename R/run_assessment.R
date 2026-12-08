@@ -113,6 +113,16 @@ if (isTRUE(opts$render)) {
       stop("quarto render failed", call. = FALSE)
     }
     message("Rendered site in ", file.path(outdir, "docs"))
+
+    # Publish under docs/<slug>/ for GitHub Pages
+    # (https://<user>.github.io/<repo>/<slug>/)
+    pub <- publish_assessment_pages(
+      outdir,
+      repo_root = root,
+      slug = opts$slug,
+      landscape_name = opts$name
+    )
+    message("Published under docs/", pub$slug, "/")
   }
 } else {
   message("Skipping render (--no-render). Quarto files staged in ", outdir)
