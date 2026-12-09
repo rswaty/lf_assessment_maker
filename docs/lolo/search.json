@@ -1,0 +1,149 @@
+[
+  {
+    "objectID": "past.html",
+    "href": "past.html",
+    "title": "Historical Ecosystems and Fire Return Intervals",
+    "section": "",
+    "text": "LANDFIRE’s Biophysical Settings (BpSs) are the source data for the maps and charts below.\n\nBpS models represent the vegetation system that may have been dominant on the landscape prior to Euro-American settlement. These models are based on a combination of the current environment and an approximation of the historical disturbance regime. Read more.\n\nCheck out this 3-minute tutorial for a quick refresher on the basics of Biophysical Settings Models.\nUse this page as a starting point to explore the most prevalent BpSs for your analysis area. In addition to the charts and maps, the historical disturbance data can be directly accessed using this site."
+  },
+  {
+    "objectID": "past.html#most-prevalent-historical-ecosystems-and-fire-return-interval-map",
+    "href": "past.html#most-prevalent-historical-ecosystems-and-fire-return-interval-map",
+    "title": "Historical Ecosystems and Fire Return Intervals",
+    "section": "Most prevalent historical ecosystems and fire return interval map",
+    "text": "Most prevalent historical ecosystems and fire return interval map\nIn the map below we present the most dominant historical ecosystems and historical fire return intervals per 10k acre hexagon. The LANDFIRE datasets are developed and delivered at 30M resolution. This hexagon approach gives estimate for quick review.\nMap tips:\n\nHover over hexagon to get label of selected layer\nIf you have multiple layers selected in top-right layer control box, the top one will be displayed.\nColors of Existing Vegetation Cover and Height charts below match those of the map\nNoData values in the Fire Return Interval layer typically indicate an “Open Water” underlying BpS, or barren ground.\n\n\n\n\n\n\n\nBiophysical Settings with minor representation removed from map and chart below for clarity"
+  },
+  {
+    "objectID": "past.html#historical-fire-regimes",
+    "href": "past.html#historical-fire-regimes",
+    "title": "Historical Ecosystems and Fire Return Intervals",
+    "section": "Historical Fire Regimes",
+    "text": "Historical Fire Regimes"
+  },
+  {
+    "objectID": "past.html#historical-fire-regimes-split-out-by-fire-type",
+    "href": "past.html#historical-fire-regimes-split-out-by-fire-type",
+    "title": "Historical Ecosystems and Fire Return Intervals",
+    "section": "Historical fire regimes split out by fire type",
+    "text": "Historical fire regimes split out by fire type"
+  },
+  {
+    "objectID": "past.html#associated-biophysical-settings-descriptions",
+    "href": "past.html#associated-biophysical-settings-descriptions",
+    "title": "Historical Ecosystems and Fire Return Intervals",
+    "section": "Associated Biophysical Settings descriptions",
+    "text": "Associated Biophysical Settings descriptions\nBelow you will find a list of Biophysical Settings (BpS) in the map and chart linked to their descriptions. Note:\n\nThere may be multiple BpS names listed. If so, this is because your landscape spans multiple LANDFIRE Map Zones and has multiple ‘variants’ for those BPSs.\n\nThe names below are followed by a number in parentheses. The first 5-digit number is the BPS Code. The following numbers reprent the Map Zones. For example, “13020_65_66” is ‘Laurentian-Acadian Northern Hardwoods forest’ BpS (13020) in Map Zones 65 and 66 (may or may not occur in this landscape).\nThe map below will help orient you to the Map Zones for your general landscape (just a halo-not exact analysis area).\n\n\n\n\n\n\n\n\n\nClicking link will initiate a download of a Microsoft Word file. If you have any issues with this please contact LANDFIRE.\n\n\nMiddle Rocky Mountain Montane Douglas-fir Forest and Woodland (11660_9_10_19) - 3%Northern Rocky Mountain Dry-Mesic Montane Mixed Conifer Forest-Grand Fir (10453_10_19) - 5%Northern Rocky Mountain Dry-Mesic Montane Mixed Conifer Forest-Larch (10452_10_19) - 11%Northern Rocky Mountain Dry-Mesic Montane Mixed Conifer Forest-Ponderosa Pine-Douglas-fir (10451_10_19) - 30%Northern Rocky Mountain Mesic Montane Mixed Conifer Forest (10470_10_19) - 4%Northern Rocky Mountain Ponderosa Pine Woodland and Savanna (10530_10_19) - 5%Northern Rocky Mountain Subalpine Woodland and Parkland (10460_10_19_20) - 6%Rocky Mountain Montane Riparian Systems (11590_10_19) - 4%Rocky Mountain Subalpine Dry-Mesic Spruce-Fir Forest and Woodland (10550_10_19) - 3%Rocky Mountain Subalpine Mesic-Wet Spruce-Fir Forest and Woodland (10560_10_19) - 24%"
+  },
+  {
+    "objectID": "departure.html",
+    "href": "departure.html",
+    "title": "Vegetation Departure",
+    "section": "",
+    "text": "LANDFIRE’s Vegetation Departure product shows how far current conditions are from the historical reference (0 = similar; 100 = highly departed). Hexes that are mostly water are left uncolored."
+  },
+  {
+    "objectID": "departure.html#succession-class-descriptions",
+    "href": "departure.html#succession-class-descriptions",
+    "title": "Vegetation Departure",
+    "section": "Succession Class Descriptions",
+    "text": "Succession Class Descriptions"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "LANDFIRE-Powered Landscape Assessment",
+    "section": "",
+    "text": "Lolo National Forest — historical ecosystems, current vegetation, and departure using LANDFIRE products."
+  },
+  {
+    "objectID": "index.html#at-a-glance",
+    "href": "index.html#at-a-glance",
+    "title": "LANDFIRE-Powered Landscape Assessment",
+    "section": "At a glance",
+    "text": "At a glance\n\n\nArea2,634,362 ac\n\n\nTop historical BpS23.9%Northern Rocky Mountain Dry-Mesic Montane Mixed Conifer Forest-Ponderosa Pine-Douglas-fir\n\n\nTop current EVT34.1%Northern Rocky Mountain Dry-Mesic Montane Mixed Conifer Forest\n\n\nMean FRI82 yrarea-weighted\n\n\nConverted land0.2% / 0.1%Developed · Agriculture (EVT)\n\n\nLifeform84% / 12.1% / 2.4%Tree · shrub · herb\n\n\n\nProducts: LF2020_BPS (historical) · LF2025_EVT / EVC / EVH / SClass / VDep (current)"
+  },
+  {
+    "objectID": "index.html#goals",
+    "href": "index.html#goals",
+    "title": "LANDFIRE-Powered Landscape Assessment",
+    "section": "Goals",
+    "text": "Goals\n\n\nWe will use LANDFIRE products to:\n\nCharacterize and map past and present ecosystem conditions.\nExplore historical disturbance patterns.\nSummarize patterns of change and management opportunities.\n\n\nHow to use this assessment\n\nPast — historical BpS and fire-return intervals\n\nPresent — EVT, cover, and height\n\nDeparture — VDep hex map and succession-class charts\n\nData — download AOI + products as a zip\n\nToggle dark / light theme in the upper right · About · Randy Swaty\n\n\n\n\n\n\nPixel Painting by Leo Barch, inspired by Robin Holmes (watercyclecolors.com)."
+  },
+  {
+    "objectID": "index.html#location-of-this-assessment",
+    "href": "index.html#location-of-this-assessment",
+    "title": "LANDFIRE-Powered Landscape Assessment",
+    "section": "Location of this assessment",
+    "text": "Location of this assessment\n\n\n\n\n\n\nGreen line: watershed boundary. TNC properties are a dark grey line with a thicker white casing."
+  },
+  {
+    "objectID": "present.html",
+    "href": "present.html",
+    "title": "Present: Current Ecosystem Conditions",
+    "section": "",
+    "text": "LANDFIRE’s Existing Vegetation Type, Cover and Height datasets describe vegetation conditions.\nRead more about LANDFIRE Vegetation Products"
+  },
+  {
+    "objectID": "present.html#map-of-prevalent-existing-vegetation-types-height-and-cover",
+    "href": "present.html#map-of-prevalent-existing-vegetation-types-height-and-cover",
+    "title": "Present: Current Ecosystem Conditions",
+    "section": "Map of prevalent existing vegetation types, height and cover",
+    "text": "Map of prevalent existing vegetation types, height and cover\nIn the map below we present the most dominant Existing Vegetation Types, Height and Cover classes per 10k acre hexagon. The map is followed by charts.\nThe LANDFIRE datasets are developed and delivered at 30M resolution. This hexagon approach gives estimate for quick review.\nMap tips:\n\nHover over hexagon to get label of selected layer\nIf you have multiple layers selected in top-right layer control box, the top one will be displayed.\nColors of Existing Vegetation Cover and Height charts below match those of the map\n\n\n\n\n\n\n\n\n\nTop Existing Vegetation Types\n\n\n\n\n\n\n\n\n\n\n\n\nExisting Vegetation Cover\n\n\n\n\n\n\n\n\n\n\n\n\nExisting Vegetation Height"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About this Project",
+    "section": "",
+    "text": "LANDFIRE (Landscape Fire and Resource Management Planning Tools) is a shared program between the U.S. Department of Agriculture Forest Service Fire and Aviation branch and the U.S. Department of the Interior. LANDFIRE provides 25+ national landscape-scale geo-spatial products, 950 vegetation models, and a suite of tools that support all-lands planning, management, and operations. Included in the product suite are current and historic conditions including ecosystem dynamic models that can be used for conservation, fire planning, and landscape management decisions.\nThe Nature Conservancy (TNC) is a Major Partner in the LANDFIRE Program supported by a cooperative agreement through USDA Forest Service. TNC’s LANDFIRE Team works closely with the LANDFIRE Business Leads, program staff, and other partners to provide support to LANDFIRE and the user community by:\n\nHelping users understand the strengths, weaknesses, and appropriate uses of LANDFIRE products.\nLocating, obtaining, and using geospatial data, tools, and models for fire and natural resource management, planning, and implementation.\nIdentifying and comparing management priorities, evaluating threats to ecosystems, and exploring outcomes under alternative management scenarios.\n\n\nTNC’s LANDFIRE Team is advancing conservation outcomes through collaborative ecosystem science by supporting LANDFIRE users as they locate, obtain and apply the diverse suite of LANDFIRE products and data.\n\nCreated by TNC Ecologist, Randy Swaty, this preliminary landscape assessment leverages LANDFIRE’s unique geospatial products to advance beneficial outcomes for the wildland fire and natural resource communities. The central data in each project are created and managed by the cooperative inter-agency/inter-organizational LANDFIRE program.\nThese charts, maps, and graphs are based on current LANDFIRE products, and provide a starting point for further analysis. All maps, input datasets and further assistance can be obtained by contacting the author, Randy Swaty.\nSubstantial code contributions for GIS data processing by Myles Walimaa."
+  },
+  {
+    "objectID": "about.html#landfire-the-nature-conservancy",
+    "href": "about.html#landfire-the-nature-conservancy",
+    "title": "About this Project",
+    "section": "",
+    "text": "LANDFIRE (Landscape Fire and Resource Management Planning Tools) is a shared program between the U.S. Department of Agriculture Forest Service Fire and Aviation branch and the U.S. Department of the Interior. LANDFIRE provides 25+ national landscape-scale geo-spatial products, 950 vegetation models, and a suite of tools that support all-lands planning, management, and operations. Included in the product suite are current and historic conditions including ecosystem dynamic models that can be used for conservation, fire planning, and landscape management decisions.\nThe Nature Conservancy (TNC) is a Major Partner in the LANDFIRE Program supported by a cooperative agreement through USDA Forest Service. TNC’s LANDFIRE Team works closely with the LANDFIRE Business Leads, program staff, and other partners to provide support to LANDFIRE and the user community by:\n\nHelping users understand the strengths, weaknesses, and appropriate uses of LANDFIRE products.\nLocating, obtaining, and using geospatial data, tools, and models for fire and natural resource management, planning, and implementation.\nIdentifying and comparing management priorities, evaluating threats to ecosystems, and exploring outcomes under alternative management scenarios.\n\n\nTNC’s LANDFIRE Team is advancing conservation outcomes through collaborative ecosystem science by supporting LANDFIRE users as they locate, obtain and apply the diverse suite of LANDFIRE products and data.\n\nCreated by TNC Ecologist, Randy Swaty, this preliminary landscape assessment leverages LANDFIRE’s unique geospatial products to advance beneficial outcomes for the wildland fire and natural resource communities. The central data in each project are created and managed by the cooperative inter-agency/inter-organizational LANDFIRE program.\nThese charts, maps, and graphs are based on current LANDFIRE products, and provide a starting point for further analysis. All maps, input datasets and further assistance can be obtained by contacting the author, Randy Swaty.\nSubstantial code contributions for GIS data processing by Myles Walimaa."
+  },
+  {
+    "objectID": "about.html#biophysical-settings-products",
+    "href": "about.html#biophysical-settings-products",
+    "title": "About this Project",
+    "section": "Biophysical Settings Products",
+    "text": "Biophysical Settings Products\nA Biophysical Setting (BpS) is a concept that represents the vegetation that may have been dominant on the landscape prior to European colonization of North America and is based on both the current biophysical environment and an approximation of the historical disturbance regime.\n\nLANDFIRE collaborated with experts around the country to create a description and model for every BpS in the US. Find BpS descriptions for your area here.\nCheck out the vegetation modeling website to learn how to integrate BpS into your work.\nRead Blankenship et al. (2021) to learn how the models and descriptions were developed.\n\n\n\n\nWatch on YouTube if the embed does not load."
+  },
+  {
+    "objectID": "about.html#vegetation-products",
+    "href": "about.html#vegetation-products",
+    "title": "About this Project",
+    "section": "Vegetation Products",
+    "text": "Vegetation Products\nLANDFIRE (LF) existing vegetation layers describe the following elements: Existing Vegetation Type (EVT), Existing Vegetation Canopy Cover (EVC), and Existing Vegetation Height (EVH). These layers are created using predictive landscape models based on extensive field-referenced data, satellite imagery and biophysical gradient layers using classification and regression trees.\n\nResources\n\nExisting Vegetation Cover\nExisting Vegetation Height\nExisting Vegetation Type\n\n\n\n\nWatch on YouTube if the embed does not load."
+  },
+  {
+    "objectID": "about.html#questions-landfire-is-here-to-help",
+    "href": "about.html#questions-landfire-is-here-to-help",
+    "title": "About this Project",
+    "section": "Questions? LANDFIRE is here to help",
+    "text": "Questions? LANDFIRE is here to help\n\nGet in touch with TNC Ecologist, Randy Swaty, (Landscape assessment creator and TNC Ecologist)\nAsk the LANDFIRE Helpdesk\nSearch (& subscribe to) the LANDFIRE YouTube Channel (see tutorials, Office Hours, quick demonstrations)\nSee how others are putting LANDFIRE products to work\nJoin the LANDFIRE Newsletter 2-min read\nCheck out our other LANDFIRE-Powered Assessments Hub"
+  },
+  {
+    "objectID": "data.html",
+    "href": "data.html",
+    "title": "Data",
+    "section": "",
+    "text": "Letter-size maps using the same legend plan as the QGIS map kit: top 10 + light-grey Other for EVT / BpS / SClass, and binned classes for cover and height. Page orientation is chosen from the AOI shape (landscape 11×8.5 in or portrait 8.5×11 in). Scale bar and source note sit in a footer band. No VDep map.\n\n\n\n\n\nExisting Vegetation Type\n\n\nDownload PNG · Download PDF\n\n\n\n\n\n\nHistorical Vegetation (BpS)\n\n\nDownload PNG · Download PDF\n\n\n\n\n\n\nSuccession Classes\n\n\nDownload PNG · Download PDF\n\n\n\n\n\n\nVegetation Cover\n\n\nDownload PNG · Download PDF\n\n\n\n\n\n\nVegetation Height\n\n\nDownload PNG · Download PDF"
+  },
+  {
+    "objectID": "data.html#print-ready-maps",
+    "href": "data.html#print-ready-maps",
+    "title": "Data",
+    "section": "",
+    "text": "Letter-size maps using the same legend plan as the QGIS map kit: top 10 + light-grey Other for EVT / BpS / SClass, and binned classes for cover and height. Page orientation is chosen from the AOI shape (landscape 11×8.5 in or portrait 8.5×11 in). Scale bar and source note sit in a footer band. No VDep map.\n\n\n\n\n\nExisting Vegetation Type\n\n\nDownload PNG · Download PDF\n\n\n\n\n\n\nHistorical Vegetation (BpS)\n\n\nDownload PNG · Download PDF\n\n\n\n\n\n\nSuccession Classes\n\n\nDownload PNG · Download PDF\n\n\n\n\n\n\nVegetation Cover\n\n\nDownload PNG · Download PDF\n\n\n\n\n\n\nVegetation Height\n\n\nDownload PNG · Download PDF"
+  },
+  {
+    "objectID": "data.html#download-assessment-products",
+    "href": "data.html#download-assessment-products",
+    "title": "Data",
+    "section": "Download assessment products",
+    "text": "Download assessment products\nThis page packages the AOI and LANDFIRE-derived products for Lolo National Forest into a single zip file.\nDownload assessment_data.zip (59.9 MB)\n\nWhat’s in the zip\n\n\n\n\n\n\n\nPath\nContents\n\n\n\n\naoi/\nAssessment boundary shapefile (boundary.*)\n\n\noutputs/\nClipped LANDFIRE rasters (LF2020 BpS; LF2025 EVT/EVC/EVH/SClass/VDep), attribute CSVs, hex grid, succession-class table (clean_vdep.csv), and landscape_summary.csv\n\n\noutputs/qgis/\nCategorical map GeoTIFFs + matching .qml styles for QGIS (top-10 EVT/BpS/SClass + grey Other; binned EVC/EVH). See QGIS_README.txt. No VDep map layer.\n\n\noutputs/maps/\nPrint-ready PNG (300 dpi) and PDF maps with the same legends\n\n\nconfig.yml / meta.yml\nLandscape name and assessment metadata\n\n\n\nProducts are derived from LANDFIRE and intended as a starting point for further analysis. See About for program context and contacts."
+  }
+]

@@ -1,0 +1,10 @@
+7045,0,51,0,255,Northern Rocky Mountain Dry-Mesic Montane Mixed Conifer Forest
+7050,163,240,219,255,Rocky Mountain Lodgepole Pine Forest
+7047,96,255,71,255,Northern Rocky Mountain Mesic Montane Mixed Conifer Forest
+7056,236,252,204,255,Rocky Mountain Subalpine Mesic-Wet Spruce-Fir Forest and Woodland
+7106,117,87,61,255,Northern Rocky Mountain Montane-Foothill Deciduous Shrubland
+7166,0,51,0,255,Middle Rocky Mountain Montane Douglas-fir Forest and Woodland
+7055,236,252,204,255,Rocky Mountain Subalpine Dry-Mesic Spruce-Fir Forest and Woodland
+7169,128,97,69,255,Northern Rocky Mountain Subalpine Deciduous Shrubland
+7053,214,255,181,255,Northern Rocky Mountain Ponderosa Pine Woodland and Savanna
+7046,191,255,233,255,Northern Rocky Mountain Subalpine Woodland and Parkland

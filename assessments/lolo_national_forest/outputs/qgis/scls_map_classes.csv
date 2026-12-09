@@ -1,0 +1,12 @@
+"value","source_value","label","color","acres","rel_percent"
+1,3,"C — Succession Class C","#C9DEAB",1121898,42.6
+2,4,"D — Succession Class D","#FFF8A6",445374,16.9
+3,1,"A — Succession Class A","#A16333",411902,15.6
+4,2,"B — Succession Class B","#38A800",372111,14.1
+5,5,"E — Succession Class E","#004A4D",218702,8.3
+6,132,"Barren or Sparse — Barren or Sparse","#BFBFBF",22449,0.9
+7,6,"UN — Uncharacteristic Native Vegetation Cover/Structure/Composition","#A00000",19625,0.7
+8,111,"Water — Water","#0000FF",7862,0.3
+9,120,"Developed — Developed","#84008A",7151,0.3
+10,7,"UE — Uncharacteristic Exotic Vegetation","#FF0000",5157,0.2
+11,NA,"Other","#D0D0D0",2127,0.1

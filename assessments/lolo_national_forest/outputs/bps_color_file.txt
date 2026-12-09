@@ -1,0 +1,22 @@
+485,214,112,0,255,Middle Rocky Mountain Montane Douglas-fir Forest and Woodland
+449,214,112,0,255,Middle Rocky Mountain Montane Douglas-fir Forest and Woodland
+419,230,5,8,255,Northern Rocky Mountain Dry-Mesic Montane Mixed Conifer Forest-Grand Fir
+458,230,5,8,255,Northern Rocky Mountain Dry-Mesic Montane Mixed Conifer Forest-Grand Fir
+418,150,36,181,255,Northern Rocky Mountain Dry-Mesic Montane Mixed Conifer Forest-Larch
+457,150,36,181,255,Northern Rocky Mountain Dry-Mesic Montane Mixed Conifer Forest-Larch
+417,200,209,255,255,Northern Rocky Mountain Dry-Mesic Montane Mixed Conifer Forest-Ponderosa Pine-Douglas-fir
+456,200,209,255,255,Northern Rocky Mountain Dry-Mesic Montane Mixed Conifer Forest-Ponderosa Pine-Douglas-fir
+475,171,205,102,255,Northern Rocky Mountain Lower Montane-Foothill-Valley Grassland
+440,171,205,102,255,Northern Rocky Mountain Lower Montane-Foothill-Valley Grassland
+421,95,147,229,255,Northern Rocky Mountain Mesic Montane Mixed Conifer Forest
+460,95,147,229,255,Northern Rocky Mountain Mesic Montane Mixed Conifer Forest
+463,168,85,0,255,Northern Rocky Mountain Ponderosa Pine Woodland and Savanna
+423,168,85,0,255,Northern Rocky Mountain Ponderosa Pine Woodland and Savanna
+459,255,170,0,255,Northern Rocky Mountain Subalpine Woodland and Parkland
+420,255,170,0,255,Northern Rocky Mountain Subalpine Woodland and Parkland
+446,123,124,93,255,Rocky Mountain Montane Riparian Systems
+482,123,124,93,255,Rocky Mountain Montane Riparian Systems
+464,211,255,190,255,Rocky Mountain Subalpine Dry-Mesic Spruce-Fir Forest and Woodland
+424,211,255,190,255,Rocky Mountain Subalpine Dry-Mesic Spruce-Fir Forest and Woodland
+425,56,168,0,255,Rocky Mountain Subalpine Mesic-Wet Spruce-Fir Forest and Woodland
+465,56,168,0,255,Rocky Mountain Subalpine Mesic-Wet Spruce-Fir Forest and Woodland

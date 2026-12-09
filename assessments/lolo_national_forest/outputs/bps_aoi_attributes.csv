@@ -1,0 +1,66 @@
+"","VALUE","Freq","BPS_CODE","ZONE","BPS_MODEL","BPS_NAME","GROUPVEG","FRI_REPLAC","FRI_MIXED","FRI_SURFAC","FRI_ALLFIR","PRC_REPLAC","PRC_MIXED","PRC_SURFAC","FRG_NEW","R","G","B","RED","GREEN","BLUE","ACRES","REL_PERCENT"
+"1",417,2836390,10451,10,"10451_10_19","Northern Rocky Mountain Dry-Mesic Montane Mixed Conifer Forest-Ponderosa Pine-Douglas-fir","Conifer",148,51,39,19,13,38,49,"I-C",200,209,255,0.784314,0.819608,1,630798,23.9
+"2",425,1919733,10560,10,"10560_10_19","Rocky Mountain Subalpine Mesic-Wet Spruce-Fir Forest and Woodland","Conifer",181,-9999,-9999,181,100,-9999,-9999,"IV-B",56,168,0,0.219608,0.658824,0,426938,16.2
+"3",465,942382,10560,19,"10560_10_19","Rocky Mountain Subalpine Mesic-Wet Spruce-Fir Forest and Woodland","Conifer",181,-9999,-9999,181,100,-9999,-9999,"IV-B",56,168,0,0.219608,0.658824,0,209581,8
+"4",418,881852,10452,10,"10452_10_19","Northern Rocky Mountain Dry-Mesic Montane Mixed Conifer Forest-Larch","Conifer",202,69,137,37,19,54,27,"III-A",150,36,181,0.588235,0.141176,0.709804,196119,7.4
+"5",456,774285,10451,19,"10451_10_19","Northern Rocky Mountain Dry-Mesic Montane Mixed Conifer Forest-Ponderosa Pine-Douglas-fir","Conifer",148,51,39,19,13,38,49,"I-C",200,209,255,0.784314,0.819608,1,172197,6.5
+"6",419,603969,10453,10,"10453_10_19","Northern Rocky Mountain Dry-Mesic Montane Mixed Conifer Forest-Grand Fir","Conifer",223,106,-9999,72,32,68,-9999,"III-A",230,5,8,0.901961,0.019608,0.031373,134319,5.1
+"7",459,594456,10460,19,"10460_10_19_20","Northern Rocky Mountain Subalpine Woodland and Parkland","Conifer",401,340,-9999,184,46,54,-9999,"III-B",255,170,0,1,0.666667,0,132204,5
+"8",463,568154,10530,19,"10530_10_19","Northern Rocky Mountain Ponderosa Pine Woodland and Savanna","Conifer",354,56,17,13,4,23,73,"I-B",168,85,0,0.658824,0.333333,0,126354,4.8
+"9",421,413576,10470,10,"10470_10_19","Northern Rocky Mountain Mesic Montane Mixed Conifer Forest","Conifer",186,139,-9999,80,43,57,-9999,"III-A",95,147,229,0.372549,0.576471,0.898039,91977,3.5
+"10",457,413671,10452,19,"10452_10_19","Northern Rocky Mountain Dry-Mesic Montane Mixed Conifer Forest-Larch","Conifer",202,69,137,37,19,54,27,"III-A",150,36,181,0.588235,0.141176,0.709804,91998,3.5
+"11",446,310482,11590,10,"11590_10_19","Rocky Mountain Montane Riparian Systems","Riparian",100,101,-9999,50,50,50,-9999,"III-A",123,124,93,0.482353,0.486275,0.364706,69050,2.6
+"12",485,304381,11660,19,"11660_9_10_19","Middle Rocky Mountain Montane Douglas-fir Forest and Woodland","Conifer",112,54,106,27,24,50,26,"I-C",214,112,0,0.839216,0.439216,0,67693,2.6
+"13",464,251510,10550,19,"10550_10_19","Rocky Mountain Subalpine Dry-Mesic Spruce-Fir Forest and Woodland","Conifer",205,412,-9999,137,67,33,-9999,"IV-B",211,255,190,0.827451,1,0.745098,55934,2.1
+"14",482,213364,11590,19,"11590_10_19","Rocky Mountain Montane Riparian Systems","Riparian",100,101,-9999,50,50,50,-9999,"III-A",123,124,93,0.482353,0.486275,0.364706,47451,1.8
+"15",420,146065,10460,10,"10460_10_19_20","Northern Rocky Mountain Subalpine Woodland and Parkland","Conifer",401,340,-9999,184,46,54,-9999,"III-B",255,170,0,1,0.666667,0,32484,1.2
+"16",449,89312,11660,10,"11660_9_10_19","Middle Rocky Mountain Montane Douglas-fir Forest and Woodland","Conifer",112,54,106,27,24,50,26,"I-C",214,112,0,0.839216,0.439216,0,19863,0.8
+"17",475,90454,11390,19,"11390_10_19","Northern Rocky Mountain Lower Montane-Foothill-Valley Grassland","Grassland",17,-9999,-9999,17,100,-9999,-9999,"II-C",171,205,102,0.670588,0.803922,0.4,20116,0.8
+"18",424,83945,10550,10,"10550_10_19","Rocky Mountain Subalpine Dry-Mesic Spruce-Fir Forest and Woodland","Conifer",205,412,-9999,137,67,33,-9999,"IV-B",211,255,190,0.827451,1,0.745098,18669,0.7
+"19",423,74513,10530,10,"10530_10_19","Northern Rocky Mountain Ponderosa Pine Woodland and Savanna","Conifer",354,56,17,13,4,23,73,"I-B",168,85,0,0.658824,0.333333,0,16571,0.6
+"20",440,43212,11390,10,"11390_10_19","Northern Rocky Mountain Lower Montane-Foothill-Valley Grassland","Grassland",17,-9999,-9999,17,100,-9999,-9999,"II-C",171,205,102,0.670588,0.803922,0.4,9610,0.4
+"21",483,48983,11600,19,"11600_10_19","Rocky Mountain Subalpine/Upper Montane Riparian Systems","Riparian",201,133,-9999,80,40,60,-9999,"III-A",49,165,167,0.192157,0.647059,0.654902,10894,0.4
+"22",11,35352,11,0,"0","Open Water","Open Water",-9999,-9999,-9999,-9999,-9999,-9999,-9999,"-9999",0,0,255,0,0,1,7862,0.3
+"23",31,28768,31,0,"0","Barren-Rock/Sand/Clay","Barren-Rock/Sand/Clay",-9999,-9999,-9999,-9999,-9999,-9999,-9999,"-9999",191,191,191,0.74902,0.74902,0.74902,6398,0.2
+"24",470,28300,11060,19,"11060_10_19","Northern Rocky Mountain Montane-Foothill Deciduous Shrubland","Shrubland",100,446,-9999,82,82,18,-9999,"IV-A",137,68,80,0.537255,0.266667,0.313725,6294,0.2
+"25",445,15570,11540,10,"11540_10_19","Inter-Mountain Basins Montane Riparian Systems","Riparian",173,-9999,-9999,173,100,-9999,-9999,"IV-B",154,156,117,0.603922,0.611765,0.458824,3463,0.1
+"26",447,10574,11600,10,"11600_10_19","Rocky Mountain Subalpine/Upper Montane Riparian Systems","Riparian",201,133,-9999,80,40,60,-9999,"III-A",49,165,167,0.192157,0.647059,0.654902,2352,0.1
+"27",448,10058,11610,10,"11610_9_10_19","Northern Rocky Mountain Conifer Swamp","Conifer",386,-9999,-9999,386,100,-9999,-9999,"V-A",68,79,137,0.266667,0.309804,0.537255,2237,0.1
+"28",458,13625,10453,19,"10453_10_19","Northern Rocky Mountain Dry-Mesic Montane Mixed Conifer Forest-Grand Fir","Conifer",223,106,-9999,72,32,68,-9999,"III-A",230,5,8,0.901961,0.019608,0.031373,3030,0.1
+"29",473,14458,11250,19,"11250_1_7_8_9_10_19","Inter-Mountain Basins Big Sagebrush Steppe","Shrubland",59,-9999,-9999,59,100,-9999,-9999,"IV-A",255,115,223,1,0.45098,0.87451,3215,0.1
+"30",474,6891,11260,19,"11260_1_7_8_9_10_19","Inter-Mountain Basins Montane Sagebrush Steppe","Shrubland",31,-9999,-9999,31,100,-9999,-9999,"II-C",230,0,169,0.901961,0,0.662745,1533,0.1
+"31",479,15418,11450,19,"11450_9_10_19","Rocky Mountain Subalpine-Montane Mesic Meadow","Grassland",40,160,-9999,32,80,20,-9999,"II-C",0,197,255,0,0.772549,1,3429,0.1
+"32",484,12296,11610,19,"11610_9_10_19","Northern Rocky Mountain Conifer Swamp","Conifer",386,-9999,-9999,386,100,-9999,-9999,"V-A",68,79,137,0.266667,0.309804,0.537255,2735,0.1
+"33",486,10361,11662,19,"11662_19","Middle Rocky Mountain Montane Douglas-fir Forest and Woodland-Fire-maintained Savanna","Conifer",202,151,23,18,9,12,79,"I-C",255,120,0,1,0.470588,0,2304,0.1
+"34",12,58,12,0,"0","Perennial Ice/Snow","Perennial Ice/Snow",-9999,-9999,-9999,-9999,-9999,-9999,-9999,"-9999",159,161,240,0.623529,0.631373,0.941176,13,0
+"35",414,62,10010,10,"10010","Inter-Mountain Basins Sparsely Vegetated Systems","Sparse",-9999,-9999,-9999,-9999,-9999,-9999,-9999,"-9999",255,255,190,1,1,0.745098,14,0
+"36",415,52,10060,10,"10060","Rocky Mountain Alpine/Montane Sparsely Vegetated Systems","Sparse",-9999,-9999,-9999,-9999,-9999,-9999,-9999,"-9999",78,78,78,0.305882,0.305882,0.305882,12,0
+"37",416,188,10110,10,"10110_6_10_12_17_18_19","Rocky Mountain Aspen Forest and Woodland","Hardwood",68,57,-9999,31,46,54,-9999,"I-C",255,255,115,1,1,0.45098,42,0
+"38",422,2059,10472,10,"10472_10_19","Northern Rocky Mountain Mesic Montane Mixed Conifer Forest-Cedar Groves","Conifer",374,1990,-9999,315,84,16,-9999,"V-A",18,144,84,0.070588,0.564706,0.329412,458,0
+"39",428,55,10700,10,"10700_10_19_28","Rocky Mountain Alpine Dwarf-Shrubland","Shrubland",228,-9999,-9999,228,100,-9999,-9999,"V-A",19,118,92,0.07451,0.462745,0.360784,12,0
+"40",429,1,10790,10,"10790_6_9_10_12_16_17_18","Great Basin Xeric Mixed Sagebrush Shrubland","Shrubland",94,831,-9999,84,90,10,-9999,"IV-A",57,194,207,0.223529,0.760784,0.811765,0,0
+"41",430,25,10800,10,"10800_10_19","Inter-Mountain Basins Big Sagebrush Shrubland","Shrubland",80,-9999,-9999,80,100,-9999,-9999,"IV-A",255,190,232,1,0.745098,0.909804,6,0
+"42",431,2557,11060,10,"11060_10_19","Northern Rocky Mountain Montane-Foothill Deciduous Shrubland","Shrubland",100,446,-9999,82,82,18,-9999,"IV-A",137,68,80,0.537255,0.266667,0.313725,569,0
+"43",433,1956,11230,10,"11230_10_18","Columbia Plateau Steppe and Grassland","Grassland",50,-9999,-9999,50,100,-9999,-9999,"IV-A",235,218,234,0.921569,0.854902,0.917647,435,0
+"44",434,3804,11240,10,"11240_10_12_17_18_19_21","Columbia Plateau Low Sagebrush Steppe","Shrubland",201,-9999,-9999,201,100,-9999,-9999,"V-A",132,140,173,0.517647,0.54902,0.678431,846,0
+"45",435,3300,11250,10,"11250_1_7_8_9_10_19","Inter-Mountain Basins Big Sagebrush Steppe","Shrubland",59,-9999,-9999,59,100,-9999,-9999,"IV-A",255,115,223,1,0.45098,0.87451,734,0
+"46",436,3586,11260,10,"11260_1_7_8_9_10_19","Inter-Mountain Basins Montane Sagebrush Steppe","Shrubland",31,-9999,-9999,31,100,-9999,-9999,"II-C",230,0,169,0.901961,0,0.662745,798,0
+"47",441,1337,11400,10,"11400_10_19","Northern Rocky Mountain Subalpine-Upper Montane Grassland","Grassland",146,-9999,-9999,146,100,-9999,-9999,"IV-B",167,205,195,0.654902,0.803922,0.764706,297,0
+"48",443,161,11450,10,"11450_9_10_19","Rocky Mountain Subalpine-Montane Mesic Meadow","Grassland",40,160,-9999,32,80,20,-9999,"II-C",0,197,255,0,0.772549,1,36,0
+"49",450,9,11670,10,"11670_10_19","Rocky Mountain Poor-Site Lodgepole Pine Forest","Conifer",335,2500,-9999,295,88,12,-9999,"V-A",85,255,0,0.333333,1,0,2,0
+"50",451,172,10010,19,"10010","Inter-Mountain Basins Sparsely Vegetated Systems","Sparse",-9999,-9999,-9999,-9999,-9999,-9999,-9999,"-9999",255,255,190,1,1,0.745098,38,0
+"51",452,5152,10060,19,"10060","Rocky Mountain Alpine/Montane Sparsely Vegetated Systems","Sparse",-9999,-9999,-9999,-9999,-9999,-9999,-9999,"-9999",78,78,78,0.305882,0.305882,0.305882,1146,0
+"52",453,209,10090,19,"10090_19","Northwestern Great Plains Aspen Forest and Parkland","Hardwood",83,396,-9999,69,83,17,-9999,"IV-A",11,202,170,0.043137,0.792157,0.666667,46,0
+"53",454,2359,10110,19,"10110_6_10_12_17_18_19","Rocky Mountain Aspen Forest and Woodland","Hardwood",68,57,-9999,31,46,54,-9999,"I-C",255,255,115,1,1,0.45098,525,0
+"54",460,5187,10470,19,"10470_10_19","Northern Rocky Mountain Mesic Montane Mixed Conifer Forest","Conifer",186,139,-9999,80,43,57,-9999,"III-A",95,147,229,0.372549,0.576471,0.898039,1154,0
+"55",461,1747,10472,19,"10472_10_19","Northern Rocky Mountain Mesic Montane Mixed Conifer Forest-Cedar Groves","Conifer",374,1990,-9999,315,84,16,-9999,"V-A",18,144,84,0.070588,0.564706,0.329412,389,0
+"56",462,1631,10490,19,"10490_19_20_21_23_28_29","Rocky Mountain Foothill Limber Pine-Juniper Woodland","Conifer",385,-9999,-9999,385,100,-9999,-9999,"V-A",102,205,171,0.4,0.803922,0.670588,363,0
+"57",466,7,10620,19,"10620_10_19_21_29_31","Inter-Mountain Basins Curl-leaf Mountain Mahogany Woodland and Shrubland","Shrubland",286,151,232,69,24,46,30,"III-A",191,19,230,0.74902,0.07451,0.901961,2,0
+"58",467,6,10700,19,"10700_10_19_28","Rocky Mountain Alpine Dwarf-Shrubland","Shrubland",228,-9999,-9999,228,100,-9999,-9999,"V-A",19,118,92,0.07451,0.462745,0.360784,1,0
+"59",468,632,10800,19,"10800_10_19","Inter-Mountain Basins Big Sagebrush Shrubland","Shrubland",80,-9999,-9999,80,100,-9999,-9999,"IV-A",255,190,232,1,0.745098,0.909804,141,0
+"60",471,6,11150,19,"11150_10_19","Inter-Mountain Basins Juniper Savanna","Conifer",824,438,560,189,23,43,34,"III-B",137,112,68,0.537255,0.439216,0.266667,1,0
+"61",472,12,11240,19,"11240_10_12_17_18_19_21","Columbia Plateau Low Sagebrush Steppe","Shrubland",201,-9999,-9999,201,100,-9999,-9999,"V-A",132,140,173,0.517647,0.54902,0.678431,3,0
+"62",476,708,11400,19,"11400_10_19","Northern Rocky Mountain Subalpine-Upper Montane Grassland","Grassland",146,-9999,-9999,146,100,-9999,-9999,"IV-B",167,205,195,0.654902,0.803922,0.764706,157,0
+"63",478,52,11440,19,"11440_12_16_19_28","Rocky Mountain Alpine Turf","Grassland",207,-9999,-9999,207,100,-9999,-9999,"V-A",93,43,29,0.364706,0.168627,0.113725,12,0
+"64",480,407,11530,19,"11530_6_10_12_13_17_18_19_21","Inter-Mountain Basins Greasewood Flat","Shrubland",1024,-9999,-9999,1024,100,-9999,-9999,"V-B",225,225,225,0.882353,0.882353,0.882353,91,0
+"65",487,1562,11670,19,"11670_10_19","Rocky Mountain Poor-Site Lodgepole Pine Forest","Conifer",335,2500,-9999,295,88,12,-9999,"V-A",85,255,0,0.333333,1,0,347,0

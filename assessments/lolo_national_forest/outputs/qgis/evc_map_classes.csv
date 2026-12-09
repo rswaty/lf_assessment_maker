@@ -1,0 +1,10 @@
+"value","label","color","acres","rel_percent"
+1,"Open Water","#0070FF",7862,0.3
+2,"Developed","#8A8A8A",7150,0.2
+3,"Agriculture","#E6C35C",520,0
+4,"Herb cover","#C5E17A",68793,2.8
+5,"Shrub cover","#B08968",317239,11.8
+6,"Tree cover ≤40%","#C8E6C9",898699,34.3
+7,"Tree cover 41–60%","#66BB6A",1021022,38.8
+8,"Tree cover >60%","#1B5E20",291287,11
+9,"Other","#D0D0D0",21787,0.8
