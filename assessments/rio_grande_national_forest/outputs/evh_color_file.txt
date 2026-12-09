@@ -1,0 +1,78 @@
+11,215,237,247,255,Open Water
+12,245,245,245,255,Snow/Ice
+13,145,186,136,255,Developed-Upland Deciduous Forest
+14,106,141,121,255,Developed-Upland Evergreen Forest
+15,84,112,99,255,Developed-Upland Mixed Forest
+16,116,155,148,255,Developed-Upland Herbaceous
+17,187,174,140,255,Developed-Upland Shrubland
+22,153,153,153,255,Developed - Low Intensity
+23,102,102,102,255,Developed - Medium Intensity
+24,51,51,51,255,Developed - High Intensity
+25,0,0,0,255,Developed-Roads
+31,192,180,176,255,Barren
+32,204,204,204,255,Quarries-Strip Mines-Gravel Pits-Well and Wind Pads
+63,214,210,77,255,NASS-Row Crop-Close Grown Crop
+65,214,210,77,255,NASS-Close Grown Crop
+100,126,106,128,255,Sparse Vegetation Canopy
+101,228,239,224,255,Tree Height = 1 meter
+102,225,237,220,255,Tree Height = 2 meters
+103,221,235,216,255,Tree Height = 3 meters
+104,218,233,212,255,Tree Height = 4 meters
+105,214,231,207,255,Tree Height = 5 meters
+106,206,227,198,255,Tree Height = 6 meters
+107,198,223,188,255,Tree Height = 7 meters
+108,189,218,179,255,Tree Height = 8 meters
+109,181,214,169,255,Tree Height = 9 meters
+110,173,210,160,255,Tree Height = 10 meters
+111,165,206,152,255,Tree Height = 11 meters
+112,156,201,143,255,Tree Height = 12 meters
+113,148,197,135,255,Tree Height = 13 meters
+114,140,194,126,255,Tree Height = 14 meters
+115,132,190,117,255,Tree Height = 15 meters
+116,124,187,108,255,Tree Height = 16 meters
+117,115,183,99,255,Tree Height = 17 meters
+118,106,180,91,255,Tree Height = 18 meters
+119,97,177,84,255,Tree Height = 19 meters
+120,87,174,77,255,Tree Height = 20 meters
+121,78,171,70,255,Tree Height = 21 meters
+122,71,164,64,255,Tree Height = 22 meters
+123,66,154,60,255,Tree Height = 23 meters
+124,62,143,56,255,Tree Height = 24 meters
+125,58,133,52,255,Tree Height = 25 meters
+201,239,228,204,255,Shrub Height = 0.1 meter
+202,237,225,198,255,Shrub Height = 0.2 meter
+203,235,222,193,255,Shrub Height = 0.3 meter
+204,233,220,187,255,Shrub Height = 0.4 meter
+205,231,217,182,255,Shrub Height = 0.5 meter
+206,229,214,177,255,Shrub Height = 0.6 meter
+207,227,211,172,255,Shrub Height = 0.7 meter
+208,225,209,166,255,Shrub Height = 0.8 meter
+209,224,206,161,255,Shrub Height = 0.9 meter
+210,222,204,156,255,Shrub Height = 1 meter
+211,220,201,151,255,Shrub Height = 1.1 meters
+212,216,197,145,255,Shrub Height = 1.2 meters
+213,201,183,135,255,Shrub Height = 1.3 meters
+214,186,170,125,255,Shrub Height = 1.4 meters
+215,171,156,115,255,Shrub Height = 1.5 meters
+216,159,142,106,255,Shrub Height = 1.6 meters
+217,150,128,98,255,Shrub Height = 1.7 meters
+218,140,115,90,255,Shrub Height = 1.8 meters
+219,130,101,82,255,Shrub Height = 1.9 meters
+220,121,92,70,255,Shrub Height = 2.0 meters
+221,112,79,58,255,Shrub Height = 2.1 meters
+222,104,68,46,255,Shrub Height = 2.2 meters
+223,95,59,36,255,Shrub Height = 2.3 meters
+224,89,55,34,255,Shrub Height = 2.4 meters
+225,82,51,31,255,Shrub Height = 2.5 meters
+226,75,47,29,255,Shrub Height = 2.6 meters
+227,69,42,26,255,Shrub Height = 2.7 meters
+228,62,38,24,255,Shrub Height = 2.8 meters
+229,56,34,21,255,Shrub Height = 2.9 meters
+230,49,30,19,255,Shrub Height >= 3.0 meters
+301,204,230,225,255,Herb Height = 0.1 meter
+302,170,213,205,255,Herb Height = 0.2 meter
+303,136,197,185,255,Herb Height = 0.3 meter
+304,102,180,165,255,Herb Height = 0.4 meter
+305,68,163,145,255,Herb Height = 0.5 meter
+306,37,147,125,255,Herb Height = 0.6 meter
+307,0,130,105,255,Herb Height = 0.7 meter

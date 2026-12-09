@@ -1,0 +1,12 @@
+1157,230,230,0,255,Inter-Mountain Basins Aspen-Mixed Conifer Forest and Woodland
+1170,230,0,169,255,Inter-Mountain Basins Montane Sagebrush Steppe
+1172,185,174,211,255,Inter-Mountain Basins Semi-Desert Grassland
+1173,130,130,130,255,Rocky Mountain Alpine Fell-Field
+1146,255,255,115,255,Rocky Mountain Aspen Forest and Woodland
+1149,128,251,26,255,Rocky Mountain Lodgepole Pine Forest
+1153,211,255,190,255,Rocky Mountain Subalpine Dry-Mesic Spruce-Fir Forest and Woodland
+1179,49,165,167,255,Rocky Mountain Subalpine/Upper Montane Riparian Systems
+1150,190,210,255,255,Southern Rocky Mountain Dry-Mesic Montane Mixed Conifer Forest and Woodland
+1151,115,149,230,255,Southern Rocky Mountain Mesic Montane Mixed Conifer Forest and Woodland
+1176,167,205,178,255,Southern Rocky Mountain Montane-Subalpine Grassland
+1152,168,56,0,255,Southern Rocky Mountain Ponderosa Pine Woodland

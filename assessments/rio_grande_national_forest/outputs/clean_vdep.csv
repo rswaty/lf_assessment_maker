@@ -1,0 +1,321 @@
+"","model_label","model_code","ref_label","ref_percent","bps_name","current_percent"
+"1","10110_28_A","10110_28","A",7,"Rocky Mountain Aspen Forest and Woodland",33
+"2","10110_28_B","10110_28","B",35,"Rocky Mountain Aspen Forest and Woodland",20
+"3","10110_28_C","10110_28","C",58,"Rocky Mountain Aspen Forest and Woodland",43
+"4","10110_28_D","10110_28","D",NA,"Rocky Mountain Aspen Forest and Woodland",0
+"5","10110_28_E","10110_28","E",NA,"Rocky Mountain Aspen Forest and Woodland",0
+"6","10110_28_Agriculture","10110_28","Agriculture",0,"Rocky Mountain Aspen Forest and Woodland",0
+"7","10110_28_Developed","10110_28","Developed",0,"Rocky Mountain Aspen Forest and Woodland",0
+"8","10110_28_Water","10110_28","Water",0,"Rocky Mountain Aspen Forest and Woodland",0
+"9","10110_28_UN","10110_28","UN",0,"Rocky Mountain Aspen Forest and Woodland",0
+"10","10110_28_UE","10110_28","UE",0,"Rocky Mountain Aspen Forest and Woodland",0
+"11","10160_15_28_A","10160_15_28","A",10,"Colorado Plateau Pinyon-Juniper Woodland",29
+"12","10160_15_28_B","10160_15_28","B",21,"Colorado Plateau Pinyon-Juniper Woodland",1
+"13","10160_15_28_C","10160_15_28","C",25,"Colorado Plateau Pinyon-Juniper Woodland",59
+"14","10160_15_28_D","10160_15_28","D",34,"Colorado Plateau Pinyon-Juniper Woodland",7
+"15","10160_15_28_E","10160_15_28","E",10,"Colorado Plateau Pinyon-Juniper Woodland",0
+"16","10160_15_28_Agriculture","10160_15_28","Agriculture",0,"Colorado Plateau Pinyon-Juniper Woodland",0
+"17","10160_15_28_Developed","10160_15_28","Developed",0,"Colorado Plateau Pinyon-Juniper Woodland",0
+"18","10160_15_28_Water","10160_15_28","Water",0,"Colorado Plateau Pinyon-Juniper Woodland",0
+"19","10160_15_28_UN","10160_15_28","UN",0,"Colorado Plateau Pinyon-Juniper Woodland",0
+"20","10160_15_28_UE","10160_15_28","UE",0,"Colorado Plateau Pinyon-Juniper Woodland",0
+"21","10490_19_20_21_23_28_29_A","10490_19_20_21_23_28_29","A",21,"Rocky Mountain Foothill Limber Pine-Juniper Woodland",54
+"22","10490_19_20_21_23_28_29_B","10490_19_20_21_23_28_29","B",31,"Rocky Mountain Foothill Limber Pine-Juniper Woodland",32
+"23","10490_19_20_21_23_28_29_C","10490_19_20_21_23_28_29","C",48,"Rocky Mountain Foothill Limber Pine-Juniper Woodland",9
+"24","10490_19_20_21_23_28_29_D","10490_19_20_21_23_28_29","D",NA,"Rocky Mountain Foothill Limber Pine-Juniper Woodland",0
+"25","10490_19_20_21_23_28_29_E","10490_19_20_21_23_28_29","E",NA,"Rocky Mountain Foothill Limber Pine-Juniper Woodland",0
+"26","10490_19_20_21_23_28_29_Agriculture","10490_19_20_21_23_28_29","Agriculture",0,"Rocky Mountain Foothill Limber Pine-Juniper Woodland",0
+"27","10490_19_20_21_23_28_29_Developed","10490_19_20_21_23_28_29","Developed",0,"Rocky Mountain Foothill Limber Pine-Juniper Woodland",3
+"28","10490_19_20_21_23_28_29_Water","10490_19_20_21_23_28_29","Water",0,"Rocky Mountain Foothill Limber Pine-Juniper Woodland",0
+"29","10490_19_20_21_23_28_29_UN","10490_19_20_21_23_28_29","UN",0,"Rocky Mountain Foothill Limber Pine-Juniper Woodland",0
+"30","10490_19_20_21_23_28_29_UE","10490_19_20_21_23_28_29","UE",0,"Rocky Mountain Foothill Limber Pine-Juniper Woodland",0
+"31","10500_16_23_28_A","10500_16_23_28","A",19,"Rocky Mountain Lodgepole Pine Forest",8
+"32","10500_16_23_28_B","10500_16_23_28","B",50,"Rocky Mountain Lodgepole Pine Forest",0
+"33","10500_16_23_28_C","10500_16_23_28","C",31,"Rocky Mountain Lodgepole Pine Forest",90
+"34","10500_16_23_28_D","10500_16_23_28","D",NA,"Rocky Mountain Lodgepole Pine Forest",0
+"35","10500_16_23_28_E","10500_16_23_28","E",NA,"Rocky Mountain Lodgepole Pine Forest",0
+"36","10500_16_23_28_Agriculture","10500_16_23_28","Agriculture",0,"Rocky Mountain Lodgepole Pine Forest",0
+"37","10500_16_23_28_Developed","10500_16_23_28","Developed",0,"Rocky Mountain Lodgepole Pine Forest",0
+"38","10500_16_23_28_Water","10500_16_23_28","Water",0,"Rocky Mountain Lodgepole Pine Forest",0
+"39","10500_16_23_28_UN","10500_16_23_28","UN",0,"Rocky Mountain Lodgepole Pine Forest",0
+"40","10500_16_23_28_UE","10500_16_23_28","UE",0,"Rocky Mountain Lodgepole Pine Forest",0
+"41","10510_28_A","10510_28","A",6,"Southern Rocky Mountain Dry-Mesic Montane Mixed Conifer Forest and Woodland",39
+"42","10510_28_B","10510_28","B",3,"Southern Rocky Mountain Dry-Mesic Montane Mixed Conifer Forest and Woodland",9
+"43","10510_28_C","10510_28","C",27,"Southern Rocky Mountain Dry-Mesic Montane Mixed Conifer Forest and Woodland",50
+"44","10510_28_D","10510_28","D",36,"Southern Rocky Mountain Dry-Mesic Montane Mixed Conifer Forest and Woodland",0
+"45","10510_28_E","10510_28","E",28,"Southern Rocky Mountain Dry-Mesic Montane Mixed Conifer Forest and Woodland",0
+"46","10510_28_Agriculture","10510_28","Agriculture",0,"Southern Rocky Mountain Dry-Mesic Montane Mixed Conifer Forest and Woodland",0
+"47","10510_28_Developed","10510_28","Developed",0,"Southern Rocky Mountain Dry-Mesic Montane Mixed Conifer Forest and Woodland",0
+"48","10510_28_Water","10510_28","Water",0,"Southern Rocky Mountain Dry-Mesic Montane Mixed Conifer Forest and Woodland",0
+"49","10510_28_UN","10510_28","UN",0,"Southern Rocky Mountain Dry-Mesic Montane Mixed Conifer Forest and Woodland",0
+"50","10510_28_UE","10510_28","UE",0,"Southern Rocky Mountain Dry-Mesic Montane Mixed Conifer Forest and Woodland",0
+"51","10520_28_A","10520_28","A",8,"Southern Rocky Mountain Mesic Montane Mixed Conifer Forest and Woodland",13
+"52","10520_28_B","10520_28","B",38,"Southern Rocky Mountain Mesic Montane Mixed Conifer Forest and Woodland",65
+"53","10520_28_C","10520_28","C",25,"Southern Rocky Mountain Mesic Montane Mixed Conifer Forest and Woodland",21
+"54","10520_28_D","10520_28","D",14,"Southern Rocky Mountain Mesic Montane Mixed Conifer Forest and Woodland",0
+"55","10520_28_E","10520_28","E",15,"Southern Rocky Mountain Mesic Montane Mixed Conifer Forest and Woodland",0
+"56","10520_28_Agriculture","10520_28","Agriculture",0,"Southern Rocky Mountain Mesic Montane Mixed Conifer Forest and Woodland",0
+"57","10520_28_Developed","10520_28","Developed",0,"Southern Rocky Mountain Mesic Montane Mixed Conifer Forest and Woodland",0
+"58","10520_28_Water","10520_28","Water",0,"Southern Rocky Mountain Mesic Montane Mixed Conifer Forest and Woodland",0
+"59","10520_28_UN","10520_28","UN",0,"Southern Rocky Mountain Mesic Montane Mixed Conifer Forest and Woodland",0
+"60","10520_28_UE","10520_28","UE",0,"Southern Rocky Mountain Mesic Montane Mixed Conifer Forest and Woodland",0
+"61","10540_28_A","10540_28","A",10,"Southern Rocky Mountain Ponderosa Pine Woodland",56
+"62","10540_28_B","10540_28","B",15,"Southern Rocky Mountain Ponderosa Pine Woodland",10
+"63","10540_28_C","10540_28","C",22,"Southern Rocky Mountain Ponderosa Pine Woodland",31
+"64","10540_28_D","10540_28","D",35,"Southern Rocky Mountain Ponderosa Pine Woodland",0
+"65","10540_28_E","10540_28","E",18,"Southern Rocky Mountain Ponderosa Pine Woodland",0
+"66","10540_28_Agriculture","10540_28","Agriculture",0,"Southern Rocky Mountain Ponderosa Pine Woodland",0
+"67","10540_28_Developed","10540_28","Developed",0,"Southern Rocky Mountain Ponderosa Pine Woodland",1
+"68","10540_28_Water","10540_28","Water",0,"Southern Rocky Mountain Ponderosa Pine Woodland",0
+"69","10540_28_UN","10540_28","UN",0,"Southern Rocky Mountain Ponderosa Pine Woodland",0
+"70","10540_28_UE","10540_28","UE",0,"Southern Rocky Mountain Ponderosa Pine Woodland",0
+"71","10550_15_28_A","10550_15_28","A",14,"Rocky Mountain Subalpine Dry-Mesic Spruce-Fir Forest and Woodland",24
+"72","10550_15_28_B","10550_15_28","B",19,"Rocky Mountain Subalpine Dry-Mesic Spruce-Fir Forest and Woodland",2
+"73","10550_15_28_C","10550_15_28","C",18,"Rocky Mountain Subalpine Dry-Mesic Spruce-Fir Forest and Woodland",14
+"74","10550_15_28_D","10550_15_28","D",17,"Rocky Mountain Subalpine Dry-Mesic Spruce-Fir Forest and Woodland",34
+"75","10550_15_28_E","10550_15_28","E",32,"Rocky Mountain Subalpine Dry-Mesic Spruce-Fir Forest and Woodland",22
+"76","10550_15_28_Agriculture","10550_15_28","Agriculture",0,"Rocky Mountain Subalpine Dry-Mesic Spruce-Fir Forest and Woodland",0
+"77","10550_15_28_Developed","10550_15_28","Developed",0,"Rocky Mountain Subalpine Dry-Mesic Spruce-Fir Forest and Woodland",0
+"78","10550_15_28_Water","10550_15_28","Water",0,"Rocky Mountain Subalpine Dry-Mesic Spruce-Fir Forest and Woodland",0
+"79","10550_15_28_UN","10550_15_28","UN",0,"Rocky Mountain Subalpine Dry-Mesic Spruce-Fir Forest and Woodland",0
+"80","10550_15_28_UE","10550_15_28","UE",0,"Rocky Mountain Subalpine Dry-Mesic Spruce-Fir Forest and Woodland",0
+"81","10560_15_28_A","10560_15_28","A",13,"Rocky Mountain Subalpine Mesic-Wet Spruce-Fir Forest and Woodland",56
+"82","10560_15_28_B","10560_15_28","B",19,"Rocky Mountain Subalpine Mesic-Wet Spruce-Fir Forest and Woodland",0
+"83","10560_15_28_C","10560_15_28","C",18,"Rocky Mountain Subalpine Mesic-Wet Spruce-Fir Forest and Woodland",12
+"84","10560_15_28_D","10560_15_28","D",17,"Rocky Mountain Subalpine Mesic-Wet Spruce-Fir Forest and Woodland",25
+"85","10560_15_28_E","10560_15_28","E",33,"Rocky Mountain Subalpine Mesic-Wet Spruce-Fir Forest and Woodland",3
+"86","10560_15_28_Agriculture","10560_15_28","Agriculture",0,"Rocky Mountain Subalpine Mesic-Wet Spruce-Fir Forest and Woodland",0
+"87","10560_15_28_Developed","10560_15_28","Developed",0,"Rocky Mountain Subalpine Mesic-Wet Spruce-Fir Forest and Woodland",0
+"88","10560_15_28_Water","10560_15_28","Water",0,"Rocky Mountain Subalpine Mesic-Wet Spruce-Fir Forest and Woodland",0
+"89","10560_15_28_UN","10560_15_28","UN",0,"Rocky Mountain Subalpine Mesic-Wet Spruce-Fir Forest and Woodland",0
+"90","10560_15_28_UE","10560_15_28","UE",0,"Rocky Mountain Subalpine Mesic-Wet Spruce-Fir Forest and Woodland",0
+"91","10570_28_A","10570_28","A",19,"Rocky Mountain Subalpine-Montane Limber-Bristlecone Pine Woodland",44
+"92","10570_28_B","10570_28","B",35,"Rocky Mountain Subalpine-Montane Limber-Bristlecone Pine Woodland",24
+"93","10570_28_C","10570_28","C",46,"Rocky Mountain Subalpine-Montane Limber-Bristlecone Pine Woodland",28
+"94","10570_28_D","10570_28","D",NA,"Rocky Mountain Subalpine-Montane Limber-Bristlecone Pine Woodland",0
+"95","10570_28_E","10570_28","E",NA,"Rocky Mountain Subalpine-Montane Limber-Bristlecone Pine Woodland",0
+"96","10570_28_Agriculture","10570_28","Agriculture",0,"Rocky Mountain Subalpine-Montane Limber-Bristlecone Pine Woodland",0
+"97","10570_28_Developed","10570_28","Developed",0,"Rocky Mountain Subalpine-Montane Limber-Bristlecone Pine Woodland",0
+"98","10570_28_Water","10570_28","Water",0,"Rocky Mountain Subalpine-Montane Limber-Bristlecone Pine Woodland",0
+"99","10570_28_UN","10570_28","UN",0,"Rocky Mountain Subalpine-Montane Limber-Bristlecone Pine Woodland",2
+"100","10570_28_UE","10570_28","UE",0,"Rocky Mountain Subalpine-Montane Limber-Bristlecone Pine Woodland",0
+"101","10590_24_28_A","10590_24_28","A",10,"Southern Rocky Mountain Pinyon-Juniper Woodland",82
+"102","10590_24_28_B","10590_24_28","B",4,"Southern Rocky Mountain Pinyon-Juniper Woodland",0
+"103","10590_24_28_C","10590_24_28","C",19,"Southern Rocky Mountain Pinyon-Juniper Woodland",13
+"104","10590_24_28_D","10590_24_28","D",67,"Southern Rocky Mountain Pinyon-Juniper Woodland",0
+"105","10590_24_28_E","10590_24_28","E",NA,"Southern Rocky Mountain Pinyon-Juniper Woodland",0
+"106","10590_24_28_Agriculture","10590_24_28","Agriculture",0,"Southern Rocky Mountain Pinyon-Juniper Woodland",0
+"107","10590_24_28_Developed","10590_24_28","Developed",0,"Southern Rocky Mountain Pinyon-Juniper Woodland",1
+"108","10590_24_28_Water","10590_24_28","Water",0,"Southern Rocky Mountain Pinyon-Juniper Woodland",0
+"109","10590_24_28_UN","10590_24_28","UN",0,"Southern Rocky Mountain Pinyon-Juniper Woodland",0
+"110","10590_24_28_UE","10590_24_28","UE",0,"Southern Rocky Mountain Pinyon-Juniper Woodland",0
+"111","10610_22_27_28_A","10610_22_27_28","A",23,"Inter-Mountain Basins Aspen-Mixed Conifer Forest and Woodland",24
+"112","10610_22_27_28_B","10610_22_27_28","B",43,"Inter-Mountain Basins Aspen-Mixed Conifer Forest and Woodland",9
+"113","10610_22_27_28_C","10610_22_27_28","C",7,"Inter-Mountain Basins Aspen-Mixed Conifer Forest and Woodland",25
+"114","10610_22_27_28_D","10610_22_27_28","D",27,"Inter-Mountain Basins Aspen-Mixed Conifer Forest and Woodland",40
+"115","10610_22_27_28_E","10610_22_27_28","E",NA,"Inter-Mountain Basins Aspen-Mixed Conifer Forest and Woodland",0
+"116","10610_22_27_28_Agriculture","10610_22_27_28","Agriculture",0,"Inter-Mountain Basins Aspen-Mixed Conifer Forest and Woodland",0
+"117","10610_22_27_28_Developed","10610_22_27_28","Developed",0,"Inter-Mountain Basins Aspen-Mixed Conifer Forest and Woodland",0
+"118","10610_22_27_28_Water","10610_22_27_28","Water",0,"Inter-Mountain Basins Aspen-Mixed Conifer Forest and Woodland",0
+"119","10610_22_27_28_UN","10610_22_27_28","UN",0,"Inter-Mountain Basins Aspen-Mixed Conifer Forest and Woodland",0
+"120","10610_22_27_28_UE","10610_22_27_28","UE",0,"Inter-Mountain Basins Aspen-Mixed Conifer Forest and Woodland",0
+"121","10700_10_19_28_A","10700_10_19_28","A",13,"Rocky Mountain Alpine Dwarf-Shrubland",51
+"122","10700_10_19_28_B","10700_10_19_28","B",87,"Rocky Mountain Alpine Dwarf-Shrubland",48
+"123","10700_10_19_28_C","10700_10_19_28","C",NA,"Rocky Mountain Alpine Dwarf-Shrubland",0
+"124","10700_10_19_28_D","10700_10_19_28","D",NA,"Rocky Mountain Alpine Dwarf-Shrubland",0
+"125","10700_10_19_28_E","10700_10_19_28","E",NA,"Rocky Mountain Alpine Dwarf-Shrubland",0
+"126","10700_10_19_28_Agriculture","10700_10_19_28","Agriculture",0,"Rocky Mountain Alpine Dwarf-Shrubland",0
+"127","10700_10_19_28_Developed","10700_10_19_28","Developed",0,"Rocky Mountain Alpine Dwarf-Shrubland",0
+"128","10700_10_19_28_Water","10700_10_19_28","Water",0,"Rocky Mountain Alpine Dwarf-Shrubland",0
+"129","10700_10_19_28_UN","10700_10_19_28","UN",0,"Rocky Mountain Alpine Dwarf-Shrubland",0
+"130","10700_10_19_28_UE","10700_10_19_28","UE",0,"Rocky Mountain Alpine Dwarf-Shrubland",0
+"131","10720_28_A","10720_28","A",16,"Wyoming Basins Dwarf Sagebrush Shrubland and Steppe",0
+"132","10720_28_B","10720_28","B",84,"Wyoming Basins Dwarf Sagebrush Shrubland and Steppe",100
+"133","10720_28_C","10720_28","C",NA,"Wyoming Basins Dwarf Sagebrush Shrubland and Steppe",0
+"134","10720_28_D","10720_28","D",NA,"Wyoming Basins Dwarf Sagebrush Shrubland and Steppe",0
+"135","10720_28_E","10720_28","E",NA,"Wyoming Basins Dwarf Sagebrush Shrubland and Steppe",0
+"136","10720_28_Agriculture","10720_28","Agriculture",0,"Wyoming Basins Dwarf Sagebrush Shrubland and Steppe",0
+"137","10720_28_Developed","10720_28","Developed",0,"Wyoming Basins Dwarf Sagebrush Shrubland and Steppe",0
+"138","10720_28_Water","10720_28","Water",0,"Wyoming Basins Dwarf Sagebrush Shrubland and Steppe",0
+"139","10720_28_UN","10720_28","UN",0,"Wyoming Basins Dwarf Sagebrush Shrubland and Steppe",0
+"140","10720_28_UE","10720_28","UE",0,"Wyoming Basins Dwarf Sagebrush Shrubland and Steppe",0
+"141","10801_21_22_28_A","10801_21_22_28","A",19,"Inter-Mountain Basins Big Sagebrush Shrubland - Basin Big Sagebrush",12
+"142","10801_21_22_28_B","10801_21_22_28","B",36,"Inter-Mountain Basins Big Sagebrush Shrubland - Basin Big Sagebrush",14
+"143","10801_21_22_28_C","10801_21_22_28","C",45,"Inter-Mountain Basins Big Sagebrush Shrubland - Basin Big Sagebrush",31
+"144","10801_21_22_28_D","10801_21_22_28","D",NA,"Inter-Mountain Basins Big Sagebrush Shrubland - Basin Big Sagebrush",0
+"145","10801_21_22_28_E","10801_21_22_28","E",NA,"Inter-Mountain Basins Big Sagebrush Shrubland - Basin Big Sagebrush",0
+"146","10801_21_22_28_Agriculture","10801_21_22_28","Agriculture",0,"Inter-Mountain Basins Big Sagebrush Shrubland - Basin Big Sagebrush",0
+"147","10801_21_22_28_Developed","10801_21_22_28","Developed",0,"Inter-Mountain Basins Big Sagebrush Shrubland - Basin Big Sagebrush",0
+"148","10801_21_22_28_Water","10801_21_22_28","Water",0,"Inter-Mountain Basins Big Sagebrush Shrubland - Basin Big Sagebrush",0
+"149","10801_21_22_28_UN","10801_21_22_28","UN",0,"Inter-Mountain Basins Big Sagebrush Shrubland - Basin Big Sagebrush",39
+"150","10801_21_22_28_UE","10801_21_22_28","UE",0,"Inter-Mountain Basins Big Sagebrush Shrubland - Basin Big Sagebrush",0
+"151","10810_15_16_23_24_28_A","10810_15_16_23_24_28","A",22,"Inter-Mountain Basins Mixed Salt Desert Scrub",0
+"152","10810_15_16_23_24_28_B","10810_15_16_23_24_28","B",47,"Inter-Mountain Basins Mixed Salt Desert Scrub",0
+"153","10810_15_16_23_24_28_C","10810_15_16_23_24_28","C",31,"Inter-Mountain Basins Mixed Salt Desert Scrub",7
+"154","10810_15_16_23_24_28_D","10810_15_16_23_24_28","D",NA,"Inter-Mountain Basins Mixed Salt Desert Scrub",0
+"155","10810_15_16_23_24_28_E","10810_15_16_23_24_28","E",NA,"Inter-Mountain Basins Mixed Salt Desert Scrub",0
+"156","10810_15_16_23_24_28_Agriculture","10810_15_16_23_24_28","Agriculture",0,"Inter-Mountain Basins Mixed Salt Desert Scrub",0
+"157","10810_15_16_23_24_28_Developed","10810_15_16_23_24_28","Developed",0,"Inter-Mountain Basins Mixed Salt Desert Scrub",0
+"158","10810_15_16_23_24_28_Water","10810_15_16_23_24_28","Water",0,"Inter-Mountain Basins Mixed Salt Desert Scrub",0
+"159","10810_15_16_23_24_28_UN","10810_15_16_23_24_28","UN",0,"Inter-Mountain Basins Mixed Salt Desert Scrub",92
+"160","10810_15_16_23_24_28_UE","10810_15_16_23_24_28","UE",0,"Inter-Mountain Basins Mixed Salt Desert Scrub",0
+"161","10860_28_A","10860_28","A",14,"Rocky Mountain Lower Montane-Foothill Shrubland",37
+"162","10860_28_B","10860_28","B",16,"Rocky Mountain Lower Montane-Foothill Shrubland",9
+"163","10860_28_C","10860_28","C",6,"Rocky Mountain Lower Montane-Foothill Shrubland",0
+"164","10860_28_D","10860_28","D",10,"Rocky Mountain Lower Montane-Foothill Shrubland",0
+"165","10860_28_E","10860_28","E",54,"Rocky Mountain Lower Montane-Foothill Shrubland",52
+"166","10860_28_Agriculture","10860_28","Agriculture",0,"Rocky Mountain Lower Montane-Foothill Shrubland",0
+"167","10860_28_Developed","10860_28","Developed",0,"Rocky Mountain Lower Montane-Foothill Shrubland",0
+"168","10860_28_Water","10860_28","Water",0,"Rocky Mountain Lower Montane-Foothill Shrubland",0
+"169","10860_28_UN","10860_28","UN",0,"Rocky Mountain Lower Montane-Foothill Shrubland",0
+"170","10860_28_UE","10860_28","UE",0,"Rocky Mountain Lower Montane-Foothill Shrubland",0
+"171","11070_25_28_A","11070_25_28","A",8,"Rocky Mountain Gambel Oak-Mixed Montane Shrubland",41
+"172","11070_25_28_B","11070_25_28","B",46,"Rocky Mountain Gambel Oak-Mixed Montane Shrubland",8
+"173","11070_25_28_C","11070_25_28","C",17,"Rocky Mountain Gambel Oak-Mixed Montane Shrubland",2
+"174","11070_25_28_D","11070_25_28","D",29,"Rocky Mountain Gambel Oak-Mixed Montane Shrubland",44
+"175","11070_25_28_E","11070_25_28","E",NA,"Rocky Mountain Gambel Oak-Mixed Montane Shrubland",0
+"176","11070_25_28_Agriculture","11070_25_28","Agriculture",0,"Rocky Mountain Gambel Oak-Mixed Montane Shrubland",0
+"177","11070_25_28_Developed","11070_25_28","Developed",0,"Rocky Mountain Gambel Oak-Mixed Montane Shrubland",0
+"178","11070_25_28_Water","11070_25_28","Water",0,"Rocky Mountain Gambel Oak-Mixed Montane Shrubland",0
+"179","11070_25_28_UN","11070_25_28","UN",0,"Rocky Mountain Gambel Oak-Mixed Montane Shrubland",0
+"180","11070_25_28_UE","11070_25_28","UE",0,"Rocky Mountain Gambel Oak-Mixed Montane Shrubland",2
+"181","11170_13_15_28_A","11170_13_15_28","A",11,"Southern Rocky Mountain Ponderosa Pine Savanna",81
+"182","11170_13_15_28_B","11170_13_15_28","B",2,"Southern Rocky Mountain Ponderosa Pine Savanna",0
+"183","11170_13_15_28_C","11170_13_15_28","C",23,"Southern Rocky Mountain Ponderosa Pine Savanna",15
+"184","11170_13_15_28_D","11170_13_15_28","D",60,"Southern Rocky Mountain Ponderosa Pine Savanna",1
+"185","11170_13_15_28_E","11170_13_15_28","E",4,"Southern Rocky Mountain Ponderosa Pine Savanna",0
+"186","11170_13_15_28_Agriculture","11170_13_15_28","Agriculture",0,"Southern Rocky Mountain Ponderosa Pine Savanna",0
+"187","11170_13_15_28_Developed","11170_13_15_28","Developed",0,"Southern Rocky Mountain Ponderosa Pine Savanna",1
+"188","11170_13_15_28_Water","11170_13_15_28","Water",0,"Southern Rocky Mountain Ponderosa Pine Savanna",0
+"189","11170_13_15_28_UN","11170_13_15_28","UN",0,"Southern Rocky Mountain Ponderosa Pine Savanna",0
+"190","11170_13_15_28_UE","11170_13_15_28","UE",0,"Southern Rocky Mountain Ponderosa Pine Savanna",0
+"191","11190_28_A","11190_28","A",8,"Southern Rocky Mountain Juniper Woodland and Savanna",85
+"192","11190_28_B","11190_28","B",2,"Southern Rocky Mountain Juniper Woodland and Savanna",13
+"193","11190_28_C","11190_28","C",9,"Southern Rocky Mountain Juniper Woodland and Savanna",0
+"194","11190_28_D","11190_28","D",6,"Southern Rocky Mountain Juniper Woodland and Savanna",0
+"195","11190_28_E","11190_28","E",75,"Southern Rocky Mountain Juniper Woodland and Savanna",0
+"196","11190_28_Agriculture","11190_28","Agriculture",0,"Southern Rocky Mountain Juniper Woodland and Savanna",0
+"197","11190_28_Developed","11190_28","Developed",0,"Southern Rocky Mountain Juniper Woodland and Savanna",0
+"198","11190_28_Water","11190_28","Water",0,"Southern Rocky Mountain Juniper Woodland and Savanna",0
+"199","11190_28_UN","11190_28","UN",0,"Southern Rocky Mountain Juniper Woodland and Savanna",0
+"200","11190_28_UE","11190_28","UE",0,"Southern Rocky Mountain Juniper Woodland and Savanna",0
+"201","11260_6_12_17_18_28_A","11260_6_12_17_18_28","A",21,"Inter-Mountain Basins Montane Sagebrush Steppe",23
+"202","11260_6_12_17_18_28_B","11260_6_12_17_18_28","B",48,"Inter-Mountain Basins Montane Sagebrush Steppe",0
+"203","11260_6_12_17_18_28_C","11260_6_12_17_18_28","C",13,"Inter-Mountain Basins Montane Sagebrush Steppe",18
+"204","11260_6_12_17_18_28_D","11260_6_12_17_18_28","D",11,"Inter-Mountain Basins Montane Sagebrush Steppe",11
+"205","11260_6_12_17_18_28_E","11260_6_12_17_18_28","E",7,"Inter-Mountain Basins Montane Sagebrush Steppe",5
+"206","11260_6_12_17_18_28_Agriculture","11260_6_12_17_18_28","Agriculture",0,"Inter-Mountain Basins Montane Sagebrush Steppe",0
+"207","11260_6_12_17_18_28_Developed","11260_6_12_17_18_28","Developed",0,"Inter-Mountain Basins Montane Sagebrush Steppe",1
+"208","11260_6_12_17_18_28_Water","11260_6_12_17_18_28","Water",0,"Inter-Mountain Basins Montane Sagebrush Steppe",0
+"209","11260_6_12_17_18_28_UN","11260_6_12_17_18_28","UN",0,"Inter-Mountain Basins Montane Sagebrush Steppe",38
+"210","11260_6_12_17_18_28_UE","11260_6_12_17_18_28","UE",0,"Inter-Mountain Basins Montane Sagebrush Steppe",0
+"211","11270_28_A","11270_28","A",8,"Inter-Mountain Basins Semi-Desert Shrub-Steppe",15
+"212","11270_28_B","11270_28","B",48,"Inter-Mountain Basins Semi-Desert Shrub-Steppe",0
+"213","11270_28_C","11270_28","C",44,"Inter-Mountain Basins Semi-Desert Shrub-Steppe",80
+"214","11270_28_D","11270_28","D",NA,"Inter-Mountain Basins Semi-Desert Shrub-Steppe",0
+"215","11270_28_E","11270_28","E",NA,"Inter-Mountain Basins Semi-Desert Shrub-Steppe",0
+"216","11270_28_Agriculture","11270_28","Agriculture",0,"Inter-Mountain Basins Semi-Desert Shrub-Steppe",0
+"217","11270_28_Developed","11270_28","Developed",0,"Inter-Mountain Basins Semi-Desert Shrub-Steppe",1
+"218","11270_28_Water","11270_28","Water",0,"Inter-Mountain Basins Semi-Desert Shrub-Steppe",0
+"219","11270_28_UN","11270_28","UN",0,"Inter-Mountain Basins Semi-Desert Shrub-Steppe",1
+"220","11270_28_UE","11270_28","UE",0,"Inter-Mountain Basins Semi-Desert Shrub-Steppe",1
+"221","11350_15_28_A","11350_15_28","A",4,"Inter-Mountain Basins Semi-Desert Grassland",0
+"222","11350_15_28_B","11350_15_28","B",74,"Inter-Mountain Basins Semi-Desert Grassland",8
+"223","11350_15_28_C","11350_15_28","C",20,"Inter-Mountain Basins Semi-Desert Grassland",58
+"224","11350_15_28_D","11350_15_28","D",2,"Inter-Mountain Basins Semi-Desert Grassland",29
+"225","11350_15_28_E","11350_15_28","E",NA,"Inter-Mountain Basins Semi-Desert Grassland",0
+"226","11350_15_28_Agriculture","11350_15_28","Agriculture",0,"Inter-Mountain Basins Semi-Desert Grassland",0
+"227","11350_15_28_Developed","11350_15_28","Developed",0,"Inter-Mountain Basins Semi-Desert Grassland",0
+"228","11350_15_28_Water","11350_15_28","Water",0,"Inter-Mountain Basins Semi-Desert Grassland",0
+"229","11350_15_28_UN","11350_15_28","UN",0,"Inter-Mountain Basins Semi-Desert Grassland",0
+"230","11350_15_28_UE","11350_15_28","UE",0,"Inter-Mountain Basins Semi-Desert Grassland",2
+"231","11430_9_19_21_28_A","11430_9_19_21_28","A",5,"Rocky Mountain Alpine Fell-Field",1
+"232","11430_9_19_21_28_B","11430_9_19_21_28","B",95,"Rocky Mountain Alpine Fell-Field",87
+"233","11430_9_19_21_28_C","11430_9_19_21_28","C",NA,"Rocky Mountain Alpine Fell-Field",0
+"234","11430_9_19_21_28_D","11430_9_19_21_28","D",NA,"Rocky Mountain Alpine Fell-Field",0
+"235","11430_9_19_21_28_E","11430_9_19_21_28","E",NA,"Rocky Mountain Alpine Fell-Field",0
+"236","11430_9_19_21_28_Agriculture","11430_9_19_21_28","Agriculture",0,"Rocky Mountain Alpine Fell-Field",0
+"237","11430_9_19_21_28_Developed","11430_9_19_21_28","Developed",0,"Rocky Mountain Alpine Fell-Field",0
+"238","11430_9_19_21_28_Water","11430_9_19_21_28","Water",0,"Rocky Mountain Alpine Fell-Field",0
+"239","11430_9_19_21_28_UN","11430_9_19_21_28","UN",0,"Rocky Mountain Alpine Fell-Field",11
+"240","11430_9_19_21_28_UE","11430_9_19_21_28","UE",0,"Rocky Mountain Alpine Fell-Field",0
+"241","11440_12_16_19_28_A","11440_12_16_19_28","A",3,"Rocky Mountain Alpine Turf",0
+"242","11440_12_16_19_28_B","11440_12_16_19_28","B",97,"Rocky Mountain Alpine Turf",99
+"243","11440_12_16_19_28_C","11440_12_16_19_28","C",NA,"Rocky Mountain Alpine Turf",0
+"244","11440_12_16_19_28_D","11440_12_16_19_28","D",NA,"Rocky Mountain Alpine Turf",0
+"245","11440_12_16_19_28_E","11440_12_16_19_28","E",NA,"Rocky Mountain Alpine Turf",0
+"246","11440_12_16_19_28_Agriculture","11440_12_16_19_28","Agriculture",0,"Rocky Mountain Alpine Turf",0
+"247","11440_12_16_19_28_Developed","11440_12_16_19_28","Developed",0,"Rocky Mountain Alpine Turf",0
+"248","11440_12_16_19_28_Water","11440_12_16_19_28","Water",0,"Rocky Mountain Alpine Turf",0
+"249","11440_12_16_19_28_UN","11440_12_16_19_28","UN",0,"Rocky Mountain Alpine Turf",0
+"250","11440_12_16_19_28_UE","11440_12_16_19_28","UE",0,"Rocky Mountain Alpine Turf",0
+"251","11450_22_24_28_A","11450_22_24_28","A",5,"Rocky Mountain Subalpine-Montane Mesic Meadow",82
+"252","11450_22_24_28_B","11450_22_24_28","B",47,"Rocky Mountain Subalpine-Montane Mesic Meadow",0
+"253","11450_22_24_28_C","11450_22_24_28","C",48,"Rocky Mountain Subalpine-Montane Mesic Meadow",16
+"254","11450_22_24_28_D","11450_22_24_28","D",NA,"Rocky Mountain Subalpine-Montane Mesic Meadow",0
+"255","11450_22_24_28_E","11450_22_24_28","E",NA,"Rocky Mountain Subalpine-Montane Mesic Meadow",0
+"256","11450_22_24_28_Agriculture","11450_22_24_28","Agriculture",0,"Rocky Mountain Subalpine-Montane Mesic Meadow",0
+"257","11450_22_24_28_Developed","11450_22_24_28","Developed",0,"Rocky Mountain Subalpine-Montane Mesic Meadow",0
+"258","11450_22_24_28_Water","11450_22_24_28","Water",0,"Rocky Mountain Subalpine-Montane Mesic Meadow",0
+"259","11450_22_24_28_UN","11450_22_24_28","UN",0,"Rocky Mountain Subalpine-Montane Mesic Meadow",0
+"260","11450_22_24_28_UE","11450_22_24_28","UE",0,"Rocky Mountain Subalpine-Montane Mesic Meadow",0
+"261","11460_15_16_23_24_25_28_A","11460_15_16_23_24_25_28","A",19,"Southern Rocky Mountain Montane-Subalpine Grassland",5
+"262","11460_15_16_23_24_25_28_B","11460_15_16_23_24_25_28","B",33,"Southern Rocky Mountain Montane-Subalpine Grassland",23
+"263","11460_15_16_23_24_25_28_C","11460_15_16_23_24_25_28","C",48,"Southern Rocky Mountain Montane-Subalpine Grassland",69
+"264","11460_15_16_23_24_25_28_D","11460_15_16_23_24_25_28","D",NA,"Southern Rocky Mountain Montane-Subalpine Grassland",0
+"265","11460_15_16_23_24_25_28_E","11460_15_16_23_24_25_28","E",NA,"Southern Rocky Mountain Montane-Subalpine Grassland",0
+"266","11460_15_16_23_24_25_28_Agriculture","11460_15_16_23_24_25_28","Agriculture",0,"Southern Rocky Mountain Montane-Subalpine Grassland",0
+"267","11460_15_16_23_24_25_28_Developed","11460_15_16_23_24_25_28","Developed",0,"Southern Rocky Mountain Montane-Subalpine Grassland",0
+"268","11460_15_16_23_24_25_28_Water","11460_15_16_23_24_25_28","Water",0,"Southern Rocky Mountain Montane-Subalpine Grassland",0
+"269","11460_15_16_23_24_25_28_UN","11460_15_16_23_24_25_28","UN",0,"Southern Rocky Mountain Montane-Subalpine Grassland",0
+"270","11460_15_16_23_24_25_28_UE","11460_15_16_23_24_25_28","UE",0,"Southern Rocky Mountain Montane-Subalpine Grassland",0
+"271","11470_28_A","11470_28","A",4,"Western Great Plains Foothill and Piedmont Grassland",5
+"272","11470_28_B","11470_28","B",23,"Western Great Plains Foothill and Piedmont Grassland",40
+"273","11470_28_C","11470_28","C",73,"Western Great Plains Foothill and Piedmont Grassland",3
+"274","11470_28_D","11470_28","D",NA,"Western Great Plains Foothill and Piedmont Grassland",0
+"275","11470_28_E","11470_28","E",NA,"Western Great Plains Foothill and Piedmont Grassland",0
+"276","11470_28_Agriculture","11470_28","Agriculture",0,"Western Great Plains Foothill and Piedmont Grassland",0
+"277","11470_28_Developed","11470_28","Developed",0,"Western Great Plains Foothill and Piedmont Grassland",0
+"278","11470_28_Water","11470_28","Water",0,"Western Great Plains Foothill and Piedmont Grassland",0
+"279","11470_28_UN","11470_28","UN",0,"Western Great Plains Foothill and Piedmont Grassland",49
+"280","11470_28_UE","11470_28","UE",0,"Western Great Plains Foothill and Piedmont Grassland",0
+"281","11490_28_A","11490_28","A",6,"Western Great Plains Shortgrass Prairie",16
+"282","11490_28_B","11490_28","B",25,"Western Great Plains Shortgrass Prairie",50
+"283","11490_28_C","11490_28","C",57,"Western Great Plains Shortgrass Prairie",0
+"284","11490_28_D","11490_28","D",12,"Western Great Plains Shortgrass Prairie",0
+"285","11490_28_E","11490_28","E",NA,"Western Great Plains Shortgrass Prairie",0
+"286","11490_28_Agriculture","11490_28","Agriculture",0,"Western Great Plains Shortgrass Prairie",0
+"287","11490_28_Developed","11490_28","Developed",0,"Western Great Plains Shortgrass Prairie",0
+"288","11490_28_Water","11490_28","Water",0,"Western Great Plains Shortgrass Prairie",0
+"289","11490_28_UN","11490_28","UN",0,"Western Great Plains Shortgrass Prairie",33
+"290","11490_28_UE","11490_28","UE",0,"Western Great Plains Shortgrass Prairie",0
+"291","11530_28_A","11530_28","A",3,"Inter-Mountain Basins Greasewood Flat",5
+"292","11530_28_B","11530_28","B",29,"Inter-Mountain Basins Greasewood Flat",81
+"293","11530_28_C","11530_28","C",68,"Inter-Mountain Basins Greasewood Flat",12
+"294","11530_28_D","11530_28","D",NA,"Inter-Mountain Basins Greasewood Flat",0
+"295","11530_28_E","11530_28","E",NA,"Inter-Mountain Basins Greasewood Flat",0
+"296","11530_28_Agriculture","11530_28","Agriculture",0,"Inter-Mountain Basins Greasewood Flat",0
+"297","11530_28_Developed","11530_28","Developed",0,"Inter-Mountain Basins Greasewood Flat",1
+"298","11530_28_Water","11530_28","Water",0,"Inter-Mountain Basins Greasewood Flat",0
+"299","11530_28_UN","11530_28","UN",0,"Inter-Mountain Basins Greasewood Flat",0
+"300","11530_28_UE","11530_28","UE",0,"Inter-Mountain Basins Greasewood Flat",0
+"301","11590_28_A","11590_28","A",63,"Rocky Mountain Montane Riparian Systems",21
+"302","11590_28_B","11590_28","B",37,"Rocky Mountain Montane Riparian Systems",72
+"303","11590_28_C","11590_28","C",NA,"Rocky Mountain Montane Riparian Systems",0
+"304","11590_28_D","11590_28","D",NA,"Rocky Mountain Montane Riparian Systems",0
+"305","11590_28_E","11590_28","E",NA,"Rocky Mountain Montane Riparian Systems",0
+"306","11590_28_Agriculture","11590_28","Agriculture",0,"Rocky Mountain Montane Riparian Systems",1
+"307","11590_28_Developed","11590_28","Developed",0,"Rocky Mountain Montane Riparian Systems",3
+"308","11590_28_Water","11590_28","Water",0,"Rocky Mountain Montane Riparian Systems",0
+"309","11590_28_UN","11590_28","UN",0,"Rocky Mountain Montane Riparian Systems",0
+"310","11590_28_UE","11590_28","UE",0,"Rocky Mountain Montane Riparian Systems",1
+"311","11600_15_28_A","11600_15_28","A",63,"Rocky Mountain Subalpine/Upper Montane Riparian Systems",23
+"312","11600_15_28_B","11600_15_28","B",37,"Rocky Mountain Subalpine/Upper Montane Riparian Systems",75
+"313","11600_15_28_C","11600_15_28","C",NA,"Rocky Mountain Subalpine/Upper Montane Riparian Systems",0
+"314","11600_15_28_D","11600_15_28","D",NA,"Rocky Mountain Subalpine/Upper Montane Riparian Systems",0
+"315","11600_15_28_E","11600_15_28","E",NA,"Rocky Mountain Subalpine/Upper Montane Riparian Systems",0
+"316","11600_15_28_Agriculture","11600_15_28","Agriculture",0,"Rocky Mountain Subalpine/Upper Montane Riparian Systems",0
+"317","11600_15_28_Developed","11600_15_28","Developed",0,"Rocky Mountain Subalpine/Upper Montane Riparian Systems",0
+"318","11600_15_28_Water","11600_15_28","Water",0,"Rocky Mountain Subalpine/Upper Montane Riparian Systems",0
+"319","11600_15_28_UN","11600_15_28","UN",0,"Rocky Mountain Subalpine/Upper Montane Riparian Systems",0
+"320","11600_15_28_UE","11600_15_28","UE",0,"Rocky Mountain Subalpine/Upper Montane Riparian Systems",0

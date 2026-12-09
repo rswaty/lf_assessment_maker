@@ -1,0 +1,99 @@
+---
+title: "Data"
+---
+
+```{r}
+#| label: load-config
+#| include: false
+if (file.exists("_config.R")) source("_config.R")
+zip_path <- "downloads/assessment_data.zip"
+zip_ok <- file.exists(zip_path)
+zip_mb <- if (zip_ok) round(file.info(zip_path)$size / (1024^2), 1) else NA_real_
+
+maps_index <- "downloads/maps/print_maps_index.csv"
+if (!file.exists(maps_index)) {
+  maps_index <- "outputs/maps/print_maps_index.csv"
+}
+maps_ok <- file.exists(maps_index)
+maps_df <- if (maps_ok) {
+  utils::read.csv(maps_index, stringsAsFactors = FALSE)
+} else {
+  NULL
+}
+```
+
+## Print-ready maps
+
+Letter-size maps using the same legend plan as the QGIS map kit: **top 10 + light-grey Other** for EVT / BpS / SClass, and **binned classes** for cover and height. Page orientation is chosen from the AOI shape (**landscape** 11×8.5 in or **portrait** 8.5×11 in). Scale bar and source note sit in a footer band. No VDep map.
+
+```{r}
+#| echo: false
+#| results: asis
+if (!maps_ok || is.null(maps_df) || !nrow(maps_df)) {
+  cat("> Print maps not found. Re-run the assessment so `outputs/maps/` is created.\n")
+} else {
+  for (i in seq_len(nrow(maps_df))) {
+    title <- maps_df$title[[i]]
+    png <- maps_df$png[[i]]
+    pdf <- maps_df$pdf[[i]]
+    # Fall back to outputs/maps if downloads copy missing
+    if (!file.exists(png)) {
+      alt <- file.path("outputs/maps", basename(png))
+      if (file.exists(alt)) png <- alt
+    }
+    if (!file.exists(pdf)) {
+      alt <- file.path("outputs/maps", basename(pdf))
+      if (file.exists(alt)) pdf <- alt
+    }
+    cat("### ", title, "\n\n", sep = "")
+    if (file.exists(png)) {
+      cat(sprintf("![%s](%s)\n\n", title, png))
+      cat(sprintf(
+        "[Download PNG](%s){download=\"%s\"}",
+        png, basename(png)
+      ))
+      if (file.exists(pdf)) {
+        cat(sprintf(
+          " · [Download PDF](%s){download=\"%s\"}",
+          pdf, basename(pdf)
+        ))
+      }
+      cat("\n\n")
+    } else {
+      cat("> Map image missing: `", png, "`\n\n", sep = "")
+    }
+  }
+}
+```
+
+## Download assessment products
+
+This page packages the AOI and LANDFIRE-derived products for `r landscape_name` into a single zip file.
+
+```{r}
+#| echo: false
+#| results: asis
+if (zip_ok) {
+  cat(sprintf(
+    "[**Download assessment_data.zip** (%.1f MB)](%s){download=\"assessment_data.zip\"}\n",
+    zip_mb, zip_path
+  ))
+} else {
+  cat(
+    "> Download package not found. Re-run `Rscript R/run_assessment.R ...` ",
+    "so `downloads/assessment_data.zip` is created before rendering.\n"
+  )
+}
+```
+
+### What's in the zip
+
+| Path | Contents |
+|------|----------|
+| `aoi/` | Assessment boundary shapefile (`boundary.*`) |
+| `outputs/` | Clipped LANDFIRE rasters (LF2020 BpS; LF2025 EVT/EVC/EVH/SClass/VDep), attribute CSVs, hex grid, succession-class table (`clean_vdep.csv`), and `landscape_summary.csv` |
+| `outputs/qgis/` | Categorical **map** GeoTIFFs + matching `.qml` styles for QGIS (top-10 EVT/BpS/SClass + grey Other; binned EVC/EVH). See `QGIS_README.txt`. No VDep map layer. |
+| `outputs/maps/` | Print-ready **PNG (300 dpi)** and **PDF** maps with the same legends |
+| `config.yml` / `meta.yml` | Landscape name and assessment metadata |
+
+Products are derived from LANDFIRE and intended as a starting point for further analysis. See [About](about.qmd) for program context and contacts.

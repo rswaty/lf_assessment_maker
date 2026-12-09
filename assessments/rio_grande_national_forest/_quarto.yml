@@ -1,0 +1,46 @@
+project:
+  type: website
+  output-dir: docs
+  preview:
+    watch-inputs: false
+  resources:
+    - downloads
+
+website:
+  title: "LANDFIRE Landscape Assessment"
+  navbar:
+    background: primary
+    left:
+      - href: index.qmd
+        text: Home
+      - href: past.qmd
+        text: Past
+      - href: present.qmd
+        text: Present
+      - href: departure.qmd
+        text: Departure
+      - href: data.qmd
+        text: Data
+      - href: about.qmd
+        text: About
+
+format:
+  html:
+    page-layout: full
+    grid:
+      body-width: 1400px
+      sidebar-width: 0px
+      margin-width: 220px
+    fig-width: 14
+    fig-height: 8
+    theme:
+      light: flatly
+      dark: darkly
+    css: styles.css
+    toc: true
+    toc-location: right
+    include-in-header:
+      - text: |
+          <meta name="referrer" content="strict-origin-when-cross-origin">
+
+editor: source

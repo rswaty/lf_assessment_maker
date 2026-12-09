@@ -1,0 +1,10 @@
+7055,236,252,204,255,Rocky Mountain Subalpine Dry-Mesic Spruce-Fir Forest and Woodland
+7011,192,255,138,255,Rocky Mountain Aspen Forest and Woodland
+7051,0,51,0,255,Southern Rocky Mountain Dry-Mesic Montane Mixed Conifer Forest and Woodland
+7126,219,140,37,255,Inter-Mountain Basins Montane Sagebrush Steppe
+7146,171,145,106,255,Southern Rocky Mountain Montane-Subalpine Grassland
+7054,214,255,181,255,Southern Rocky Mountain Ponderosa Pine Woodland
+7145,255,163,82,255,Rocky Mountain Subalpine-Montane Mesic Meadow
+7144,171,145,106,255,Rocky Mountain Alpine Turf
+7059,121,255,94,255,Southern Rocky Mountain Pinyon-Juniper Woodland
+7050,163,240,219,255,Rocky Mountain Lodgepole Pine Forest

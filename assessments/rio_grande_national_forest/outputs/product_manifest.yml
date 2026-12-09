@@ -1,0 +1,7 @@
+bps: LF2020_BPS
+evt: LF2025_EVT
+evc: LF2025_EVC
+evh: LF2025_EVH
+sclass: LF2025_SClass
+vdep: LF2025_VDep
+note: "BPS remains LF2020 (latest historical Biophysical Settings). Vegetation/SClass/VDep use LF2025."
