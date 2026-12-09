@@ -1,0 +1,49 @@
+<!DOCTYPE qgis PUBLIC 'http://mrcc.com/qgis.dtd' 'SYSTEM'>
+<qgis version="4.0.1-Norrköping">
+  <identifier>TNCLands26</identifier>
+  <parentidentifier></parentidentifier>
+  <language>ENG</language>
+  <type>dataset</type>
+  <title>TNC Lands 26</title>
+  <abstract>The TNC Lands spatial dataset represents the lands and waters in which The Nature Conservancy (TNC) currently has, or historically had, an interest, legal or otherwise. The system of record for TNC Lands is the Legal Records Management (LRM) system, which is TNC’s database for all TNC land transactions. 
+The TNC Lands Data Dictionary displays columns, domains, and LRM codes of the TNC Lands Base Layer. Find the Data Dictionary and learn more about TNC Lands on our Connect Page.
+The types of current land interests represented in the TNC Lands data include: 
+Fee Ownership - Properties where TNC currently holds fee-title or exclusive rights and control over real estate. Fee ownership can include TNC Preserves, Managed Areas, and properties that are held for future transfer.
+Conservation Easement - Properties where TNC currently holds a conservation easement, which is a legally binding agreement restricting the use of real property for conservation purposes (e.g., no development). The easement may additionally provide the holder (TNC) with affirmative rights, such as the right to monitor species or to manage the land. It may be bound to the title forever or for an expressed term of years.
+Deed Restriction - Properties where TNC holds a deed restriction, which is a provision placed on a deed restricting or limiting use of the property in some manner (e.g., if the property goes up for sale, TNC gets the first option to purchase).
+Management Lease or Agreement - An agreement between two parties whereby one party allows the other to use their property for a certain period of time in exchange for a periodic fee.
+Grazing Lease or Permit - A grazing lease or permit held by the Nature Conservancy.
+Right of Way - An access agreement held by the Nature Conservancy.
+Assist - Properties where TNC assisted another agency in protecting. Use a QC Flag is the assist is not required to be entered in LRM
+Transfer - Properties where TNC historically had a legal interest (fee or easement), then subsequently transferred the interest to a conservation partner
+
+
+This feature layer is a live filtered view of the TNC Lands Authoritative Geospatial Dataset. This layer contains spatial data of current and historical TNC fee lands, conservation easements, deed restrictions, and other land interests. All TNC Lands data, both shareable and non-shareable data are included in this layer. It should only be shared with TNC staff.</abstract>
+  <keywords vocabulary="Search keys">
+    <keyword>Core-Data</keyword>
+  </keywords>
+  <links/>
+  <dates/>
+  <fees></fees>
+  <constraints type="Limitations of use">This feature dataset is for internal TNC use only. Sharing this data layer is prohibited. 
+Data marked "Internal Only" in the shareable field of this feature dataset should not be shared with the public or conservation partners without the consent of the responsible Chapter.
+Please use TNC Lands Public Layer for all external content and to share with partners.</constraints>
+  <rights>The Nature Conservancy, Leveraging Our Lands Program, North America Regional Office.  Contact TNC Lands Admin at TNCLandsAdmin@tnc.org for assistance.</rights>
+  <encoding></encoding>
+  <crs>
+    <spatialrefsys nativeFormat="Wkt">
+      <wkt>PROJCRS["WGS 84 / Pseudo-Mercator",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],MEMBER["World Geodetic System 1984 (G2296)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["Popular Visualisation Pseudo-Mercator",METHOD["Popular Visualisation Pseudo Mercator",ID["EPSG",1024]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["False easting",0,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",0,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["easting (X)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["northing (Y)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Web mapping and visualisation."],AREA["World between 85.06°S and 85.06°N."],BBOX[-85.06,-180,85.06,180]],ID["EPSG",3857]]</wkt>
+      <proj4>+proj=merc +a=6378137 +b=6378137 +lat_ts=0 +lon_0=0 +x_0=0 +y_0=0 +k=1 +units=m +nadgrids=@null +wktext +no_defs</proj4>
+      <srsid>3857</srsid>
+      <srid>3857</srid>
+      <authid>EPSG:3857</authid>
+      <description>WGS 84 / Pseudo-Mercator</description>
+      <projectionacronym>merc</projectionacronym>
+      <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+      <geographicflag>false</geographicflag>
+    </spatialrefsys>
+  </crs>
+  <extent>
+    <spatial crs="EPSG:3857" dimensions="2" maxx="-72.44485699999999895" maxy="46.87317999999999785" maxz="0" minx="-119.0868069999999932" miny="28.02876099999999937" minz="0"/>
+  </extent>
+</qgis>

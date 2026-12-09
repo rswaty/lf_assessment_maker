@@ -21,6 +21,7 @@ library(tidyverse)
 
 if (file.exists("_config.R")) source("_config.R")
 if (file.exists("_theme.R")) source("_theme.R")
+if (file.exists("_overlays.R")) source("_overlays.R")
 
 hexs <- st_read(hexes_gpkg, quiet = TRUE) |>
   st_transform(crs = 4326)
@@ -131,7 +132,8 @@ bbox_list <- as.list(bbox)
 # -------------------------
 # 4) Leaflet map with 3 overlay groups
 # -------------------------
-leaflet(hexs2) %>%
+tnc <- if (exists("lf_read_tnc")) lf_read_tnc(inputs_dir) else NULL
+m <- leaflet(hexs2) %>%
   addProviderTiles(providers$Esri.WorldTopoMap) %>%
   fitBounds(
     lng1 = bbox_list$xmin, lat1 = bbox_list$ymin,
@@ -198,22 +200,21 @@ leaflet(hexs2) %>%
   
   # Layer control
   addLayersControl(
-    overlayGroups = c("Existing Vegetation Type",
-                      "Existing Vegetation Cover",
-                      "Existing Vegetation Height"),
+    overlayGroups = lf_with_tnc_group(
+      c("Existing Vegetation Type",
+        "Existing Vegetation Cover",
+        "Existing Vegetation Height"),
+      tnc
+    ),
     options = layersControlOptions(collapsed = FALSE)
   ) %>%
   
-  # Optionally start with EVC/EVH hidden
-  hideGroup("Existing Vegetation Cover") %>%
-  
-  # Optionally start with EVC/EVH hidden
-
   # Start with EVC/EVH hidden
   hideGroup("Existing Vegetation Cover") %>%
-  hideGroup("Existing Vegetation Height") 
-  
-  
+  hideGroup("Existing Vegetation Height")
+
+m <- lf_add_tnc(m, tnc)
+m
 ```
 
 <br>

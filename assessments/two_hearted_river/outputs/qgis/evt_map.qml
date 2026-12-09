@@ -12,7 +12,7 @@
         <paletteEntry value="6" color="#FF692E" label="Northern &amp; Central Ruderal Meadow" alpha="255"/>
         <paletteEntry value="7" color="#BAA377" label="Boreal-Laurentian Bog" alpha="255"/>
         <paletteEntry value="8" color="#010101" label="Developed-Roads" alpha="255"/>
-        <paletteEntry value="9" color="#005C00" label="Laurentian-Acadian Pine-Hemlock-Hardwood Forest" alpha="255"/>
+        <paletteEntry value="9" color="#0000FF" label="Open Water" alpha="255"/>
         <paletteEntry value="10" color="#FF5C26" label="Laurentian-Acadian Freshwater Marsh" alpha="255"/>
         <paletteEntry value="11" color="#D0D0D0" label="Other" alpha="255"/>
       </colorPalette>

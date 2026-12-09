@@ -1,6 +1,18 @@
 # Shared helpers for lf_assessment_maker
 
-`%||%` <- function(x, y) if (is.null(x) || length(x) == 0 || (is.character(x) && !nzchar(x))) y else x
+`%||%` <- function(x, y) {
+  if (is.null(x) || length(x) == 0) return(y)
+  # Vector-safe: dplyr passes whole columns into this operator.
+  if (is.character(x)) {
+    if (length(x) == 1L) {
+      if (is.na(x) || !nzchar(x)) return(y)
+      return(x)
+    }
+    blank <- is.na(x) | !nzchar(x)
+    if (any(blank)) x[blank] <- if (length(y) == 0) "" else y[[1]]
+  }
+  x
+}
 
 parse_args <- function(args = commandArgs(trailingOnly = TRUE)) {
   out <- list(
@@ -211,7 +223,7 @@ build_data_zip <- function(outdir) {
 stage_quarto_site <- function(template_dir, outdir, landscape_name) {
   files <- c(
     "_quarto.yml", "index.qmd", "past.qmd", "present.qmd", "departure.qmd",
-    "data.qmd", "about.qmd", "_theme.R",
+    "data.qmd", "about.qmd", "_theme.R", "_overlays.R",
     "styles.css", "styles-flatly.css", "styles-darkly.css"
   )
   for (f in files) {

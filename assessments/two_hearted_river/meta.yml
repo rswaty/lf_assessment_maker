@@ -1,5 +1,7 @@
-landscape_name: Two Hearted River Watershed
+landscape_name: Two Hearted and Little Two Hearted Watersheds
 slug: two_hearted
 huc10: '0402020103'
-source: Michigan EGLE Watershed Boundary - 10 Digit
+huc12: '040202010401,040202010402'
+source: Michigan EGLE Watershed Boundary (HUC10 Two Hearted River; HUC12 Little Two
+  Hearted River and headwaters)
 contact: rswaty@tnc.org

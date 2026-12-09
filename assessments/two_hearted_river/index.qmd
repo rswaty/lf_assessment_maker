@@ -18,6 +18,9 @@ library(tidyverse)
 library(scales)
 library(htmltools)
 
+if (file.exists("_overlays.R")) source("_overlays.R")
+if (!exists("inputs_dir")) inputs_dir <- "inputs"
+
 summary_path <- file.path(outputs_dir, "landscape_summary.csv")
 has_summary <- file.exists(summary_path)
 if (has_summary) {
@@ -116,13 +119,27 @@ Pixel Painting by Leo Barch, inspired by Robin Holmes ([watercyclecolors.com](ht
 #| warning: false
 shp <- st_read(aoi_shp, quiet = TRUE) %>%
   st_transform(5070) %>%
-  st_make_valid() %>%
-  st_union() %>%
-  st_sf()
+  st_make_valid()
+
+tnc <- if (exists("lf_read_tnc")) lf_read_tnc(inputs_dir) else NULL
+if (!is.null(tnc)) tnc <- st_transform(tnc, 5070)
 
 tmap_mode("view")
-tm_basemap("Esri.WorldTopoMap") +
+loc <- tm_basemap("Esri.WorldTopoMap") +
   tm_shape(shp) +
-  tm_borders(col = "#2F6F5E", lwd = 2) +
-  tm_title(landscape_name)
+  tm_borders(col = "#2F6F5E", lwd = 2.5) +
+  tm_text("Name", size = 0.9, fontface = "bold", col = "#1B3D34")
+
+if (!is.null(tnc)) {
+  # Thicker white casing, then a dark grey property line on top.
+  loc <- loc +
+    tm_shape(tnc) +
+    tm_borders(col = "white", lwd = 5) +
+    tm_shape(tnc) +
+    tm_borders(col = "#3A3A3A", lwd = 2.5)
+}
+
+loc + tm_title(landscape_name)
 ```
+
+Green line: watershed boundary. TNC properties are a dark grey line with a thicker white casing.

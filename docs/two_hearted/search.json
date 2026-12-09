@@ -32,7 +32,7 @@
     "href": "past.html#associated-biophysical-settings-descriptions",
     "title": "Historical Ecosystems and Fire Return Intervals",
     "section": "Associated Biophysical Settings descriptions",
-    "text": "Associated Biophysical Settings descriptions\nBelow you will find a list of Biophysical Settings (BpS) in the map and chart linked to their descriptions. Note:\n\nThere may be multiple BpS names listed. If so, this is because your landscape spans multiple LANDFIRE Map Zones and has multiple ‘variants’ for those BPSs.\n\nThe names below are followed by a number in parentheses. The first 5-digit number is the BPS Code. The following numbers reprent the Map Zones. For example, “13020_65_66” is ‘Laurentian-Acadian Northern Hardwoods forest’ BpS (13020) in Map Zones 65 and 66 (may or may not occur in this landscape).\nThe map below will help orient you to the Map Zones for your general landscape (just a halo-not exact analysis area).\n\n\n\n\n\n\n\n\n\nClicking link will initiate a download of a Microsoft Word file. If you have any issues with this please contact LANDFIRE.\n\n\nBoreal Acidic Peatland Systems (14770_40_41_50_51) - 37%Boreal Jack Pine-Black Spruce Forest-Pine Barrens (13441_51) - 9%Boreal Jack Pine-Black Spruce Forest-Spruce-Fir (13442_51) - 0%Boreal White Spruce-Fir-Hardwood Forest-Inland (13651_51) - 1%Laurentian Pine-Oak Barrens (14071_41_50_51) - 8%Laurentian-Acadian Alkaline Conifer-Hardwood Swamp (14810_41_50_51_63) - 11%Laurentian-Acadian Northern Hardwoods Forest-Hemlock (13022_41_50_51) - 25%Laurentian-Acadian Northern Pine(-Oak) Forest (13620_51_63_64_65_66) - 1%Laurentian-Acadian Pine-Hemlock-Hardwood Forest (13660_51_63_64_65_66) - 6%Open Water (0) - 1%"
+    "text": "Associated Biophysical Settings descriptions\nBelow you will find a list of Biophysical Settings (BpS) in the map and chart linked to their descriptions. Note:\n\nThere may be multiple BpS names listed. If so, this is because your landscape spans multiple LANDFIRE Map Zones and has multiple ‘variants’ for those BPSs.\n\nThe names below are followed by a number in parentheses. The first 5-digit number is the BPS Code. The following numbers reprent the Map Zones. For example, “13020_65_66” is ‘Laurentian-Acadian Northern Hardwoods forest’ BpS (13020) in Map Zones 65 and 66 (may or may not occur in this landscape).\nThe map below will help orient you to the Map Zones for your general landscape (just a halo-not exact analysis area).\n\n\n\n\n\n\n\n\n\nClicking link will initiate a download of a Microsoft Word file. If you have any issues with this please contact LANDFIRE.\n\n\nBoreal Acidic Peatland Systems (14770_40_41_50_51) - 36%Boreal Jack Pine-Black Spruce Forest-Pine Barrens (13441_51) - 13%Boreal Jack Pine-Black Spruce Forest-Spruce-Fir (13442_51) - 0%Boreal White Spruce-Fir-Hardwood Forest-Inland (13651_51) - 1%Laurentian Pine-Oak Barrens (14071_41_50_51) - 7%Laurentian-Acadian Alkaline Conifer-Hardwood Swamp (14810_41_50_51_63) - 10%Laurentian-Acadian Northern Hardwoods Forest-Hemlock (13022_41_50_51) - 22%Laurentian-Acadian Northern Pine(-Oak) Forest (13620_51_63_64_65_66) - 2%Laurentian-Acadian Pine-Hemlock-Hardwood Forest (13660_51_63_64_65_66) - 6%Open Water (0) - 2%"
   },
   {
     "objectID": "departure.html",
@@ -47,48 +47,6 @@
     "title": "Vegetation Departure",
     "section": "Succession Class Descriptions",
     "text": "Succession Class Descriptions"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "LANDFIRE-Powered Landscape Assessment",
-    "section": "",
-    "text": "Two Hearted River Watershed — historical ecosystems, current vegetation, and departure using LANDFIRE products."
-  },
-  {
-    "objectID": "index.html#at-a-glance",
-    "href": "index.html#at-a-glance",
-    "title": "LANDFIRE-Powered Landscape Assessment",
-    "section": "At a glance",
-    "text": "At a glance\n\n\nArea133,358 ac\n\n\nTop historical BpS36.9%Boreal Acidic Peatland Systems\n\n\nTop current EVT26.5%Laurentian-Acadian Northern Hardwoods Forest\n\n\nMean FRI686 yrarea-weighted\n\n\nConverted land2.9% / 0%Developed · Agriculture (EVT)\n\n\nLifeform88.6% / 3% / 5%Tree · shrub · herb\n\n\n\nProducts: LF2020_BPS (historical) · LF2025_EVT / EVC / EVH / SClass / VDep (current)"
-  },
-  {
-    "objectID": "index.html#goals",
-    "href": "index.html#goals",
-    "title": "LANDFIRE-Powered Landscape Assessment",
-    "section": "Goals",
-    "text": "Goals\n\n\nWe will use LANDFIRE products to:\n\nCharacterize and map past and present ecosystem conditions.\nExplore historical disturbance patterns.\nSummarize patterns of change and management opportunities.\n\n\nHow to use this assessment\n\nPast — historical BpS and fire-return intervals\n\nPresent — EVT, cover, and height\n\nDeparture — VDep hex map and succession-class charts\n\nData — download AOI + products as a zip\n\nToggle dark / light theme in the upper right · About · Randy Swaty\n\n\n\n\n\n\nPixel Painting by Leo Barch, inspired by Robin Holmes (watercyclecolors.com)."
-  },
-  {
-    "objectID": "index.html#location-of-this-assessment",
-    "href": "index.html#location-of-this-assessment",
-    "title": "LANDFIRE-Powered Landscape Assessment",
-    "section": "Location of this assessment",
-    "text": "Location of this assessment"
-  },
-  {
-    "objectID": "present.html",
-    "href": "present.html",
-    "title": "Present: Current Ecosystem Conditions",
-    "section": "",
-    "text": "LANDFIRE’s Existing Vegetation Type, Cover and Height datasets describe vegetation conditions.\nRead more about LANDFIRE Vegetation Products"
-  },
-  {
-    "objectID": "present.html#map-of-prevalent-existing-vegetation-types-height-and-cover",
-    "href": "present.html#map-of-prevalent-existing-vegetation-types-height-and-cover",
-    "title": "Present: Current Ecosystem Conditions",
-    "section": "Map of prevalent existing vegetation types, height and cover",
-    "text": "Map of prevalent existing vegetation types, height and cover\nIn the map below we present the most dominant Existing Vegetation Types, Height and Cover classes per 10k acre hexagon. The map is followed by charts.\nThe LANDFIRE datasets are developed and delivered at 30M resolution. This hexagon approach gives estimate for quick review.\nMap tips:\n\nHover over hexagon to get label of selected layer\nIf you have multiple layers selected in top-right layer control box, the top one will be displayed.\nColors of Existing Vegetation Cover and Height charts below match those of the map\n\n\n\n\n\n\n\n\n\nTop Existing Vegetation Types\n\n\n\n\n\n\n\n\n\n\n\n\nExisting Vegetation Cover\n\n\n\n\n\n\n\n\n\n\n\n\nExisting Vegetation Height"
   },
   {
     "objectID": "about.html",
@@ -126,6 +84,55 @@
     "text": "Questions? LANDFIRE is here to help\n\nGet in touch with TNC Ecologist, Randy Swaty, (Landscape assessment creator and TNC Ecologist)\nAsk the LANDFIRE Helpdesk\nSearch (& subscribe to) the LANDFIRE YouTube Channel (see tutorials, Office Hours, quick demonstrations)\nSee how others are putting LANDFIRE products to work\nJoin the LANDFIRE Newsletter 2-min read\nCheck out our other LANDFIRE-Powered Assessments Hub"
   },
   {
+    "objectID": "present.html",
+    "href": "present.html",
+    "title": "Present: Current Ecosystem Conditions",
+    "section": "",
+    "text": "LANDFIRE’s Existing Vegetation Type, Cover and Height datasets describe vegetation conditions.\nRead more about LANDFIRE Vegetation Products"
+  },
+  {
+    "objectID": "present.html#map-of-prevalent-existing-vegetation-types-height-and-cover",
+    "href": "present.html#map-of-prevalent-existing-vegetation-types-height-and-cover",
+    "title": "Present: Current Ecosystem Conditions",
+    "section": "Map of prevalent existing vegetation types, height and cover",
+    "text": "Map of prevalent existing vegetation types, height and cover\nIn the map below we present the most dominant Existing Vegetation Types, Height and Cover classes per 10k acre hexagon. The map is followed by charts.\nThe LANDFIRE datasets are developed and delivered at 30M resolution. This hexagon approach gives estimate for quick review.\nMap tips:\n\nHover over hexagon to get label of selected layer\nIf you have multiple layers selected in top-right layer control box, the top one will be displayed.\nColors of Existing Vegetation Cover and Height charts below match those of the map\n\n\n\n\n\n\n\n\n\nTop Existing Vegetation Types\n\n\n\n\n\n\n\n\n\n\n\n\nExisting Vegetation Cover\n\n\n\n\n\n\n\n\n\n\n\n\nExisting Vegetation Height"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "LANDFIRE-Powered Landscape Assessment",
+    "section": "",
+    "text": "Two Hearted and Little Two Hearted Watersheds — historical ecosystems, current vegetation, and departure using LANDFIRE products."
+  },
+  {
+    "objectID": "index.html#at-a-glance",
+    "href": "index.html#at-a-glance",
+    "title": "LANDFIRE-Powered Landscape Assessment",
+    "section": "At a glance",
+    "text": "At a glance\n\n\nArea169,998 ac\n\n\nTop historical BpS36.2%Boreal Acidic Peatland Systems\n\n\nTop current EVT23%Laurentian-Acadian Northern Hardwoods Forest\n\n\nMean FRI615 yrarea-weighted\n\n\nConverted land3.1% / 0%Developed · Agriculture (EVT)\n\n\nLifeform86.5% / 2.9% / 6.5%Tree · shrub · herb\n\n\n\nProducts: LF2020_BPS (historical) · LF2025_EVT / EVC / EVH / SClass / VDep (current)"
+  },
+  {
+    "objectID": "index.html#goals",
+    "href": "index.html#goals",
+    "title": "LANDFIRE-Powered Landscape Assessment",
+    "section": "Goals",
+    "text": "Goals\n\n\nWe will use LANDFIRE products to:\n\nCharacterize and map past and present ecosystem conditions.\nExplore historical disturbance patterns.\nSummarize patterns of change and management opportunities.\n\n\nHow to use this assessment\n\nPast — historical BpS and fire-return intervals\n\nPresent — EVT, cover, and height\n\nDeparture — VDep hex map and succession-class charts\n\nData — download AOI + products as a zip\n\nToggle dark / light theme in the upper right · About · Randy Swaty\n\n\n\n\n\n\nPixel Painting by Leo Barch, inspired by Robin Holmes (watercyclecolors.com)."
+  },
+  {
+    "objectID": "index.html#location-of-this-assessment",
+    "href": "index.html#location-of-this-assessment",
+    "title": "LANDFIRE-Powered Landscape Assessment",
+    "section": "Location of this assessment",
+    "text": "Location of this assessment\n\n\n\n\n\n\nGreen line: watershed boundary. TNC properties are a dark grey line with a thicker white casing."
+  },
+  {
+    "objectID": "inputs/two_hearted_tnc_props/two_hearted_tnc_props.html",
+    "href": "inputs/two_hearted_tnc_props/two_hearted_tnc_props.html",
+    "title": "LANDFIRE Landscape Assessment",
+    "section": "",
+    "text": "&lt;!DOCTYPE qgis PUBLIC ‘http://mrcc.com/qgis.dtd’ ‘SYSTEM’&gt;  TNCLands26  ENG dataset\n\nTNC Lands 26\n\nThe TNC Lands spatial dataset represents the lands and waters in which The Nature Conservancy (TNC) currently has, or historically had, an interest, legal or otherwise. The system of record for TNC Lands is the Legal Records Management (LRM) system, which is TNC’s database for all TNC land transactions. The TNC Lands Data Dictionary displays columns, domains, and LRM codes of the TNC Lands Base Layer. Find the Data Dictionary and learn more about TNC Lands on our Connect Page. The types of current land interests represented in the TNC Lands data include: Fee Ownership - Properties where TNC currently holds fee-title or exclusive rights and control over real estate. Fee ownership can include TNC Preserves, Managed Areas, and properties that are held for future transfer. Conservation Easement - Properties where TNC currently holds a conservation easement, which is a legally binding agreement restricting the use of real property for conservation purposes (e.g., no development). The easement may additionally provide the holder (TNC) with affirmative rights, such as the right to monitor species or to manage the land. It may be bound to the title forever or for an expressed term of years. Deed Restriction - Properties where TNC holds a deed restriction, which is a provision placed on a deed restricting or limiting use of the property in some manner (e.g., if the property goes up for sale, TNC gets the first option to purchase). Management Lease or Agreement - An agreement between two parties whereby one party allows the other to use their property for a certain period of time in exchange for a periodic fee. Grazing Lease or Permit - A grazing lease or permit held by the Nature Conservancy. Right of Way - An access agreement held by the Nature Conservancy. Assist - Properties where TNC assisted another agency in protecting. Use a QC Flag is the assist is not required to be entered in LRM Transfer - Properties where TNC historically had a legal interest (fee or easement), then subsequently transferred the interest to a conservation partner\nThis feature layer is a live filtered view of the TNC Lands Authoritative Geospatial Dataset. This layer contains spatial data of current and historical TNC fee lands, conservation easements, deed restrictions, and other land interests. All TNC Lands data, both shareable and non-shareable data are included in this layer. It should only be shared with TNC staff.  Core-Data     This feature dataset is for internal TNC use only. Sharing this data layer is prohibited. Data marked “Internal Only” in the shareable field of this feature dataset should not be shared with the public or conservation partners without the consent of the responsible Chapter. Please use TNC Lands Public Layer for all external content and to share with partners. The Nature Conservancy, Leveraging Our Lands Program, North America Regional Office. Contact TNC Lands Admin at TNCLandsAdmin@tnc.org for assistance.    PROJCRS[“WGS 84 / Pseudo-Mercator”,BASEGEOGCRS[“WGS 84”,ENSEMBLE[“World Geodetic System 1984 ensemble”,MEMBER[“World Geodetic System 1984 (Transit)”],MEMBER[“World Geodetic System 1984 (G730)”],MEMBER[“World Geodetic System 1984 (G873)”],MEMBER[“World Geodetic System 1984 (G1150)”],MEMBER[“World Geodetic System 1984 (G1674)”],MEMBER[“World Geodetic System 1984 (G1762)”],MEMBER[“World Geodetic System 1984 (G2139)”],MEMBER[“World Geodetic System 1984 (G2296)”],ELLIPSOID[“WGS 84”,6378137,298.257223563,LENGTHUNIT[“metre”,1]],ENSEMBLEACCURACY[2.0]],PRIMEM[“Greenwich”,0,ANGLEUNIT[“degree”,0.0174532925199433]],ID[“EPSG”,4326]],CONVERSION[“Popular Visualisation Pseudo-Mercator”,METHOD[“Popular Visualisation Pseudo Mercator”,ID[“EPSG”,1024]],PARAMETER[“Latitude of natural origin”,0,ANGLEUNIT[“degree”,0.0174532925199433],ID[“EPSG”,8801]],PARAMETER[“Longitude of natural origin”,0,ANGLEUNIT[“degree”,0.0174532925199433],ID[“EPSG”,8802]],PARAMETER[“False easting”,0,LENGTHUNIT[“metre”,1],ID[“EPSG”,8806]],PARAMETER[“False northing”,0,LENGTHUNIT[“metre”,1],ID[“EPSG”,8807]]],CS[Cartesian,2],AXIS[“easting (X)”,east,ORDER[1],LENGTHUNIT[“metre”,1]],AXIS[“northing (Y)”,north,ORDER[2],LENGTHUNIT[“metre”,1]],USAGE[SCOPE[“Web mapping and visualisation.”],AREA[“World between 85.06°S and 85.06°N.”],BBOX[-85.06,-180,85.06,180]],ID[“EPSG”,3857]] +proj=merc +a=6378137 +b=6378137 +lat_ts=0 +lon_0=0 +x_0=0 +y_0=0 +k=1 +units=m +nadgrids=@null +wktext +no_defs 3857 3857 EPSG:3857 WGS 84 / Pseudo-Mercator merc EPSG:7030 false"
+  },
+  {
     "objectID": "data.html",
     "href": "data.html",
     "title": "Data",
@@ -144,6 +151,6 @@
     "href": "data.html#download-assessment-products",
     "title": "Data",
     "section": "Download assessment products",
-    "text": "Download assessment products\nThis page packages the AOI and LANDFIRE-derived products for Two Hearted River Watershed into a single zip file.\nDownload assessment_data.zip (5.4 MB)\n\nWhat’s in the zip\n\n\n\n\n\n\n\nPath\nContents\n\n\n\n\naoi/\nAssessment boundary shapefile (boundary.*)\n\n\noutputs/\nClipped LANDFIRE rasters (LF2020 BpS; LF2025 EVT/EVC/EVH/SClass/VDep), attribute CSVs, hex grid, succession-class table (clean_vdep.csv), and landscape_summary.csv\n\n\noutputs/qgis/\nCategorical map GeoTIFFs + matching .qml styles for QGIS (top-10 EVT/BpS/SClass + grey Other; binned EVC/EVH). See QGIS_README.txt. No VDep map layer.\n\n\noutputs/maps/\nPrint-ready PNG (300 dpi) and PDF maps with the same legends\n\n\nconfig.yml / meta.yml\nLandscape name and assessment metadata\n\n\n\nProducts are derived from LANDFIRE and intended as a starting point for further analysis. See About for program context and contacts."
+    "text": "Download assessment products\nThis page packages the AOI and LANDFIRE-derived products for Two Hearted and Little Two Hearted Watersheds into a single zip file.\nDownload assessment_data.zip (7.7 MB)\n\nWhat’s in the zip\n\n\n\n\n\n\n\nPath\nContents\n\n\n\n\naoi/\nAssessment boundary shapefile (boundary.*)\n\n\noutputs/\nClipped LANDFIRE rasters (LF2020 BpS; LF2025 EVT/EVC/EVH/SClass/VDep), attribute CSVs, hex grid, succession-class table (clean_vdep.csv), and landscape_summary.csv\n\n\noutputs/qgis/\nCategorical map GeoTIFFs + matching .qml styles for QGIS (top-10 EVT/BpS/SClass + grey Other; binned EVC/EVH). See QGIS_README.txt. No VDep map layer.\n\n\noutputs/maps/\nPrint-ready PNG (300 dpi) and PDF maps with the same legends\n\n\nconfig.yml / meta.yml\nLandscape name and assessment metadata\n\n\n\nProducts are derived from LANDFIRE and intended as a starting point for further analysis. See About for program context and contacts."
   }
 ]

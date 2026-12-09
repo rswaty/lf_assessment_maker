@@ -23,6 +23,7 @@ library(tmap)
 
 if (file.exists("_config.R")) source("_config.R")
 if (file.exists("_theme.R")) source("_theme.R")
+if (file.exists("_overlays.R")) source("_overlays.R")
 
 shp <- st_read(aoi_shp, quiet = TRUE) |>
   st_transform(crs = 4326)
@@ -117,6 +118,7 @@ bbox_list <- as.list(bbox)
 json_output <- toJSON(bbox_list, keep_vec_names = TRUE)  # if needed elsewhere
 
 # --- Build map ---
+tnc <- if (exists("lf_read_tnc")) lf_read_tnc(inputs_dir) else NULL
 m <- leaflet(hexs) %>%
   addProviderTiles(providers$Esri.WorldTopoMap) %>%
   fitBounds(
@@ -169,12 +171,17 @@ m <- leaflet(hexs) %>%
   
   # Layer control (checkboxes to toggle BPS/FRI)
   addLayersControl(
-    overlayGroups = c("Historical Ecosystems", "Fire Return Interval"),
+    overlayGroups = lf_with_tnc_group(
+      c("Historical Ecosystems", "Fire Return Interval"),
+      tnc
+    ),
     options = layersControlOptions(collapsed = FALSE)
   ) %>%
   
   # Start with FRI hidden (optional)
   hideGroup("Fire Return Interval")
+
+m <- lf_add_tnc(m, tnc)
 # 
 # # --- FRI Legend (explicit labels & colors) ---
 # m <- m %>%

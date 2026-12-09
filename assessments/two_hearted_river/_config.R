@@ -1,4 +1,4 @@
-landscape_name <- "Two Hearted River Watershed"
+landscape_name <- "Two Hearted and Little Two Hearted Watersheds"
 aoi_shp <- "aoi/boundary.shp"
 hexes_gpkg <- "outputs/landfire_hexes.gpkg"
 outputs_dir <- "outputs"

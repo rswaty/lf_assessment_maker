@@ -149,7 +149,7 @@ page_layout_for_aoi <- function(aoi_sf) {
 }
 
 build_one_print_map <- function(tif_path, classes_csv, aoi_sf, title, subtitle, credit,
-                                out_png, out_pdf = NULL, layout = NULL) {
+                                out_png, out_pdf = NULL, layout = NULL, tnc_sf = NULL) {
   suppressPackageStartupMessages({
     library(terra)
     library(sf)
@@ -201,6 +201,25 @@ build_one_print_map <- function(tif_path, classes_csv, aoi_sf, title, subtitle, 
       ggplot2::aes(x = .data$x, y = .data$y, fill = .data$code)
     ) +
     ggplot2::geom_sf(data = aoi, fill = NA, color = "#1C2421", linewidth = 0.45) +
+    {
+      if (!is.null(tnc_sf) && nrow(tnc_sf) > 0) {
+        tnc_draw <- sf::st_zm(
+          sf::st_transform(tnc_sf, terra::crs(r)),
+          drop = TRUE,
+          what = "ZM"
+        )
+        list(
+          ggplot2::geom_sf(
+            data = tnc_draw, inherit.aes = FALSE,
+            fill = NA, color = "#FFFFFF", linewidth = 1.15
+          ),
+          ggplot2::geom_sf(
+            data = tnc_draw, inherit.aes = FALSE,
+            fill = NA, color = "#3A3A3A", linewidth = 0.5
+          )
+        )
+      }
+    } +
     ggplot2::scale_fill_manual(values = cols, name = NULL, drop = FALSE) +
     ggplot2::coord_sf(expand = FALSE) +
     ggplot2::theme_void(base_size = 11) +
@@ -342,6 +361,21 @@ run_print_maps <- function(outdir, landscape_name = NULL) {
   aoi_path <- file.path(outdir, "aoi", "boundary.shp")
   if (!file.exists(aoi_path)) stop("Missing AOI shapefile: ", aoi_path, call. = FALSE)
   aoi <- sf::st_read(aoi_path, quiet = TRUE)
+  tnc <- NULL
+  tnc_hits <- list.files(
+    file.path(outdir, "inputs"),
+    pattern = "[Tt][Nn][Cc].*\\.shp$",
+    recursive = TRUE,
+    full.names = TRUE
+  )
+  if (length(tnc_hits)) {
+    tnc <- tryCatch(sf::st_read(tnc_hits[[1]], quiet = TRUE), error = function(e) NULL)
+    if (!is.null(tnc) && nrow(tnc) > 0) {
+      message("Print maps include TNC property boundaries (", nrow(tnc), " features)")
+    } else {
+      tnc <- NULL
+    }
+  }
   # Page orientation from AOI in projected meters (match map CRS via first raster if present)
   sample_tif <- file.path(qgis_dir, "evt_map.tif")
   aoi_for_layout <- aoi
@@ -399,10 +433,15 @@ run_print_maps <- function(outdir, landscape_name = NULL) {
       aoi_sf = aoi,
       title = spec$title,
       subtitle = landscape_name,
-      credit = spec$credit,
+      credit = if (is.null(tnc)) {
+        spec$credit
+      } else {
+        paste0(spec$credit, " · TNC properties: dark grey line, white casing")
+      },
       out_png = png,
       out_pdf = pdf,
-      layout = layout
+      layout = layout,
+      tnc_sf = tnc
     )
     file.copy(png, file.path(web_maps, basename(png)), overwrite = TRUE)
     if (file.exists(pdf)) {
@@ -448,4 +487,253 @@ run_print_maps <- function(outdir, landscape_name = NULL) {
   )
 
   invisible(list(maps_dir = maps_dir, web_maps = web_maps, index = idx, layout = layout))
+}
+
+# Quiet sequential ramp: pale at short intervals, a little deeper at long ones.
+# One hue family, small lightness change — not a hot-to-cold fire ramp.
+fri_gradient_colors <- function() {
+  # Short intervals stay a visible sand so they do not read as blank paper.
+  # Long intervals settle into a muted green. No red-to-blue swing.
+  c("#E7D7C3", "#DDD4C4", "#C5CFC4", "#9AAEA3", "#6D877C", "#3E564E")
+}
+
+#' Historical mean fire-return interval from BpS FRI_ALLFIR.
+#' Water and non-burnable cells (FRI missing, <= 0, or -9999) are left blank.
+build_fri_print_map <- function(bps_tif, bps_atts_csv, aoi_sf, title, subtitle, credit,
+                                out_png, out_pdf = NULL, layout = NULL, tnc_sf = NULL,
+                                max_years = NULL, colors = NULL, trans = "log10") {
+  suppressPackageStartupMessages({
+    library(terra)
+    library(sf)
+    library(ggplot2)
+  })
+  if (!requireNamespace("patchwork", quietly = TRUE)) {
+    stop("Package 'patchwork' is required for print maps", call. = FALSE)
+  }
+
+  bps <- terra::rast(bps_tif)
+  atts <- utils::read.csv(bps_atts_csv, stringsAsFactors = FALSE)
+  fri_col <- if ("FRI_ALLFIR" %in% names(atts)) "FRI_ALLFIR" else "fri_allfir"
+  if (!fri_col %in% names(atts)) {
+    stop("Attribute table has no FRI_ALLFIR / all-fire column", call. = FALSE)
+  }
+  value_col <- if ("VALUE" %in% names(atts)) "VALUE" else "value"
+  name_col <- if ("BPS_NAME" %in% names(atts)) "BPS_NAME" else NULL
+
+  # FRI_ALLFIR <= 0 (including LANDFIRE -9999) is water or non-burnable.
+  # Do not key off the word "barren": pine barrens are burnable and have short FRIs.
+  fri_num <- suppressWarnings(as.numeric(atts[[fri_col]]))
+  fri_num[is.na(fri_num) | fri_num <= 0] <- NA_real_
+  if (!is.null(name_col)) {
+    exact_nonburn <- grepl(
+      "^(open water|barren-rock|snow|ice|developed|agriculture|quarr)",
+      atts[[name_col]],
+      ignore.case = TRUE
+    )
+    fri_num[exact_nonburn] <- NA_real_
+  }
+  if (!is.null(max_years)) {
+    fri_num[!is.na(fri_num) & fri_num >= max_years] <- NA_real_
+  }
+  rcl <- cbind(as.numeric(atts[[value_col]]), fri_num)
+  fri_r <- terra::classify(bps, rcl, others = NA)
+
+  aoi <- sf::st_transform(aoi_sf, terra::crs(fri_r))
+  if (is.null(layout)) layout <- page_layout_for_aoi(aoi)
+
+  df <- terra::as.data.frame(fri_r, xy = TRUE, na.rm = TRUE)
+  names(df)[3] <- "fri"
+  fri_min <- min(df$fri, na.rm = TRUE)
+  fri_max <- max(df$fri, na.rm = TRUE)
+  scale_max <- if (!is.null(max_years)) max_years else fri_max
+  if (identical(trans, "log10")) {
+    break_candidates <- c(5, 10, 25, 50, 100, 250, 500, 1000, 2000)
+    breaks <- break_candidates[break_candidates > fri_min * 0.95 & break_candidates < scale_max * 1.05]
+    if (length(breaks) < 3) {
+      breaks <- unique(round(exp(seq(log(fri_min), log(scale_max), length.out = 5))))
+    }
+  } else {
+    break_candidates <- c(5, 10, 25, 50, 75, 100, 250, 500, 1000, 2000)
+    breaks <- break_candidates[break_candidates >= fri_min & break_candidates <= scale_max]
+    if (length(breaks) < 3) {
+      breaks <- unique(round(seq(fri_min, scale_max, length.out = 5)))
+    }
+  }
+  cols <- if (is.null(colors)) fri_gradient_colors() else colors
+
+  p_map <- ggplot2::ggplot() +
+    ggplot2::geom_raster(
+      data = df,
+      ggplot2::aes(x = .data$x, y = .data$y, fill = .data$fri)
+    ) +
+    ggplot2::geom_sf(data = aoi, fill = NA, color = "#1C2421", linewidth = 0.45) +
+    {
+      if (!is.null(tnc_sf) && nrow(tnc_sf) > 0) {
+        tnc_draw <- sf::st_zm(
+          sf::st_transform(tnc_sf, terra::crs(fri_r)),
+          drop = TRUE,
+          what = "ZM"
+        )
+        list(
+          ggplot2::geom_sf(
+            data = tnc_draw, inherit.aes = FALSE,
+            fill = NA, color = "#FFFFFF", linewidth = 1.05
+          ),
+          ggplot2::geom_sf(
+            data = tnc_draw, inherit.aes = FALSE,
+            fill = NA, color = "#3A3A3A", linewidth = 0.45
+          )
+        )
+      }
+    } +
+    ggplot2::scale_fill_gradientn(
+      colors = cols,
+      trans = trans,
+      limits = c(fri_min, scale_max),
+      breaks = breaks,
+      labels = scales::label_comma(accuracy = 1)(breaks),
+      na.value = "white",
+      name = "Years"
+    ) +
+    ggplot2::coord_sf(expand = FALSE) +
+    ggplot2::theme_void(base_size = 11) +
+    ggplot2::theme(
+      legend.position = "right",
+      legend.title = ggplot2::element_text(color = "#1C2421", size = 11, face = "bold"),
+      legend.text = ggplot2::element_text(color = "#1C2421", size = 9),
+      legend.key.height = grid::unit(4.2, "cm"),
+      legend.key.width = grid::unit(0.45, "cm"),
+      legend.margin = ggplot2::margin(0, 8, 0, 4),
+      plot.margin = ggplot2::margin(4, 8, 4, 8),
+      plot.background = ggplot2::element_rect(fill = "white", color = NA)
+    ) +
+    ggplot2::guides(
+      fill = ggplot2::guide_colorbar(
+        title.position = "top",
+        barheight = grid::unit(5.2, "cm"),
+        barwidth = grid::unit(0.42, "cm"),
+        frame.colour = "#1C2421",
+        frame.linewidth = 0.3,
+        ticks.colour = "#1C2421"
+      )
+    )
+
+  p_title <- ggplot2::ggplot() +
+    ggplot2::theme_void() +
+    ggplot2::labs(title = title, subtitle = subtitle) +
+    ggplot2::theme(
+      plot.title = ggplot2::element_text(
+        face = "bold", color = "#1B3D34", size = 18, hjust = 0,
+        margin = ggplot2::margin(b = 2)
+      ),
+      plot.subtitle = ggplot2::element_text(
+        color = "#5C6B64", size = 12, hjust = 0,
+        margin = ggplot2::margin(b = 2)
+      ),
+      plot.margin = ggplot2::margin(8, 12, 2, 12),
+      plot.background = ggplot2::element_rect(fill = "white", color = NA)
+    )
+
+  p_footer <- footer_with_scale(aoi, credit, layout)
+  page <- p_title / p_map / p_footer +
+    patchwork::plot_layout(heights = c(0.10, 0.74, 0.16))
+  page <- page & ggplot2::theme(
+    plot.background = ggplot2::element_rect(fill = "white", color = NA)
+  )
+
+  ensure_dir(dirname(out_png))
+  ggplot2::ggsave(
+    out_png, page,
+    width = layout$page_width,
+    height = layout$page_height,
+    units = "in",
+    dpi = 300,
+    bg = "white"
+  )
+  if (!is.null(out_pdf)) {
+    ok <- FALSE
+    if (isTRUE(capabilities("cairo"))) {
+      ok <- isTRUE(tryCatch({
+        ggplot2::ggsave(
+          out_pdf, page,
+          width = layout$page_width,
+          height = layout$page_height,
+          units = "in",
+          device = grDevices::cairo_pdf,
+          bg = "white"
+        )
+        TRUE
+      }, error = function(e) FALSE))
+    }
+    if (!ok) {
+      ggplot2::ggsave(
+        out_pdf, page,
+        width = layout$page_width,
+        height = layout$page_height,
+        units = "in",
+        bg = "white"
+      )
+    }
+  }
+  invisible(list(
+    png = out_png,
+    pdf = out_pdf,
+    fri_min = fri_min,
+    fri_max = fri_max,
+    n_cells = nrow(df)
+  ))
+}
+
+#' Draft letter-size FRI map for an assessment. Not added to the data-page index.
+draft_fri_print_map <- function(outdir, landscape_name = NULL) {
+  outdir <- normalizePath(outdir, winslash = "/", mustWork = TRUE)
+  outputs_dir <- file.path(outdir, "outputs")
+  bps_tif <- file.path(outputs_dir, "bps_aoi.tif")
+  bps_csv <- file.path(outputs_dir, "bps_aoi_attributes.csv")
+  if (!file.exists(bps_tif) || !file.exists(bps_csv)) {
+    stop("Need outputs/bps_aoi.tif and bps_aoi_attributes.csv", call. = FALSE)
+  }
+  if (is.null(landscape_name) || !nzchar(landscape_name)) {
+    cfg <- file.path(outdir, "config.yml")
+    landscape_name <- "Landscape"
+    if (file.exists(cfg)) {
+      lines <- readLines(cfg, warn = FALSE)
+      hit <- grep("^landscape_name:", lines, value = TRUE)
+      if (length(hit)) {
+        landscape_name <- sub("^landscape_name:\\s*", "", hit[[1]])
+        landscape_name <- gsub("^['\"]|['\"]$", "", landscape_name)
+      }
+    }
+  }
+  aoi <- sf::st_read(file.path(outdir, "aoi", "boundary.shp"), quiet = TRUE)
+  aoi_m <- sf::st_transform(aoi, terra::crs(terra::rast(bps_tif)))
+  layout <- page_layout_for_aoi(aoi_m)
+  tnc <- NULL
+  tnc_hits <- list.files(
+    file.path(outdir, "inputs"),
+    pattern = "[Tt][Nn][Cc].*\\.shp$",
+    recursive = TRUE,
+    full.names = TRUE
+  )
+  if (length(tnc_hits)) {
+    tnc <- tryCatch(sf::st_read(tnc_hits[[1]], quiet = TRUE), error = function(e) NULL)
+  }
+  maps_dir <- ensure_dir(file.path(outputs_dir, "maps"))
+  png <- file.path(maps_dir, "fri_map_draft.png")
+  pdf <- file.path(maps_dir, "fri_map_draft.pdf")
+  build_fri_print_map(
+    bps_tif = bps_tif,
+    bps_atts_csv = bps_csv,
+    aoi_sf = aoi,
+    title = "Historical Mean Fire Return Interval",
+    subtitle = paste0(landscape_name, "  ·  under 100 years"),
+    credit = "LANDFIRE LF2020 BpS, all-fire mean FRI. Red is a shorter interval and fades to white near 100 years. Intervals of 100 years or more, and water or non-burnable areas, are blank.",
+    out_png = png,
+    out_pdf = pdf,
+    layout = layout,
+    tnc_sf = tnc,
+    max_years = 100,
+    trans = "identity",
+    colors = c("#9E1B1B", "#D24A3C", "#EE8B78", "#F7C9C0", "#FFFFFF")
+  )
 }

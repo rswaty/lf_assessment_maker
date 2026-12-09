@@ -13,6 +13,7 @@
         <paletteEntry value="7" color="#A5D6A7" label="Tree 5–10 m" alpha="255"/>
         <paletteEntry value="8" color="#66BB6A" label="Tree 10–20 m" alpha="255"/>
         <paletteEntry value="9" color="#1B5E20" label="Tree &gt;20 m" alpha="255"/>
+        <paletteEntry value="10" color="#D0D0D0" label="Other" alpha="255"/>
       </colorPalette>
     </rasterrenderer>
   </pipe>

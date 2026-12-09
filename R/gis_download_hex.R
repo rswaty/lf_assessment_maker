@@ -1,6 +1,24 @@
 # Download LANDFIRE stack (optional) and build attributed hex grid.
 # Products: LF2020 BPS (current historical) + LF2025 vegetation / VDep.
 
+# TRUE when the raster extent covers the AOI (1-pixel tolerance).
+landfire_stack_covers_aoi <- function(tif_path, aoi_sf) {
+  if (!file.exists(tif_path)) return(FALSE)
+  r <- terra::rast(tif_path)
+  aoi_v <- tryCatch(
+    terra::project(terra::vect(aoi_sf), terra::crs(r)),
+    error = function(e) NULL
+  )
+  if (is.null(aoi_v)) return(FALSE)
+  e_a <- terra::ext(aoi_v)
+  e_r <- terra::ext(r)
+  res <- terra::res(r)
+  e_a[1] >= e_r[1] - res[[1]] &&
+    e_a[2] <= e_r[2] + res[[1]] &&
+    e_a[3] >= e_r[3] - res[[2]] &&
+    e_a[4] <= e_r[4] + res[[2]]
+}
+
 resolve_layer <- function(stacked, patterns, label) {
   nms <- names(stacked)
   for (pat in patterns) {
@@ -78,8 +96,9 @@ run_download_and_hex <- function(
   evh_conus_atts <- read.csv(file.path(inputs_dir, "LF22_EVH_230_acc.csv"))
 
   dest_tif <- file.path(inputs_dir, "landfire_data.tif")
+  provided_stack <- !is.null(landfire_tif) && nzchar(landfire_tif)
 
-  if (!is.null(landfire_tif) && nzchar(landfire_tif)) {
+  if (provided_stack) {
     landfire_tif <- normalizePath(landfire_tif, winslash = "/", mustWork = TRUE)
     if (!identical(normalizePath(landfire_tif), normalizePath(dest_tif, mustWork = FALSE))) {
       file.copy(landfire_tif, dest_tif, overwrite = TRUE)
@@ -92,12 +111,30 @@ run_download_and_hex <- function(
         file.copy(src_aux, paste0(dest_tif, ".aux.xml"), overwrite = TRUE)
       }
     }
-    message("Using provided LANDFIRE stack: ", dest_tif)
-  } else if (file.exists(dest_tif)) {
-    message("Using existing LANDFIRE stack: ", dest_tif)
-  } else if (skip_download) {
-    stop("No landfire_data.tif found and --skip-download was set", call. = FALSE)
-  } else {
+  }
+
+  # A stack clipped to an older, smaller AOI must not be reused after the boundary grows.
+  if (file.exists(dest_tif) && !landfire_stack_covers_aoi(dest_tif, shp)) {
+    if (skip_download || provided_stack) {
+      stop(
+        "LANDFIRE stack does not cover the full AOI: ", dest_tif,
+        ". Omit --skip-download so a new stack can be downloaded, or pass a stack that includes the whole boundary.",
+        call. = FALSE
+      )
+    }
+    message("Existing LANDFIRE stack does not cover the AOI. Downloading a new stack...")
+    unlink(c(
+      dest_tif,
+      paste0(tools::file_path_sans_ext(dest_tif), ".tfw"),
+      paste0(dest_tif, ".aux.xml"),
+      file.path(inputs_dir, "landfire_data.zip")
+    ))
+  }
+
+  if (!file.exists(dest_tif)) {
+    if (skip_download) {
+      stop("No landfire_data.tif found and --skip-download was set", call. = FALSE)
+    }
     if (!nzchar(email)) {
       stop("LANDFIRE email required. Pass --email or set LANDFIRE_EMAIL.", call. = FALSE)
     }
@@ -134,6 +171,8 @@ run_download_and_hex <- function(
       new_file_path <- file.path(inputs_dir, paste0("landfire_data", file_extension))
       file.rename(file, new_file_path)
     }
+  } else {
+    message("Using existing LANDFIRE stack: ", dest_tif)
   }
 
   stacked_rasters <- rast(dest_tif)

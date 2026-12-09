@@ -12,6 +12,7 @@
         <paletteEntry value="6" color="#C8E6C9" label="Tree cover ≤40%" alpha="255"/>
         <paletteEntry value="7" color="#66BB6A" label="Tree cover 41–60%" alpha="255"/>
         <paletteEntry value="8" color="#1B5E20" label="Tree cover &gt;60%" alpha="255"/>
+        <paletteEntry value="9" color="#D0D0D0" label="Other" alpha="255"/>
       </colorPalette>
     </rasterrenderer>
   </pipe>

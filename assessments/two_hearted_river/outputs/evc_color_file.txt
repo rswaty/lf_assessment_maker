@@ -8,6 +8,7 @@
 23,102,102,102,255,Developed-Medium Intensity
 24,51,51,51,255,Developed-High Intensity
 25,0,0,0,255,Developed-Roads
+31,192,180,176,255,Barren
 65,214,210,77,255,NASS-Close Grown Crop
 110,228,239,224,255,Tree Cover = 10%
 111,226,238,222,255,Tree Cover = 11%
@@ -196,4 +197,6 @@
 370,0,130,106,255,Herb Cover = 70%
 371,0,129,108,255,Herb Cover = 71%
 372,0,128,110,255,Herb Cover = 72%
+373,0,128,111,255,Herb Cover = 73%
+374,0,127,113,255,Herb Cover = 74%
 375,0,126,115,255,Herb Cover = 75%

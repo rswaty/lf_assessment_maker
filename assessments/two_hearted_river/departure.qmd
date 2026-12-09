@@ -16,6 +16,7 @@ library(leaflet.providers)
 
 if (file.exists("_config.R")) source("_config.R")
 if (file.exists("_theme.R")) source("_theme.R")
+if (file.exists("_overlays.R")) source("_overlays.R")
 
 bps_list <- read_csv(file.path(outputs_dir, "bps_aoi_attributes.csv"), show_col_types = FALSE) |>
   filter(BPS_NAME != "Open Water") |>
@@ -66,7 +67,8 @@ if (!file.exists(hexes_gpkg)) {
   )
   bbox <- st_bbox(hexs_vdep)
 
-  leaflet(hexs_vdep) %>%
+  tnc <- if (exists("lf_read_tnc")) lf_read_tnc(inputs_dir) else NULL
+  m <- leaflet(hexs_vdep) %>%
     addProviderTiles(providers$Esri.WorldTopoMap) %>%
     fitBounds(bbox[["xmin"]], bbox[["ymin"]], bbox[["xmax"]], bbox[["ymax"]]) %>%
     addPolygons(
@@ -78,14 +80,20 @@ if (!file.exists(hexes_gpkg)) {
         is.na(vdep_value),
         "Water / no VDep",
         paste0("VDep: ", vdep_value)
-      )
+      ),
+      group = "Vegetation Departure"
     ) %>%
     addLegend(
       pal = pal,
       values = ~vdep_value,
       title = "VDep",
       opacity = 0.9
+    ) %>%
+    addLayersControl(
+      overlayGroups = lf_with_tnc_group("Vegetation Departure", tnc),
+      options = layersControlOptions(collapsed = FALSE)
     )
+  lf_add_tnc(m, tnc)
 }
 ```
 
