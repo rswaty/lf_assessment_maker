@@ -1,5 +1,6 @@
 landscape_name: Lolo National Forest
 slug: lolo
+data_release_url: https://github.com/rswaty/lf_assessment_maker/releases/download/data-lolo/assessment_data.zip
 region: '01'
 forestnumber: '16'
 source: USDA Forest Service Administrative Forest Boundaries

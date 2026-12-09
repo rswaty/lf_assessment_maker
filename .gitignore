@@ -3,6 +3,11 @@
 .RData
 .Ruserdata
 
+# Data zips live on GitHub Releases; maps are tracked only under docs/<slug>/downloads/maps/
+assessments/*/downloads/
+docs/*/downloads/assessment_data.zip
+assessments/*/outputs/maps/
+
 # Large / generated assessment artifacts
 assessments/*/inputs/landfire_data.*
 assessments/*/outputs/*.tif

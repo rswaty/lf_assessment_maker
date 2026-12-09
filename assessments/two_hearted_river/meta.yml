@@ -1,5 +1,6 @@
 landscape_name: Two Hearted and Little Two Hearted Watersheds
 slug: two_hearted
+data_release_url: https://github.com/rswaty/lf_assessment_maker/releases/download/data-two_hearted/assessment_data.zip
 huc10: '0402020103'
 huc12: '040202010401,040202010402'
 source: Michigan EGLE Watershed Boundary (HUC10 Two Hearted River; HUC12 Little Two

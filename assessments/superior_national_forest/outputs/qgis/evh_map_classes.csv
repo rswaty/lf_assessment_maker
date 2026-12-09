@@ -1,0 +1,11 @@
+"value","label","color","acres","rel_percent"
+1,"Open Water","#0070FF",331685,8.5
+2,"Developed","#8A8A8A",56012,1.4
+3,"Agriculture","#E6C35C",129,0
+4,"Herb","#C5E17A",137617,3.5
+5,"Shrub","#B08968",69092,1.8
+6,"Tree <5 m","#E8F5E9",12034,0.3
+7,"Tree 5–10 m","#A5D6A7",353929,9
+8,"Tree 10–20 m","#66BB6A",2919125,75.1
+9,"Tree >20 m","#1B5E20",10204,0.3
+10,"Other","#D0D0D0",3579,0.1

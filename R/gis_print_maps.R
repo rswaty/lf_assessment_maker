@@ -413,6 +413,16 @@ run_print_maps <- function(outdir, landscape_name = NULL) {
       stem = "evh_map",
       title = "Vegetation Height",
       credit = "LANDFIRE LF2025 EVH · binned height classes for readability"
+    ),
+    list(
+      stem = "fbfm13_map",
+      title = "Fire Behavior Fuel Model 13 (FBFM13)",
+      credit = "LANDFIRE LF2025 FBFM13 · top 10 classes by area; all others light grey"
+    ),
+    list(
+      stem = "fbfm40_map",
+      title = "Fire Behavior Fuel Model 40 (FBFM40)",
+      credit = "LANDFIRE LF2025 FBFM40 · top 10 classes by area; all others light grey"
     )
   )
 

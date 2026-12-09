@@ -1,5 +1,6 @@
 landscape_name: Rio Grande National Forest
 slug: rio_grande
+data_release_url: https://github.com/rswaty/lf_assessment_maker/releases/download/data-rio_grande/assessment_data.zip
 region: '02'
 forestnumber: 09
 source: USDA Forest Service Administrative Forest Boundaries

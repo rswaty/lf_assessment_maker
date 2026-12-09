@@ -1,5 +1,5 @@
 LANDFIRE-Powered Landscape Assessment — data package
-Created: 2026-12-09 13:56:55 EST
+Created: 2026-12-09 16:21:25 EST
 
 Contents:
   aoi/            Assessment boundary shapefile

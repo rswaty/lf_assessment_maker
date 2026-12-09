@@ -463,6 +463,10 @@ publish_assessment_pages <- function(outdir, repo_root = NULL, slug = NULL,
   junk <- file.path(dest, "assessments")
   if (dir.exists(junk)) unlink(junk, recursive = TRUE)
 
+  # The data zip is hosted on GitHub Releases, not in git: keep it out of docs/
+  zip_copy <- file.path(dest, "downloads", "assessment_data.zip")
+  if (file.exists(zip_copy)) unlink(zip_copy)
+
   # Remove obsolete root-level site files from earlier single-assessment publishes
   keep <- c(slug, "index.html", ".nojekyll")
   for (nm in list.files(pages_root, all.files = TRUE, no.. = TRUE)) {

@@ -116,6 +116,45 @@ hexs2 <- hexs %>%
     by = "evh_value"
   )
 
+# Optional FBFM13 & FBFM40 fuel model colors from attribute CSVs
+has_fbfm13 <- "fbfm13_value" %in% names(hexs2) &&
+  file.exists(file.path(outputs_dir, "fbfm13_aoi_attributes.csv"))
+if (has_fbfm13) {
+  fbfm13_lut <- read.csv(file.path(outputs_dir, "fbfm13_aoi_attributes.csv")) %>%
+    dplyr::mutate(
+      fbfm13_value = as.integer(VALUE),
+      fbfm13_hex = ifelse(
+        fbfm13_value == -9999 | is.na(R),
+        no_data_color,
+        rgb(R, G, B, maxColorValue = 255)
+      )
+    ) %>%
+    dplyr::distinct(fbfm13_value, .keep_all = TRUE) %>%
+    dplyr::select(fbfm13_value, fbfm13_hex)
+  hexs2 <- hexs2 %>%
+    mutate(fbfm13_value = as.integer(fbfm13_value)) %>%
+    left_join(fbfm13_lut, by = "fbfm13_value")
+}
+
+has_fbfm40 <- "fbfm40_value" %in% names(hexs2) &&
+  file.exists(file.path(outputs_dir, "fbfm40_aoi_attributes.csv"))
+if (has_fbfm40) {
+  fbfm40_lut <- read.csv(file.path(outputs_dir, "fbfm40_aoi_attributes.csv")) %>%
+    dplyr::mutate(
+      fbfm40_value = as.integer(VALUE),
+      fbfm40_hex = ifelse(
+        fbfm40_value == -9999 | is.na(R),
+        no_data_color,
+        rgb(R, G, B, maxColorValue = 255)
+      )
+    ) %>%
+    dplyr::distinct(fbfm40_value, .keep_all = TRUE) %>%
+    dplyr::select(fbfm40_value, fbfm40_hex)
+  hexs2 <- hexs2 %>%
+    mutate(fbfm40_value = as.integer(fbfm40_value)) %>%
+    left_join(fbfm40_lut, by = "fbfm40_value")
+}
+
 # Optional sanity checks (helpful during development)
 evc_missing <- setdiff(unique(hexs2$evc_value), evc_lut$Value)
 evh_missing <- setdiff(unique(hexs2$evh_value), evh_lut$Value)
@@ -196,22 +235,69 @@ m <- leaflet(hexs2) %>%
       textsize = "15px", direction = "auto"
     ),
     group = "Existing Vegetation Height"
-  ) %>%
-  
+  )
+
+overlay_groups <- c(
+  "Existing Vegetation Type",
+  "Existing Vegetation Cover",
+  "Existing Vegetation Height"
+)
+
+if (has_fbfm13) {
+  m <- m %>%
+    addPolygons(
+      fillColor = ~ifelse(is.na(fbfm13_value) | fbfm13_value == -9999 | is.na(fbfm13_hex), no_data_color, fbfm13_hex),
+      color = "#BDBDC3",
+      weight = 1,
+      opacity = 1,
+      fillOpacity = 1.0,
+      highlightOptions = highlightOptions(
+        weight = 2, color = "#666", fillOpacity = 1.0, bringToFront = TRUE
+      ),
+      label = ~paste0("FBFM13: ", fbfm13_name),
+      labelOptions = labelOptions(
+        style = list("font-weight" = "normal", padding = "3px 8px"),
+        textsize = "15px", direction = "auto"
+      ),
+      group = "FBFM13"
+    )
+  overlay_groups <- c(overlay_groups, "FBFM13")
+}
+
+if (has_fbfm40) {
+  m <- m %>%
+    addPolygons(
+      fillColor = ~ifelse(is.na(fbfm40_value) | fbfm40_value == -9999 | is.na(fbfm40_hex), no_data_color, fbfm40_hex),
+      color = "#BDBDC3",
+      weight = 1,
+      opacity = 1,
+      fillOpacity = 1.0,
+      highlightOptions = highlightOptions(
+        weight = 2, color = "#666", fillOpacity = 1.0, bringToFront = TRUE
+      ),
+      label = ~paste0("FBFM40: ", fbfm40_name),
+      labelOptions = labelOptions(
+        style = list("font-weight" = "normal", padding = "3px 8px"),
+        textsize = "15px", direction = "auto"
+      ),
+      group = "FBFM40"
+    )
+  overlay_groups <- c(overlay_groups, "FBFM40")
+}
+
+m <- m %>%
   # Layer control
   addLayersControl(
-    overlayGroups = lf_with_tnc_group(
-      c("Existing Vegetation Type",
-        "Existing Vegetation Cover",
-        "Existing Vegetation Height"),
-      tnc
-    ),
+    overlayGroups = lf_with_tnc_group(overlay_groups, tnc),
     options = layersControlOptions(collapsed = FALSE)
   ) %>%
   
-  # Start with EVC/EVH hidden
+  # Start with EVC/EVH/FBFM hidden
   hideGroup("Existing Vegetation Cover") %>%
   hideGroup("Existing Vegetation Height")
+
+if (has_fbfm13) m <- m %>% hideGroup("FBFM13")
+if (has_fbfm40) m <- m %>% hideGroup("FBFM40")
 
 m <- lf_add_tnc(m, tnc)
 m

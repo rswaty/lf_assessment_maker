@@ -1,0 +1,8 @@
+1608,106,0,138,255,Boreal Acidic Peatland Systems
+1593,255,140,140,255,Boreal Jack Pine-Black Spruce Forest
+1598,255,255,145,255,Boreal White Spruce-Fir-Hardwood Forest-Aspen-Birch
+1597,110,137,70,255,Boreal White Spruce-Fir-Hardwood Forest-Coastal
+1596,147,194,114,255,Boreal White Spruce-Fir-Hardwood Forest-Inland
+1605,69,69,156,255,Eastern Boreal Floodplain
+1602,153,66,100,255,Laurentian Pine-Oak Barrens-Jack Pine
+1610,232,189,255,255,Laurentian-Acadian Alkaline Conifer-Hardwood Swamp

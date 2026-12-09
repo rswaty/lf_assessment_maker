@@ -68,7 +68,9 @@ run_download_and_hex <- function(
     evh = "LF2025_EVH",
     sclass = "LF2025_SClass",
     vdep = "LF2025_VDep",
-    note = "BPS remains LF2020 (latest historical Biophysical Settings). Vegetation/SClass/VDep use LF2025."
+    fbfm13 = "LF2025_FBFM13",
+    fbfm40 = "LF2025_FBFM40",
+    note = "BPS remains LF2020 (latest historical Biophysical Settings). Vegetation/SClass/VDep/FBFM use LF2025."
   )
 
   message("Landscape: ", landscape_name)
@@ -89,6 +91,12 @@ run_download_and_hex <- function(
   )
   vdep_conus_atts <- read.csv(
     "https://landfire.gov/sites/default/files/CSV/LF2025/LF2025_VDep.csv"
+  )
+  fbfm13_conus_atts <- read.csv(
+    "https://landfire.gov/sites/default/files/CSV/LF2025/LF2025_FBFM13.csv"
+  )
+  fbfm40_conus_atts <- read.csv(
+    "https://landfire.gov/sites/default/files/CSV/LF2025/LF2025_FBFM40.csv"
   )
 
   # Accessible color ramps for EVC/EVH maps/charts (Value / CLASSNAMES)
@@ -146,7 +154,9 @@ run_download_and_hex <- function(
       product_manifest$evc,
       product_manifest$evh,
       product_manifest$evt,
-      product_manifest$vdep
+      product_manifest$vdep,
+      product_manifest$fbfm13,
+      product_manifest$fbfm40
     )
     save_file <- tempfile(fileext = ".zip")
     landfireAPIv2(
@@ -184,6 +194,14 @@ run_download_and_hex <- function(
   evh_r <- resolve_layer(stacked_rasters, c("EVH"), "EVH")
   scls_r <- resolve_layer(stacked_rasters, c("SClass", "SCLASS"), "SClass")
   vdep_r <- resolve_layer(stacked_rasters, c("VDep", "VDEP"), "VDep")
+  fbfm13_r <- tryCatch(
+    resolve_layer(stacked_rasters, c("FBFM13", "F13"), "FBFM13"),
+    error = function(e) NULL
+  )
+  fbfm40_r <- tryCatch(
+    resolve_layer(stacked_rasters, c("FBFM40", "F40"), "FBFM40"),
+    error = function(e) NULL
+  )
 
   m2_per_acre <- 4046.8564224
   A_m2 <- acres_target * m2_per_acre
@@ -258,7 +276,31 @@ run_download_and_hex <- function(
     left_join(evt_majority_hex, by = "index") %>%
     left_join(evc_majority_hex, by = "index") %>%
     left_join(evh_majority_hex, by = "index") %>%
-    left_join(vdep_majority_hex, by = "index") |>
+    left_join(vdep_majority_hex, by = "index")
+
+  if (!is.null(fbfm13_r)) {
+    fbfm13_majority_hex <- exact_extract(fbfm13_r, hex_grid_full, "majority", append_cols = "index") %>%
+      left_join(
+        dplyr::select(fbfm13_conus_atts, VALUE, FBFM13),
+        by = c("majority" = "VALUE")
+      ) %>%
+      rename(fbfm13_value = majority, fbfm13_name = FBFM13) |>
+      clean_names()
+    hexs <- left_join(hexs, fbfm13_majority_hex, by = "index")
+  }
+
+  if (!is.null(fbfm40_r)) {
+    fbfm40_majority_hex <- exact_extract(fbfm40_r, hex_grid_full, "majority", append_cols = "index") %>%
+      left_join(
+        dplyr::select(fbfm40_conus_atts, VALUE, FBFM40),
+        by = c("majority" = "VALUE")
+      ) %>%
+      rename(fbfm40_value = majority, fbfm40_name = FBFM40) |>
+      clean_names()
+    hexs <- left_join(hexs, fbfm40_majority_hex, by = "index")
+  }
+
+  hexs <- hexs |>
     clean_names() %>%
     # Water-dominated hexes should not show high VDep
     mutate(
@@ -289,6 +331,8 @@ run_download_and_hex <- function(
     paste0("evh: ", product_manifest$evh),
     paste0("sclass: ", product_manifest$sclass),
     paste0("vdep: ", product_manifest$vdep),
+    paste0("fbfm13: ", product_manifest$fbfm13),
+    paste0("fbfm40: ", product_manifest$fbfm40),
     paste0("note: \"", product_manifest$note, "\"")
   )
   writeLines(yaml_lines, file.path(outputs_dir, "product_manifest.yml"))
@@ -302,12 +346,16 @@ run_download_and_hex <- function(
     evh_r = evh_r,
     scls_r = scls_r,
     vdep_r = vdep_r,
+    fbfm13_r = fbfm13_r,
+    fbfm40_r = fbfm40_r,
     bps_conus_atts = bps_conus_atts,
     evt_conus_atts = evt_conus_atts,
     scl_conus_atts = scl_conus_atts,
     vdep_conus_atts = vdep_conus_atts,
     evc_conus_atts = evc_conus_atts,
     evh_conus_atts = evh_conus_atts,
+    fbfm13_conus_atts = fbfm13_conus_atts,
+    fbfm40_conus_atts = fbfm40_conus_atts,
     product_manifest = product_manifest,
     hex_path = hex_path
   )

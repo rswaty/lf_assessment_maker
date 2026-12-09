@@ -146,6 +146,25 @@ run_clip_and_attributes <- function(gis, inputs_dir, outputs_dir) {
     arrange(desc(REL_PERCENT))
   write_raster_bundle(vdep_aoi, vdep_aoi_atts, "vdep_aoi")
 
+  ## FBFM13 & FBFM40 ----
+  if (!is.null(gis$fbfm13_r)) {
+    message("Clipping FBFM13...")
+    fbfm13_aoi <- gis$fbfm13_r %>% crop(shp) %>% mask(shp)
+    names(fbfm13_aoi) <- "VALUE"
+    fbfm13_aoi_atts <- summarize_cats(fbfm13_aoi, gis$fbfm13_conus_atts, "VALUE") %>%
+      arrange(desc(REL_PERCENT))
+    write_raster_bundle(fbfm13_aoi, fbfm13_aoi_atts, "fbfm13_aoi")
+  }
+
+  if (!is.null(gis$fbfm40_r)) {
+    message("Clipping FBFM40...")
+    fbfm40_aoi <- gis$fbfm40_r %>% crop(shp) %>% mask(shp)
+    names(fbfm40_aoi) <- "VALUE"
+    fbfm40_aoi_atts <- summarize_cats(fbfm40_aoi, gis$fbfm40_conus_atts, "VALUE") %>%
+      arrange(desc(REL_PERCENT))
+    write_raster_bundle(fbfm40_aoi, fbfm40_aoi_atts, "fbfm40_aoi")
+  }
+
   # Pixel-weighted mean VDep (exclude nodata-ish extremes if present)
   vdep_vals <- values(vdep_aoi, mat = FALSE)
   vdep_vals <- vdep_vals[!is.na(vdep_vals) & vdep_vals >= 0 & vdep_vals <= 100]

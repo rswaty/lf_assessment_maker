@@ -299,6 +299,8 @@ write_qgis_readme <- function(qgis_dir) {
     "  scls_map.tif / .qml    Top 10 succession classes by area; Other = light grey",
     "  evc_map.tif / .qml     Cover binned (water / developed / ag / herb / shrub / tree cover classes)",
     "  evh_map.tif / .qml     Height binned (water / developed / ag / herb / shrub / tree height classes)",
+    "  fbfm13_map.tif / .qml  Top 10 FBFM13 fuel models by area; Other = light grey",
+    "  fbfm40_map.tif / .qml  Top 10 FBFM40 fuel models by area; Other = light grey",
     "",
     "Each *_map_classes.csv lists legend value, label, color, acres, and percent.",
     "",
@@ -378,6 +380,18 @@ run_qgis_map_kit <- function(outputs_dir) {
     file.path(outputs_dir, need[["evh"]]), evh_atts,
     evh_bin_id, evh_bin_table(), "evh_map", qgis_dir
   )
+  fbfm13_tif <- file.path(outputs_dir, "fbfm13_aoi.tif")
+  fbfm13_csv <- file.path(outputs_dir, "fbfm13_aoi_attributes.csv")
+  if (file.exists(fbfm13_tif) && file.exists(fbfm13_csv)) {
+    fbfm13_atts <- read_atts(fbfm13_csv)
+    build_top10_map(fbfm13_tif, fbfm13_atts, "FBFM13", "fbfm13_map", qgis_dir)
+  }
+  fbfm40_tif <- file.path(outputs_dir, "fbfm40_aoi.tif")
+  fbfm40_csv <- file.path(outputs_dir, "fbfm40_aoi_attributes.csv")
+  if (file.exists(fbfm40_tif) && file.exists(fbfm40_csv)) {
+    fbfm40_atts <- read_atts(fbfm40_csv)
+    build_top10_map(fbfm40_tif, fbfm40_atts, "FBFM40", "fbfm40_map", qgis_dir)
+  }
   write_qgis_readme(qgis_dir)
   message("QGIS map kit ready: ", qgis_dir)
   invisible(qgis_dir)

@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.7.32">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="The Nature Conservancy’s LANDFIRE Team">
+
+<title>LANDFIRE-Powered Landscape Assessment – LANDFIRE Landscape Assessment</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-2fef5ea3f8957b3e4ecc936fc74692ca.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-845c3b4ecc6a94fa2d04a021ac082449.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-cdbb4ec78a513d3cdbb967a020cfd249.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-845c3b4ecc6a94fa2d04a021ac082449.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<link href="site_libs/htmltools-fill-0.5.9/fill.css" rel="stylesheet">
+<script src="site_libs/htmlwidgets-1.6.4/htmlwidgets.js"></script>
+<script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<link href="site_libs/leaflet-1.3.1/leaflet.css" rel="stylesheet">
+<script src="site_libs/leaflet-1.3.1/leaflet.js"></script>
+<link href="site_libs/leafletfix-1.0.0/leafletfix.css" rel="stylesheet">
+<script src="site_libs/proj4-2.6.2/proj4.min.js"></script>
+<script src="site_libs/Proj4Leaflet-1.0.1/proj4leaflet.js"></script>
+<link href="site_libs/rstudio_leaflet-1.3.1/rstudio_leaflet.css" rel="stylesheet">
+<script src="site_libs/leaflet-binding-2.2.3/leaflet.js"></script>
+<script src="site_libs/leaflet-providers-2.0.0/leaflet-providers_2.0.0.js"></script>
+<script src="site_libs/leaflet-providers-plugin-2.2.3/leaflet-providers-plugin.js"></script>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">LANDFIRE Landscape Assessment</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link active" href="./index.html" aria-current="page"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./past.html"> 
+<span class="menu-text">Past</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./present.html"> 
+<span class="menu-text">Present</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./departure.html"> 
+<span class="menu-text">Departure</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./data.html"> 
+<span class="menu-text">Data</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#at-a-glance" id="toc-at-a-glance" class="nav-link active" data-scroll-target="#at-a-glance">At a glance</a></li>
+  <li><a href="#goals" id="toc-goals" class="nav-link" data-scroll-target="#goals">Goals</a></li>
+  <li><a href="#location-of-this-assessment" id="toc-location-of-this-assessment" class="nav-link" data-scroll-target="#location-of-this-assessment">Location of this assessment</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content column-page-left" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">LANDFIRE-Powered Landscape Assessment</h1>
+</div>
+
+
+
+<div class="quarto-title-meta column-page-left">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>The Nature Conservancy’s LANDFIRE Team </p>
+          </div>
+  </div>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="lf-callout">
+<p><strong>Superior National Forest</strong> — historical ecosystems, current vegetation, and departure using LANDFIRE products.</p>
+</div>
+<section id="at-a-glance" class="level2">
+<h2 class="anchored" data-anchor-id="at-a-glance">At a glance</h2>
+<div class="lf-glance">
+<div class="lf-card">
+<span class="lf-label">Area</span><span class="lf-value">3,893,406 ac</span>
+</div>
+<div class="lf-card">
+<span class="lf-label">Top historical BpS</span><span class="lf-value">42.8%</span><span class="lf-sub">Boreal White Spruce-Fir-Hardwood Forest-Aspen-Birch</span>
+</div>
+<div class="lf-card">
+<span class="lf-label">Top current EVT</span><span class="lf-value">24.4%</span><span class="lf-sub">Laurentian-Acadian Sub-boreal Mesic Balsam Fir-Spruce Forest</span>
+</div>
+<div class="lf-card">
+<span class="lf-label">Mean FRI</span><span class="lf-value">132 yr</span><span class="lf-sub">area-weighted</span>
+</div>
+<div class="lf-card">
+<span class="lf-label">Converted land</span><span class="lf-value">1.4% / 0.1%</span><span class="lf-sub">Developed · Agriculture (EVT)</span>
+</div>
+<div class="lf-card">
+<span class="lf-label">Lifeform</span><span class="lf-value">84.8% / 1.7% / 3.2%</span><span class="lf-sub">Tree · shrub · herb</span>
+</div>
+</div>
+<p class="lf-sub">
+Products: <strong>LF2020_BPS</strong> (historical) · <strong>LF2025_EVT</strong> / EVC / EVH / SClass / VDep (current)
+</p>
+</section>
+<section id="goals" class="level2">
+<h2 class="anchored" data-anchor-id="goals">Goals</h2>
+<div class="lf-goals">
+<div class="lf-goals-copy">
+<p>We will use <a href="https://landfire.gov/" target="blank">LANDFIRE</a> products to:</p>
+<ol type="1">
+<li>Characterize and map past and present ecosystem conditions.</li>
+<li>Explore historical disturbance patterns.</li>
+<li>Summarize patterns of change and management opportunities.</li>
+</ol>
+<section id="how-to-use-this-assessment" class="level3">
+<h3 class="anchored" data-anchor-id="how-to-use-this-assessment">How to use this assessment</h3>
+<ul>
+<li><strong>Past</strong> — historical BpS and fire-return intervals<br>
+</li>
+<li><strong>Present</strong> — EVT, cover, and height<br>
+</li>
+<li><strong>Departure</strong> — VDep hex map and succession-class charts<br>
+</li>
+<li><strong>Data</strong> — download AOI + products as a zip<br>
+</li>
+<li>Toggle dark / light theme in the upper right · <a href="./about.html">About</a> · <a href="mailto:rswaty@tnc.org">Randy Swaty</a></li>
+</ul>
+</section>
+</div>
+<div class="lf-goals-art">
+<p><img src="assets/pixel_painting.png" class="img-fluid" alt="Pixel-based landscape painting by Leo Barch."></p>
+<div class="lf-caption">
+<p>Pixel Painting by Leo Barch, inspired by Robin Holmes (<a href="https://watercyclecolors.com/">watercyclecolors.com</a>).</p>
+</div>
+</div>
+</div>
+</section>
+<section id="location-of-this-assessment" class="level2">
+<h2 class="anchored" data-anchor-id="location-of-this-assessment">Location of this assessment</h2>
+<div class="cell">
+<div class="cell-output-display">
+<div class="leaflet html-widget html-fill-item" id="htmlwidget-66bc3fdcd28122566297" style="width:100%;height:371px;"></div>
+<script type="application/json" data-for="htmlwidget-66bc3fdcd28122566297">{"x":{"options":{"crs":{"crsClass":"L.CRS.EPSG3857","code":null,"proj4def":null,"projectedBounds":null,"options":{}},"attributionControl":true},"calls":[{"method":"createMapPane","args":["tmap402",402]},{"method":"createMapPane","args":["tmap403",403]},{"method":"addLayersControl","args":[[],"shp",{"collapsed":true,"autoZIndex":true,"position":"topleft"}]},{"method":"addProviderTiles","args":["Esri.WorldTopoMap",null,"Esri.WorldTopoMap",{"minZoom":0,"maxZoom":18,"maxNativeZoom":17,"tileSize":256,"subdomains":"abc","errorTileUrl":"","tms":false,"noWrap":false,"zoomOffset":0,"zoomReverse":false,"opacity":1,"zIndex":1,"detectRetina":false,"pane":"tilePane"}]},{"method":"addPolygons","args":[[[[{"lng":[-93.26044859999999,-93.2598335,-93.25971939999999,-93.26044859999999],"lat":[48.6104619,48.61086079999996,48.61039230000002,48.6104619]}],[{"lng":[-93.29125499999999,-93.29046439999999,-93.2910866,-93.29125499999999],"lat":[48.61463980000004,48.61465909999997,48.61452209999998,48.61463980000004]}],[{"lng":[-93.23586039999999,-93.2353246,-93.23564449999999,-93.23586039999999],"lat":[48.6154045,48.61565479999996,48.61524129999999,48.6154045]}],[{"lng":[-93.2876361,-93.2866882,-93.28544909999999,-93.2876361],"lat":[48.61574270000004,48.61908990000001,48.6173951,48.61574270000004]}],[{"lng":[-93.25592949999999,-93.25919789999999,-93.25677499999999,-93.25592949999999],"lat":[48.61592089999999,48.61900090000004,48.61730879999998,48.61592089999999]}],[{"lng":[-93.24679039999999,-93.2293275,-93.24347619999999,-93.24679039999999],"lat":[48.61672280000003,48.62094810000002,48.61421139999996,48.61672280000003]}],[{"lng":[-93.2542278,-93.2504206,-93.246804,-93.2542278],"lat":[48.61736550000001,48.61851639999994,48.61850319999999,48.61736550000001]}],[{"lng":[-93.25437400000001,-93.2535322,-93.25422499999999,-93.25437400000001],"lat":[48.61933569999999,48.61852770000003,48.61817000000006,48.61933569999999]}],[{"lng":[-93.2652945,-93.2671491,-93.2681618,-93.2652945],"lat":[48.6230518,48.61921130000002,48.62146270000004,48.6230518]}],[{"lng":[-93.23697559999999,-93.23933529999999,-93.2372034,-93.23697559999999],"lat":[48.62304330000001,48.62387850000001,48.62356210000004,48.62304330000001]}],[{"lng":[-93.2458123,-93.2477236,-93.24627099999999,-93.2458123],"lat":[48.62303980000002,48.62426580000001,48.62401209999998,48.62303980000002]}],[{"lng":[-93.2299829,-93.22914350000001,-93.22990949999999,-93.2299829],"lat":[48.62328709999999,48.62367770000002,48.62321080000001,48.62328709999999]}],[{"lng":[-93.25741160000001,-93.2554043,-93.25628019999999,-93.25741160000001],"lat":[48.62505079999997,48.62432959999991,48.62387050000007,48.62505079999997]}],[{"lng":[-93.2352873,-93.23497719999999,-93.235855,-93.2352873],"lat":[48.62562329999999,48.62388449999997,48.6229071,48.62562329999999]}],[{"lng":[-93.2411346,-93.24093189999999,-93.24059319999999,-93.2411346],"lat":[48.62483100000001,48.6253737,48.62508869999998,48.62483100000001]}],[{"lng":[-93.2280856,-93.228605,-93.23084740000002,-93.2280856],"lat":[48.62576629999999,48.62527889999996,48.62502969999996,48.62576629999999]}],[{"lng":[-93.2518729,-93.2491921,-93.24945679999999,-93.2518729],"lat":[48.62725669999995,48.62681359999995,48.6250453,48.62725669999995]}],[{"lng":[-93.22993439999999,-93.2310837,-93.23175089999999,-93.22993439999999],"lat":[48.63988949999998,48.64078740000002,48.64142789999995,48.63988949999998]}],[{"lng":[-92.90485919999999,-92.90512749999999,-92.90510599999999,-92.90485919999999],"lat":[46.7880528,46.78787809999997,46.7880474,46.7880528]}],[{"lng":[-92.9077496,-92.90969509999999,-92.90783089999999,-92.9077496],"lat":[46.79408499999999,46.7941932,46.79432479999996,46.79408499999999]}],[{"lng":[-91.2675654,-91.2744489,-91.2735347,-91.2675654],"lat":[47.48452289999998,47.47861110000002,47.48325499999999,47.48452289999998]}],[{"lng":[-92.2368948,-92.23969,-92.23909449999999,-92.2368948],"lat":[47.5255153,47.52400110000003,47.5249793,47.5255153]}],[{"lng":[-92.2286211,-92.2285905,-92.23324199999999,-92.2286211],"lat":[47.52984060000001,47.52778220000001,47.52757340000005,47.52984060000001]}],[{"lng":[-92.47750839999999,-92.5590531,-92.55906829999999,-92.6243776,-92.6242092,-92.67698799999999,-92.6759457,-92.8007097,-92.80060549999999,-92.8229044,-92.82259549999999,-92.84392009999999,-92.84413780000001,-92.90070609999999,-93.0105976,-93.01034899999999,-93.0211829,-93.0190274,-92.9758837,-92.9764539,-92.9978246,-92.99675999999999,-92.96494149999999,-92.9651221,-92.95496349999999,-92.95500969999999,-92.8679506,-92.86709519999999,-92.6305758,-92.6309495,-92.56654619999999,-92.56626899999999,-92.4390506,-92.4389659,-92.4339473,-92.3045393,-92.30419329999999,-92.4779463,-92.47750839999999],"lat":[47.56831679999998,47.56007569999998,47.56755489999996,47.56762660000002,47.55848220000001,47.55476839999998,47.54417049999999,47.52749419999999,47.54272179999999,47.54341889999997,47.55660779999998,47.55848409999998,47.6106047,47.60068220000001,47.60206069999999,47.6096431,47.60921520000004,47.64726550000002,47.64692470000003,47.70466549999998,47.70519609999997,47.76387419999999,47.76445320000001,47.7571221,47.75725070000001,47.76457289999992,47.76223829999999,47.74764530000004,47.74430920000003,47.78812679999999,47.78797649999998,47.80254149999998,47.80192139999998,47.78376980000001,47.63265169999998,47.6321179,47.54507410000003,47.54609269999995,47.56831679999998]}],[{"lng":[-93.02369589999999,-93.01811119999999,-93.0181163,-93.02369589999999],"lat":[47.76392279999997,47.76403150000001,47.76047219999995,47.76392279999997]}],[{"lng":[-92.42164140000001,-92.41622,-92.416348,-92.42164140000001],"lat":[47.77586140000004,47.77577280000002,47.77220590000001,47.77586140000004]}],[{"lng":[-92.69659,-92.69437219999999,-92.69496409999999,-92.69659],"lat":[47.85088129999998,47.85219319999999,47.8508661,47.85088129999998]}],[{"lng":[-92.92354019999999,-92.91275349999999,-92.9235367,-92.92354019999999],"lat":[47.85922740000002,47.85561869999997,47.85563379999999,47.85922740000002]}],[{"lng":[-92.939674,-92.94505970000002,-92.9450413,-92.939674],"lat":[47.88812099999997,47.88451640000004,47.88812430000003,47.88812099999997]}],[{"lng":[-93.033028,-93.03753519999999,-93.0330469,-93.033028],"lat":[47.90629130000003,47.90770080000001,47.90897640000001,47.90629130000003]}],[{"lng":[-93.11188369999999,-93.1123454,-93.15047949999999,-93.1615443,-93.1617785,-93.1073907,-93.1070264,-93.0909296,-93.05798399999999,-93.0533018,-93.0593416,-93.08029929999999,-93.0805132,-93.0589506,-93.04864859999999,-93.0577613,-93.0291848,-93.00006089999999,-93.00702319999999,-92.95172409999999,-92.95214480000001,-92.89771949999999,-92.89689919999999,-92.78085539999999,-92.78102439999999,-92.73740219999999,-92.7373278,-92.71553039999999,-92.7153847,-92.62895949999999,-92.6289688,-92.6035059,-92.60949529999999,-92.58854590000001,-92.5714479,-92.5203087,-92.52017750000002,-92.5040673,-92.49876549999999,-92.490549,-92.4987089,-92.4717886,-92.45555139999999,-92.4156502,-92.3700053,-92.33657119999999,-92.2696239,-92.294619,-92.30148559999999,-92.2946185,-92.30624,-92.288994,-92.26257269999999,-92.2169622,-92.14491439999999,-92.14358299999999,-92.0552422,-92.045734,-92.04656299999999,-92.00012599999999,-92.01303539999999,-92.00652009999999,-91.9892236,-91.97577369999999,-91.96992039999999,-91.9540811,-91.94806899999999,-91.95824709999999,-91.958339,-91.89311219999999,-91.86756849999999,-91.8644254,-91.8154653,-91.7886855,-91.7559002,-91.7484157,-91.7420827,-91.7153788,-91.7104197,-91.72435999999999,-91.70485069999999,-91.7081779,-91.69780179999999,-91.7117576,-91.6820927,-91.68756759999999,-91.66506149999999,-91.65179499999999,-91.63993119999999,-91.55910829999999,-91.5528748,-91.56940159999999,-91.57530749999999,-91.5753538,-91.5675562,-91.4882288,-91.4500357,-91.4386432,-91.4294843,-91.3908541,-91.3708188,-91.2669356,-91.13739169999999,-91.14266599999999,-91.08246179999999,-91.02373059999999,-90.976992,-90.91504809999999,-90.88575059999999,-90.8751077,-90.8476491,-90.8377005,-90.8363897,-90.82465190000001,-90.8210009,-90.8041399,-90.7964575,-90.7779788,-90.77784799999999,-90.79830439999999,-90.7821659,-90.7898096,-90.768817,-90.7515679,-90.64156249999999,-90.579897,-90.55915419999999,-90.55551489999999,-90.5697825,-90.5567774,-90.4867031,-90.46746859999999,-90.4384759,-90.4032344,-90.37426409999999,-90.31003799999999,-90.28923949999999,-90.1440284,-90.02962599999999,-89.99785199999999,-89.99397049999999,-89.9531228,-89.9345618,-89.9220452,-89.8867944,-89.8743794,-89.88470769999999,-89.8889434,-89.87284409999999,-89.86787529999999,-89.86889389999999,-89.889628,-89.9248841,-89.9358431,-89.97185499999999,-89.96977939999999,-89.9865411,-90.0721099,-90.08046519999999,-90.15962329999999,-90.18749059999999,-90.2506885,-90.323521,-90.3294253,-90.43744479999999,-90.4435046,-90.53195889999999,-90.55121799999999,-90.73065029999999,-90.8911729,-91.34228299999999,-91.34215349999999,-91.32087910000001,-91.32105159999999,-91.29975549999999,-91.29432629999999,-91.29942009999999,-91.27811,-91.27848569999999,-91.40977239999999,-91.40995699999999,-92.1752506,-92.1813703,-92.11798999999999,-92.11741769999999,-92.0958859,-92.0957768,-92.07550239999999,-92.07543059999999,-92.0538603,-92.05335889999999,-91.96816899999999,-91.96804449999999,-91.8820473,-91.8845673,-91.92769039999999,-91.9280469,-91.96831,-91.96943259999999,-91.9907535,-91.99015439999999,-92.0084595,-92.00010949999999,-92.00435039999999,-91.9896452,-91.98759629999999,-91.996274,-91.99437569999999,-91.9868834,-91.9878214,-92.2328929,-92.2852479,-92.3084693,-92.3390326,-92.3766866,-92.40193289999999,-92.43913549999999,-92.82815280000001,-92.83601999999999,-93.09706589999999,-93.0951836,-93.2249061,-93.22281350000002,-93.35313339999999,-93.3506587,-93.3194232,-93.292277,-93.26697860000002,-93.2522541,-93.2668826,-93.26806669999999,-93.2385008,-93.2330108,-93.2197051,-93.23649709999999,-93.21984639999999,-93.222769,-93.1916782,-93.17582469999999,-93.1534133,-93.1536187,-93.1461439,-93.1344895,-93.14299609999999,-93.13884329999999,-93.11188369999999],"lat":[48.5590041,48.5154787,48.5165885,48.50956509999996,48.47300670000001,48.47251610000004,48.49019069999999,48.49347699999998,48.4852885,48.48127139999998,48.47545499999993,48.47924689999996,48.46483979999999,48.47022039999997,48.46199370000004,48.45109120000001,48.44716939999996,48.43007249999994,48.40913239999998,48.40851869999999,48.39407090000002,48.39147569999995,48.41243219999997,48.41156790000002,48.39771739999995,48.39707680000004,48.41138089999999,48.41151800000004,48.3827937,48.38191849999998,48.37348139999999,48.36360180000008,48.37200700000003,48.35250630000005,48.32458310000004,48.32380849999996,48.30908919999997,48.30882460000005,48.32321610000004,48.31435929999998,48.31120300000003,48.29911190000001,48.33015119999999,48.29511240000001,48.22027950000001,48.23568540000001,48.24817829999997,48.27122319999999,48.28843520000004,48.3062383,48.31638399999999,48.34299000000004,48.35489440000001,48.34495639999999,48.36567289999995,48.35612099999998,48.35935810000002,48.34790099999999,48.33473899999998,48.32135399999998,48.29752139999999,48.26542449999998,48.26030119999998,48.24423009999992,48.25373589999999,48.25220219999999,48.24587739999998,48.24379850000006,48.23306790000003,48.23798420000001,48.21920409999998,48.20698559999997,48.21183719999993,48.19633750000003,48.20599970000002,48.19866009999998,48.20456900000001,48.19947590000005,48.19251790000001,48.17051469999999,48.17070150000003,48.15299739999995,48.14157600000002,48.11465190000005,48.12250990000004,48.1119827,48.10711729999998,48.11399519999997,48.09706549999996,48.10858890000001,48.10322159999997,48.09358490000001,48.066681,48.04895410000002,48.04376220000001,48.06838180000003,48.06905320000003,48.05025020000006,48.0485959,48.0571668,48.06970559999995,48.07873099999995,48.14923090000003,48.15464140000002,48.18112600000002,48.19045230000004,48.21954249999998,48.23073439999997,48.24592029999999,48.2378027,48.24453929999995,48.23473180000003,48.17705450000006,48.17679030000001,48.18466840000004,48.17781719999995,48.15919799999997,48.16389370000001,48.14818770000002,48.13684410000007,48.13575429999997,48.13004189999999,48.11659589999994,48.09098300000005,48.10351529999998,48.123922,48.12173419999998,48.11687430000001,48.10679980000003,48.09601320000001,48.0990826,48.10874500000008,48.09870069999995,48.10513580000003,48.09093159999998,48.1054974,48.09903520000003,48.11255950000005,48.08758799999997,48.05756700000001,48.02796310000002,48.01068080000002,48.01565760000006,47.9970879,47.98665319999999,47.97195589999998,47.97207540000001,47.94643709999995,47.94623330000001,47.93896729999997,47.87453030000002,47.86421709999998,47.86133390000004,47.84605660000003,47.84090740000001,47.83321810000001,47.82626060000004,47.81094729999999,47.80194549999996,47.79322699999997,47.77718369999998,47.77253439999997,47.75387989999999,47.74519029999999,47.73180250000001,47.72372899999999,47.70484840000003,47.69011389999999,47.62744389999999,47.5438933,47.54493040000003,47.53028679999998,47.53032709999997,47.51592190000002,47.51590559999998,47.50869640000001,47.45801049999999,47.45807259999999,47.37173670000004,47.37184000000002,47.28574269999997,47.28515790000002,47.55809099999995,47.55853830000005,47.57306470000002,47.57261550000003,47.58662309999995,47.58635609999997,47.61527269999998,47.6149581,47.62962359999998,47.63649479999996,47.64403029999997,47.64386139999995,47.71566160000004,47.71478819999999,47.72952240000002,47.73030999999999,47.744651,47.74512750000003,47.75911750000008,47.76804140000004,47.7753621,47.78295400000005,47.78056919999995,47.79764619999999,47.79839159999999,47.80508419999998,47.80254179999999,47.8892951,47.88706050000003,47.86605569999997,47.86598769999996,47.86765309999998,47.8920601,47.89641919999998,47.88874389999999,47.89187890000001,48.15174610000005,48.1545485,48.32946889999998,48.33231379999998,48.41626449999996,48.41700930000002,48.61562940000002,48.61782519999993,48.6085344,48.61878780000001,48.61370259999999,48.61083830000002,48.60322269999999,48.61049240000002,48.60046329999998,48.60482520000004,48.61112019999995,48.61783009999998,48.62708370000005,48.63287640000005,48.61954310000007,48.6172784,48.57994089999995,48.57146679999999,48.57350630000001,48.57041789999997,48.56428970000005,48.5590041]},{"lng":[-93.1598801,-93.18184579999999,-93.1820716,-93.1657221,-93.1598801],"lat":[48.58536199999995,48.58905650000002,48.58179059999999,48.57990480000001,48.58536199999995]},{"lng":[-93.160871,-93.1761683,-93.18153919999999,-93.160871],"lat":[48.61131819999999,48.61177940000002,48.60953830000003,48.61131819999999]}],[{"lng":[-89.87483659999999,-89.86908339999999,-89.87560689999999,-89.87483659999999],"lat":[47.96789050000007,47.96411509999998,47.96421379999997,47.96789050000007]}],[{"lng":[-92.8883628,-92.8878857,-92.88794039999999,-92.8883628],"lat":[48.09561439999999,48.09582400000001,48.09565569999999,48.09561439999999]}],[{"lng":[-93.226759,-93.2274632,-93.2289809,-93.226759],"lat":[48.63873470000003,48.6372505,48.63800559999996,48.63873470000003]}],[{"lng":[-93.22862909999999,-93.22866330000001,-93.22765819999999,-93.22862909999999],"lat":[48.64137190000002,48.64156959999996,48.64133180000001,48.64137190000002]}]]],"X1","shp",{"interactive":false,"className":"","pane":"tmap402","stroke":true,"color":"#2F6F5E","weight":2.5,"opacity":1,"fill":true,"fillColor":"#00000000","fillOpacity":1,"dashArray":"","smoothFactor":1,"noClip":false},null,null,null,{"interactive":false,"permanent":false,"direction":"auto","opacity":1,"offset":[0,0],"textsize":"10px","textOnly":false,"className":"","sticky":true},null]},{"method":"addMarkers","args":[47.88776888211716,-91.67131876203621,{"iconUrl":{"data":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR4nGP6zwAAAgcBApocMXEAAAAASUVORK5CYII=","index":0},"iconWidth":1,"iconHeight":1},"X1_1","shp",{"interactive":true,"draggable":false,"keyboard":true,"title":"","alt":"","zIndexOffset":0,"opacity":1,"riseOnHover":false,"riseOffset":250,"pane":"tmap403"},null,null,null,null,"Superior National Forest",{"interactive":false,"permanent":true,"direction":"right","opacity":1,"offset":[0,0],"textsize":"11px","textOnly":true,"style":{"color":"#1B3D34"},"className":"","sticky":true,"pane":"tmap403"},null]}],"fitBounds":[46.75080426999997,-93.422838562,48.67864342999996,-89.79817013799999,[]],"limits":{"lat":[46.78787809999997,48.64156959999996],"lng":[-93.35313339999999,-89.86787529999999]}},"evals":[],"jsHooks":{"render":[{"code":"function(el, x, data) {\n  return (\n\t\t\t\t\t\tfunction(el, x) {\n\t\t\t\t\t\t\tvar tldiv = el.getElementsByClassName(\"leaflet-top leaflet-left\")[0];\n\t\t\t\t\t\t\tvar titlediv = document.createElement('div');\n\t\t\t\t\t\t\ttitlediv.className = \"info legend leaflet-control\";\n\t\t\t\t\t\t\ttitlediv.innerHTML = \"<b>Superior National Forest<\/b>\";\n\t\t\t\t\t\t\ttldiv.insertBefore(titlediv, tldiv.childNodes[0]);\n\t\t\t\t\t\t}).call(this.getMap(), el, x, data);\n}","data":null}]}}</script>
+</div>
+</div>
+<p>Green line: watershed boundary. TNC properties are a dark grey line with a thicker white casing.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
+        }
+        return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

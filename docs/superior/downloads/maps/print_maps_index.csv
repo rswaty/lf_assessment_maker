@@ -1,0 +1,8 @@
+"stem","title","orientation","png","pdf"
+"evt_map","Existing Vegetation Type","landscape","downloads/maps/evt_map.png","downloads/maps/evt_map.pdf"
+"bps_map","Historical Vegetation (BpS)","landscape","downloads/maps/bps_map.png","downloads/maps/bps_map.pdf"
+"scls_map","Succession Classes","landscape","downloads/maps/scls_map.png","downloads/maps/scls_map.pdf"
+"evc_map","Vegetation Cover","landscape","downloads/maps/evc_map.png","downloads/maps/evc_map.pdf"
+"evh_map","Vegetation Height","landscape","downloads/maps/evh_map.png","downloads/maps/evh_map.pdf"
+"fbfm13_map","Fire Behavior Fuel Model 13 (FBFM13)","landscape","downloads/maps/fbfm13_map.png","downloads/maps/fbfm13_map.pdf"
+"fbfm40_map","Fire Behavior Fuel Model 40 (FBFM40)","landscape","downloads/maps/fbfm40_map.png","downloads/maps/fbfm40_map.pdf"
