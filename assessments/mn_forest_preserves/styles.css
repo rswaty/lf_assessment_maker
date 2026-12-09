@@ -1,0 +1,222 @@
+/* Simple LANDFIRE assessment styles — sans-serif throughout */
+
+@import url("https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap");
+
+:root {
+  --lf-spruce: #1b3d34;
+  --lf-moss: #2f6f5e;
+  --lf-fern: #4f9b7e;
+  --lf-lake: #3d6b8a;
+  --lf-amber: #c47b2c;
+  --lf-ink: #1c2421;
+  --lf-muted: #5c6b64;
+  --lf-line: #d8e0db;
+  --lf-card: #ffffff;
+  --lf-bg: #f6f7f5;
+}
+
+html { font-size: 17px; }
+
+body {
+  font-family: "Figtree", system-ui, -apple-system, sans-serif;
+  color: var(--lf-ink);
+  background: var(--lf-bg);
+}
+
+h1, h2, h3, h4,
+.navbar-brand,
+.quarto-title-block .title,
+.lf-card .lf-value {
+  font-family: "Figtree", system-ui, -apple-system, sans-serif;
+  color: var(--lf-spruce);
+  letter-spacing: -0.01em;
+}
+
+.navbar {
+  background: var(--lf-spruce) !important;
+  border-bottom: 0 !important;
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link {
+  color: #f4f7f5 !important;
+  font-weight: 500;
+}
+
+.navbar .nav-link.active {
+  border-bottom: 2px solid var(--lf-fern);
+}
+
+main.content { padding-top: 1rem; }
+
+.quarto-title-meta { color: var(--lf-muted); }
+
+/* Metric cards */
+.lf-glance {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 0.75rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.lf-card {
+  background: var(--lf-card);
+  border: 1px solid var(--lf-line);
+  border-radius: 10px;
+  padding: 0.85rem 1rem;
+}
+
+.lf-card .lf-label {
+  display: block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--lf-muted);
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.lf-card .lf-value {
+  display: block;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.lf-card .lf-sub,
+.lf-sub {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 0.85rem;
+  color: var(--lf-muted);
+}
+
+.lf-callout {
+  border-left: 3px solid var(--lf-moss);
+  background: rgba(47, 111, 94, 0.07);
+  padding: 0.75rem 1rem;
+  margin: 0.75rem 0 1.25rem;
+}
+
+/* Goals: two columns, no float */
+.lf-goals {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(300px, 460px);
+  gap: 1.75rem;
+  align-items: start;
+  margin: 0 0 2rem;
+}
+
+.lf-goals-art img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  display: block;
+}
+
+.lf-goals-art .lf-caption {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--lf-muted);
+  font-style: italic;
+}
+
+@media (max-width: 900px) {
+  .lf-goals { grid-template-columns: 1fr; }
+}
+
+/* Maps / figures */
+.html-widget {
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--lf-line);
+}
+
+.cell-output-display img,
+.quarto-figure > figure > img,
+img.figure-img {
+  max-width: 100%;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* TOC */
+.sidebar nav[role="doc-toc"] ul a {
+  color: var(--lf-muted);
+  border-left: 2px solid transparent;
+  padding: 0.2rem 0 0.2rem 0.65rem;
+  line-height: 1.35;
+}
+
+.sidebar nav[role="doc-toc"] ul a.active,
+.sidebar nav[role="doc-toc"] ul a:hover {
+  color: var(--lf-moss);
+  border-left-color: var(--lf-fern);
+}
+
+blockquote {
+  border-left: 3px solid var(--lf-lake);
+  background: rgba(61, 107, 138, 0.06);
+  padding: 0.7rem 1rem;
+  color: var(--lf-ink);
+}
+
+a { color: var(--lf-lake); }
+a:hover { color: var(--lf-moss); }
+
+/* Tables */
+table.dataTable { color: var(--lf-ink); background: #fff; }
+
+.dataTables_wrapper .dataTables_filter label,
+.dataTables_wrapper .dataTables_length label,
+.dataTables_wrapper .dataTables_info {
+  color: var(--lf-ink) !important;
+}
+
+.dataTables_wrapper .dataTables_filter input,
+.dataTables_wrapper .dataTables_length select {
+  color: var(--lf-ink) !important;
+  border: 1px solid var(--lf-line);
+  border-radius: 6px;
+  padding: 0.3rem 0.45rem;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button {
+  color: #fff !important;
+  background: var(--lf-moss) !important;
+  border: 1px solid var(--lf-moss) !important;
+  border-radius: 6px !important;
+  padding: 4px 10px !important;
+  margin: 2px;
+}
+
+/* Data download */
+main.content a[href$=".zip"] {
+  display: inline-block;
+  margin: 0.5rem 0 1rem;
+  padding: 0.65rem 1rem;
+  border-radius: 8px;
+  background: var(--lf-moss);
+  color: #fff !important;
+  text-decoration: none !important;
+  font-weight: 600;
+}
+
+/* Dark mode */
+.quarto-dark body,
+body.quarto-dark {
+  --lf-bg: #141a17;
+  --lf-card: #1d2622;
+  --lf-ink: #e7eee9;
+  --lf-muted: #a7b5ad;
+  --lf-line: #2d3a34;
+  background: var(--lf-bg);
+}
+
+.quarto-dark h1,
+.quarto-dark h2,
+.quarto-dark h3,
+.quarto-dark .lf-card .lf-value {
+  color: #e9f3ee;
+}

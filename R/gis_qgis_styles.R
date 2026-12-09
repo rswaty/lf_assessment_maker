@@ -83,9 +83,37 @@ reclass_codes <- function(r, from, to, others) {
   terra::classify(r2, rcl, others = others)
 }
 
+# High-contrast, colorblind-friendly qualitative palette for top-10 categorical maps
+# (EVT, BpS, FBFM13, FBFM40) where LANDFIRE's national RGBs can collide locally.
+DISTINCT_PALETTE <- c(
+  "#1B7837", "#D95F02", "#7570B3", "#E7298A", "#66A61E",
+  "#E6AB02", "#A6761D", "#018571", "#CAB2D6", "#FB9A99"
+)
+
+assign_distinct_colors <- function(labels) {
+  n <- length(labels)
+  cols <- character(n)
+  pal_i <- 1L
+  for (i in seq_len(n)) {
+    lb <- tolower(trimws(as.character(labels[[i]])))
+    if (grepl("open water|\\bwater\\b|^nb8\\b", lb)) {
+      cols[[i]] <- "#2B7BBA"
+    } else if (grepl("developed|urban|roads|^nb1\\b", lb)) {
+      cols[[i]] <- "#3B3B3B"
+    } else if (grepl("barren|snow|ice|rock|quarr|^nb2\\b|^nb9\\b", lb)) {
+      cols[[i]] <- "#9E9E9E"
+    } else {
+      cols[[i]] <- DISTINCT_PALETTE[((pal_i - 1L) %% length(DISTINCT_PALETTE)) + 1L]
+      pal_i <- pal_i + 1L
+    }
+  }
+  cols
+}
+
 # --- Top-10 + Other ----------------------------------------------------------
 
-build_top10_map <- function(src_tif, atts, name_col, out_stem, qgis_dir, top_n = 10L) {
+build_top10_map <- function(src_tif, atts, name_col, out_stem, qgis_dir,
+                            top_n = 10L, use_distinct = FALSE) {
   if (!name_col %in% names(atts)) {
     stop("Missing name column ", name_col, call. = FALSE)
   }
@@ -94,11 +122,18 @@ build_top10_map <- function(src_tif, atts, name_col, out_stem, qgis_dir, top_n =
   top <- utils::head(atts, top_n)
   n_top <- nrow(top)
 
+  top_labels <- as.character(top[[name_col]])
+  top_colors <- if (isTRUE(use_distinct)) {
+    assign_distinct_colors(top_labels)
+  } else {
+    rgb_to_hex(top$R, top$G, top$B)
+  }
+
   entries <- data.frame(
     value = seq_len(n_top),
     source_value = top$VALUE,
-    label = as.character(top[[name_col]]),
-    color = rgb_to_hex(top$R, top$G, top$B),
+    label = top_labels,
+    color = top_colors,
     acres = top$ACRES,
     rel_percent = top$REL_PERCENT,
     stringsAsFactors = FALSE
@@ -362,11 +397,11 @@ run_qgis_map_kit <- function(outputs_dir) {
   message("Building QGIS map kit in ", qgis_dir)
   build_top10_map(
     file.path(outputs_dir, need[["evt"]]), evt_atts, "EVT_NAME",
-    "evt_map", qgis_dir
+    "evt_map", qgis_dir, use_distinct = TRUE
   )
   build_top10_map(
     file.path(outputs_dir, need[["bps"]]), bps_atts, "BPS_NAME",
-    "bps_map", qgis_dir
+    "bps_map", qgis_dir, use_distinct = TRUE
   )
   build_top10_map(
     file.path(outputs_dir, need[["scls"]]), scls_atts, "MAP_LABEL",
@@ -384,13 +419,13 @@ run_qgis_map_kit <- function(outputs_dir) {
   fbfm13_csv <- file.path(outputs_dir, "fbfm13_aoi_attributes.csv")
   if (file.exists(fbfm13_tif) && file.exists(fbfm13_csv)) {
     fbfm13_atts <- read_atts(fbfm13_csv)
-    build_top10_map(fbfm13_tif, fbfm13_atts, "FBFM13", "fbfm13_map", qgis_dir)
+    build_top10_map(fbfm13_tif, fbfm13_atts, "FBFM13", "fbfm13_map", qgis_dir, use_distinct = TRUE)
   }
   fbfm40_tif <- file.path(outputs_dir, "fbfm40_aoi.tif")
   fbfm40_csv <- file.path(outputs_dir, "fbfm40_aoi_attributes.csv")
   if (file.exists(fbfm40_tif) && file.exists(fbfm40_csv)) {
     fbfm40_atts <- read_atts(fbfm40_csv)
-    build_top10_map(fbfm40_tif, fbfm40_atts, "FBFM40", "fbfm40_map", qgis_dir)
+    build_top10_map(fbfm40_tif, fbfm40_atts, "FBFM40", "fbfm40_map", qgis_dir, use_distinct = TRUE)
   }
   write_qgis_readme(qgis_dir)
   message("QGIS map kit ready: ", qgis_dir)

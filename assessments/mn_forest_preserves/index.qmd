@@ -1,0 +1,145 @@
+---
+title: "LANDFIRE-Powered Landscape Assessment"
+author: "The Nature Conservancy's LANDFIRE Team"
+---
+
+```{r}
+#| label: load-config
+#| include: false
+if (file.exists("_config.R")) source("_config.R") else {
+  landscape_name <- "Landscape"
+  aoi_shp <- "aoi/boundary.shp"
+  outputs_dir <- "outputs"
+}
+
+library(sf)
+library(tmap)
+library(tidyverse)
+library(scales)
+library(htmltools)
+
+if (file.exists("_overlays.R")) source("_overlays.R")
+if (!exists("inputs_dir")) inputs_dir <- "inputs"
+
+summary_path <- file.path(outputs_dir, "landscape_summary.csv")
+has_summary <- file.exists(summary_path)
+if (has_summary) {
+  summ <- read_csv(summary_path, show_col_types = FALSE)
+  sget <- function(key) {
+    v <- summ$value[summ$metric == key]
+    if (length(v)) v[[1]] else NA_character_
+  }
+}
+```
+
+::: {.lf-callout}
+**`r landscape_name`** — historical ecosystems, current vegetation, and departure using LANDFIRE products.
+:::
+
+```{r}
+#| echo: false
+#| results: asis
+if (!has_summary) {
+  # nothing
+} else {
+  card <- function(label, value, sub = NULL) {
+    sprintf(
+      '<div class="lf-card"><span class="lf-label">%s</span><span class="lf-value">%s</span>%s</div>',
+      htmlEscape(label),
+      htmlEscape(value),
+      if (is.null(sub)) "" else sprintf('<span class="lf-sub">%s</span>', htmlEscape(sub))
+    )
+  }
+
+  fri <- sget("mean_fri_years")
+  fri_txt <- if (is.na(as.numeric(fri))) "—" else paste0(comma(as.numeric(fri)), " yr")
+  pct <- function(key) {
+    v <- as.numeric(sget(key))
+    if (is.na(v)) "—" else paste0(v, "%")
+  }
+
+  cat("## At a glance\n\n")
+  cat('<div class="lf-glance">')
+  cat(card("Area", paste(comma(as.numeric(sget("total_acres"))), "ac")))
+  cat(card("Top historical BpS", paste0(sget("top_bps_pct"), "%"), sget("top_bps")))
+  cat(card("Top current EVT", paste0(sget("top_evt_pct"), "%"), sget("top_evt")))
+  cat(card("Mean FRI", fri_txt, "area-weighted"))
+  cat(card(
+    "Converted land",
+    paste0(pct("developed_pct"), " / ", pct("agriculture_pct")),
+    "Developed · Agriculture (EVT)"
+  ))
+  cat(card(
+    "Lifeform",
+    paste(pct("tree_pct"), pct("shrub_pct"), pct("herb_pct"), sep = " / "),
+    "Tree · shrub · herb"
+  ))
+  cat("</div>\n\n")
+  cat(sprintf(
+    '<p class="lf-sub">Products: <strong>%s</strong> (historical) · <strong>%s</strong> / EVC / EVH / SClass / VDep (current)</p>\n',
+    htmlEscape(sget("bps_version")), htmlEscape(sget("veg_version"))
+  ))
+}
+```
+
+## Goals
+
+:::: {.lf-goals}
+::: {.lf-goals-copy}
+We will use [LANDFIRE](https://landfire.gov/){target="blank"} products to:
+
+1. Characterize and map past and present ecosystem conditions.
+2. Explore historical disturbance patterns.
+3. Summarize patterns of change and management opportunities.
+
+### How to use this assessment
+
+* **Past** — historical BpS and fire-return intervals  
+* **Present** — EVT, cover, and height  
+* **Departure** — VDep hex map and succession-class charts  
+* **Data** — download AOI + products as a zip  
+* Toggle dark / light theme in the upper right · [About](about.qmd) · [Randy Swaty](mailto:rswaty@tnc.org)
+:::
+
+::: {.lf-goals-art}
+![](assets/pixel_painting.png){fig-alt="Pixel-based landscape painting by Leo Barch."}
+
+::: {.lf-caption}
+Pixel Painting by Leo Barch, inspired by Robin Holmes ([watercyclecolors.com](https://watercyclecolors.com/)).
+:::
+:::
+::::
+
+## Location of this assessment
+
+```{r}
+#| label: locator-map
+#| echo: false
+#| message: false
+#| warning: false
+shp <- st_read(aoi_shp, quiet = TRUE) %>%
+  st_transform(5070) %>%
+  st_make_valid()
+
+tnc <- if (exists("lf_read_tnc")) lf_read_tnc(inputs_dir) else NULL
+if (!is.null(tnc)) tnc <- st_transform(tnc, 5070)
+
+tmap_mode("view")
+loc <- tm_basemap("Esri.WorldTopoMap") +
+  tm_shape(shp) +
+  tm_borders(col = "#2F6F5E", lwd = 2.5) +
+  tm_text("Name", size = 0.9, fontface = "bold", col = "#1B3D34")
+
+if (!is.null(tnc)) {
+  # Thicker white casing, then a dark grey property line on top.
+  loc <- loc +
+    tm_shape(tnc) +
+    tm_borders(col = "white", lwd = 5) +
+    tm_shape(tnc) +
+    tm_borders(col = "#3A3A3A", lwd = 2.5)
+}
+
+loc + tm_title(landscape_name)
+```
+
+Green line: watershed boundary. TNC properties are a dark grey line with a thicker white casing.

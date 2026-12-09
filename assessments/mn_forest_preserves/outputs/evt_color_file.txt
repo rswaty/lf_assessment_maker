@@ -1,0 +1,10 @@
+9089,182,250,227,255,Laurentian-Acadian Sub-boreal Mesic Balsam Fir-Spruce Forest
+9056,186,163,119,255,Boreal-Laurentian Conifer Acidic Swamp and Treed Poor Fen
+7302,171,255,138,255,Laurentian-Acadian Northern Hardwoods Forest
+7481,50,137,168,255,Laurentian-Acadian Alkaline Conifer-Hardwood Swamp
+7301,192,255,138,255,Laurentian-Acadian Sub-boreal Aspen-Birch Forest
+9088,174,245,224,255,Laurentian-Acadian Sub-boreal Dry-Mesic Pine-Black Spruce Forest
+9817,255,105,46,255,Northern & Central Ruderal Meadow
+9112,174,245,224,255,Laurentian Jack Pine-Red Pine Forest
+7299,1,1,1,255,Developed-Roads
+7362,174,245,224,255,Laurentian-Acadian Northern Pine Forest

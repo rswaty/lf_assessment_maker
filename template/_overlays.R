@@ -20,10 +20,12 @@ lf_read_tnc <- function(inputs_dir = "inputs") {
 }
 
 lf_tnc_labels <- function(tnc) {
-  if ("PUBLIC_NA" %in% names(tnc)) {
-    lab <- as.character(tnc$PUBLIC_NA)
-    lab[!nzchar(lab) | is.na(lab)] <- "TNC property"
-    return(lab)
+  for (col in c("PUBLIC_NA", "MA_NAME", "NAME", "name")) {
+    if (col %in% names(tnc)) {
+      lab <- as.character(tnc[[col]])
+      lab[!nzchar(lab) | is.na(lab)] <- "TNC property"
+      return(lab)
+    }
   }
   rep("TNC property", nrow(tnc))
 }

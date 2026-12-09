@@ -1,0 +1,10 @@
+landscape_name: Minnesota Forest Preserves
+slug: mn_forest_preserves
+data_release_url: https://github.com/rswaty/lf_assessment_maker/releases/download/data-mn_forest_preserves/assessment_data.zip
+lta_codes: 212Le04, 212Lb08, 212Lb05, 212Lb11, 212Le10, 212Le08
+source: AOI based on 6 Minnesota DNR Ecological Classification System (ECS) Land Type
+  Associations (212Lb05 Cabin Lake Till Plain, 212Lb08 Honeymoon Mountain Till Plain,
+  212Lb11 Sawtooth Mountain Bedrock Complex, 212Le04 Temperance River Till Plain,
+  212Le08 Seven Beavers Peatland, 212Le10 Greenwood Lake Till Plain) with TNC Minnesota
+  Forest Preserves overlaid.
+contact: rswaty@tnc.org
